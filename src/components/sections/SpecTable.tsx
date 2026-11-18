@@ -13,6 +13,10 @@ type Props = {
   /** The standards a chip can select, in the sheet's order. */
   chips?: string[];
   searchPlaceholder?: string;
+  /** The table's own fragment id, so another site can link to the table itself (ticket P04). */
+  id?: string;
+  /** One line saying what the table holds. Read by screen readers and crawlers; the section heading above already shows it. */
+  caption?: string;
 };
 
 /**
@@ -48,7 +52,7 @@ const mentions = (row: string[], chip: string) => {
  * stacking: stacking would destroy the column-to-column comparability that is
  * the entire point of the table.
  */
-export function SpecTable({ columns, rows, footnote, controls = true, chips, searchPlaceholder }: Props) {
+export function SpecTable({ columns, rows, footnote, controls = true, chips, searchPlaceholder, id, caption }: Props) {
   const [family, setFamily] = useState<string>("all");
   // A catalogue of sizes keeps every cell on one line so the columns compare;
   // a reference table (no controls) carries prose in its cells and wraps.
@@ -129,7 +133,8 @@ export function SpecTable({ columns, rows, footnote, controls = true, chips, sea
 
       {/* Table */}
       <div className="border-line rounded-card border overflow-x-auto">
-        <table className="w-full border-collapse text-sm">
+        <table id={id} className="w-full scroll-mt-28 border-collapse text-sm">
+          {caption && <caption className="sr-only">{caption}</caption>}
           <thead>
             <tr>
               {columns.map((c, i) => {

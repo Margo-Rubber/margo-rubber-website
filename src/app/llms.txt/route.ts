@@ -132,6 +132,9 @@ export async function GET() {
     // /faq lives in code, not the CMS (src/content/ordering-faqs.ts).
     `## Buyer questions\n\n- [Ordering and quality questions](${SITE_URL}${FAQ_PATH}): minimum order, drawing formats, reverse-engineering, test reports and export payment terms, answered once for every part.`,
     "",
+    // /press lives in code too (src/app/(site)/press/page.tsx, ticket P01).
+    `## Press\n\n- [Press and media](${SITE_URL}/press): company fact sheet, boilerplate, logo files and the press contact.`,
+    "",
     section("Product lines", of("productCategory")),
     "",
     section("Parts", of("sku")),

@@ -254,6 +254,11 @@ function renderBlock(block: Block, ctx: Ctx): ReactNode {
           glow={comp2}
         >
           <SpecTable
+            // Linkable on its own (ticket P04): the section's anchor
+            // with a table- prefix, and the block's caption, else its
+            // heading without emphasis marks.
+            id={`table-${b.id ?? "specifications"}`}
+            caption={b.caption ?? String(b.heading ?? "").replace(/[*_]/g, "").trim()}
             columns={b.columns}
             rows={b.rows}
             footnote={b.footnote}
