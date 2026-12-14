@@ -85,7 +85,21 @@ const nextConfig: NextConfig = {
           { key: "Referrer-Policy", value: "strict-origin-when-cross-origin" },
           { key: "Permissions-Policy", value: "camera=(), microphone=(), geolocation=(), payment=(), usb=(), interest-cohort=()" },
           { key: "Content-Security-Policy-Report-Only", value: csp },
+          // Enforced now, unlike the CSP's `frame-ancestors` above (report-
+          // only). Same-origin framing still works: the certificate viewer
+          // frames its PDFs from this domain, /sanity-files/ and /documents/
+          // (11 Dec re-audit, fix n8).
+          { key: "X-Frame-Options", value: "SAMEORIGIN" },
         ],
+      },
+      {
+        // Share-card images (/about/opengraph-image-1ycygp and the like)
+        // answer 200 as standalone URLs, so Google could index them as thin
+        // pages. A header, not robots.txt: social sites must still fetch them
+        // (11 Dec re-audit). `{-:hash}?` covers the hashed production name and
+        // the bare dev name; `opengraph-image:hash*` is rejected by the matcher.
+        source: "/:path*/opengraph-image{-:hash}?",
+        headers: [{ key: "X-Robots-Tag", value: "noindex" }],
       },
     ];
   },

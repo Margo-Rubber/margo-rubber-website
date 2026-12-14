@@ -134,7 +134,9 @@ export default async function ProductCategoryPage(
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
-            __html: JSON.stringify(await productCategoryGraph(fm, path, blocks)),
+            __html: JSON.stringify(
+              await productCategoryGraph(fm, path, blocks, FULL_BLEED_HERO[category]?.image ?? fm.hero?.image),
+            ),
           }}
         />
       )}

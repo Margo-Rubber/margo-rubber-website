@@ -359,6 +359,9 @@ export function faqNode(
   };
 }
 
+/** The brand on every Product node, category and part alike. */
+const BRAND: Node = { "@type": "Brand", name: "Margo" };
+
 const FAMILY_CATEGORY: Record<NonNullable<RouteEntry["family"]>, string> = {
   Sealing: "Rubber sealing components",
   "Anti-Vibration": "Anti-vibration rubber components",
@@ -377,6 +380,8 @@ const FAMILY_CATEGORY: Record<NonNullable<RouteEntry["family"]>, string> = {
 export async function productNode(
   fm: ProductCategory,
   path: string,
+  /** Image-registry key of the photo the page shows — see productCategoryGraph. */
+  imageSlot?: string,
 ): Promise<Node> {
   const { compounds } = await getSiteSettings();
   const entry = productBySlug(path.split("/").pop() ?? "");
@@ -384,11 +389,16 @@ export async function productNode(
     .map((slug) => productBySlug(slug))
     .filter((p): p is RouteEntry => !!p && p.live)
     .map((p) => ({ "@id": `${SITE_URL}${p.path}#product` }));
+  const image = imageSlot ? await imageUrl(imageSlot) : null;
   return {
     "@type": "Product",
     "@id": `${SITE_URL}${path}#product`,
     name: fm.schemaProduct?.name ?? fm.h1,
     description: fm.schemaProduct?.description ?? fm.seo.description,
+    // Same brand as the part nodes; image and brand were on the 37 parts but
+    // none of the 16 categories (11 Dec re-audit, fix n3).
+    brand: BRAND,
+    ...(image ? { image } : {}),
     manufacturer: { "@type": "Organization", "@id": ORG_ID },
     material: fm.schemaProduct?.material ?? compounds.map((c) => c.name),
     ...(entry?.family ? { category: FAMILY_CATEGORY[entry.family] } : {}),
@@ -481,7 +491,7 @@ export async function skuNode(
     name: fm.h1,
     description: fm.seo.description,
     url: `${SITE_URL}${path}`,
-    brand: { "@type": "Brand", name: "Margo" },
+    brand: BRAND,
     ...(image ? { image } : {}),
     ...(partNumber ? { sku: partNumber, mpn: partNumber } : {}),
     ...(category ? { category: category.label } : {}),
@@ -647,11 +657,14 @@ export async function productCategoryGraph(
   path: string,
   /** The page's rendered blocks — a router list becomes an ItemList (sheet 39 §02). */
   blocks: readonly { _type: string; [k: string]: unknown }[] = [],
+  /** The product photo the page shows: the wide hero where the page has one
+   *  (on o-rings the plain hero slot is an abstract background), else the hero. */
+  imageSlot?: string,
 ) {
   const nodes: Node[] = [];
 
   if (fm.schemaTypes.includes("Product"))
-    nodes.push(await productNode(fm, path));
+    nodes.push(await productNode(fm, path, imageSlot));
   if (fm.schemaTypes.includes("BreadcrumbList")) {
     nodes.push(
       breadcrumbNode(
