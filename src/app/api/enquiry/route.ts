@@ -1,9 +1,11 @@
+import { after } from "next/server";
 import { enquiryPayloadSchema, mapAndValidate } from "@/lib/enquiry/sources";
 import { checkSpam, clientIp, spamMessage } from "@/lib/enquiry/spam";
-import { isStoreConfigured, storeAttachment, storeEnquiry } from "@/lib/enquiry/store";
+import { isStoreConfigured, markCrmSynced, storeAttachment, storeEnquiry } from "@/lib/enquiry/store";
 import { forwardEnquiry, notifyEnquiry } from "@/lib/enquiry/notify";
 import { sendAutoReply } from "@/lib/enquiry/autoreply";
-import { formatBytes, verifyUpload } from "@/lib/enquiry/attachments";
+import { attachmentLinks, formatBytes, verifyUpload } from "@/lib/enquiry/attachments";
+import { sendToCrm } from "@/lib/enquiry/crm";
 import { catalogueUrlForPage } from "@/lib/catalogue-file";
 
 /**
@@ -19,6 +21,7 @@ import { catalogueUrlForPage } from "@/lib/catalogue-file";
  *   3. store           the system of record
  *   4. email           waited on; the safety net if everything downstream fails
  *   5. forward         fire and forget; may fail without losing the enquiry
+ *   6. CRM             after the answer is sent: the lead, then its drawing
  *
  * Storing before emailing means the durable copy exists first. Emailing before
  * forwarding means a human has it even if the automation is misconfigured. By
@@ -176,6 +179,17 @@ export async function POST(request: Request) {
     sendAutoReply(mapped.data, { catalogueUrl }),
     forwardEnquiry(mapped.data, { fileUrl, enquiryId, userAgent }),
   ]);
+
+  // ── 6. The sales CRM, once the visitor has their answer ───────────────
+  // Moving a 10 MB drawing takes seconds nobody should watch a spinner for.
+  after(async () => {
+    const downloadUrl =
+      ref && verified
+        ? attachmentLinks({ public_id: ref.publicId, resource_type: ref.resourceType, format: verified.format, original_filename: ref.originalFilename }).download
+        : null;
+    const { synced } = await sendToCrm(mapped.data, { enquiryId, attachment: ref && verified ? ref : undefined, downloadUrl });
+    if (synced && enquiryId) await markCrmSynced(enquiryId);
+  });
 
   return json({ ok: true, id: enquiryId ?? null }, 200);
 }

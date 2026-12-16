@@ -334,6 +334,18 @@ export async function setStatus(
   }
 }
 
+/** The enquiry, with any drawing, is in the CRM. Null until then, which is how a miss is found. */
+export async function markCrmSynced(id: string): Promise<void> {
+  const url = process.env.DATABASE_URL;
+  if (!url) return;
+  try {
+    const sql = neon(url);
+    await sql`UPDATE enquiries SET crm_synced_at = now() WHERE id = ${id}::uuid`;
+  } catch (err) {
+    console.error("[enquiry] crm_synced_at not saved:", err instanceof Error ? err.message : err);
+  }
+}
+
 /* ── Attachments ─────────────────────────────────────────────────────────── */
 
 /**
