@@ -1,4 +1,5 @@
 import { AnswerLead } from "@/components/sections/AnswerLead";
+import { ownFaqs } from "@/content/ordering-faqs";
 import { answerBlockFor } from "@/content/answer-blocks";
 import { notFound } from "next/navigation";
 import { trail } from "@/lib/breadcrumbs";
@@ -94,13 +95,17 @@ export default async function ProductCategoryPage(
   const page = await getCategoryPage(category);
   if (!page) notFound();
 
-  const { frontmatter: fm, Content, hasBody } = page;
+  const { Content, hasBody } = page;
+  // The shared ordering questions live once, on /faq (re-audit 11 Dec 2026):
+  // dropped here from the schema and from any FAQ block alike.
+  const fm = { ...page.frontmatter, faqs: ownFaqs(page.frontmatter.faqs) };
+  const pageBlocks = withoutOrderingFaqs(page.blocks);
   const industryLandings = landingsForCategory(category);
   const faqSection = FAQ_SECTION[category];
   const blocks =
-    faqSection && fm.faqs.length && !page.blocks.some((b) => b._type === "block.industryFaq")
-      ? withFaqBlock(page.blocks, { _type: "block.industryFaq", _key: "faq", ...faqSection, items: fm.faqs })
-      : page.blocks;
+    faqSection && fm.faqs.length && !pageBlocks.some((b) => b._type === "block.industryFaq")
+      ? withFaqBlock(pageBlocks, { _type: "block.industryFaq", _key: "faq", ...faqSection, items: fm.faqs })
+      : pageBlocks;
   const path = `/products/${category}`;
 
   // Heading splits across two lines, second line in accent — "Precision" /
@@ -283,6 +288,15 @@ export default async function ProductCategoryPage(
 }
 
 /** Inserts the FAQ block before a closing CTA band, or at the end. */
+/** FAQ blocks without the shared ordering questions; a block left empty goes. */
+function withoutOrderingFaqs(blocks: Block[]): Block[] {
+  return blocks.flatMap((b) => {
+    if (b._type !== "block.industryFaq") return [b];
+    const items = ownFaqs(b.items as { q: string; a: string }[]);
+    return items.length ? [{ ...b, items }] : [];
+  });
+}
+
 function withFaqBlock(blocks: Block[], faq: Block): Block[] {
   const last = blocks.at(-1);
   return last?._type === "block.ctaBand" ? [...blocks.slice(0, -1), faq, last] : [...blocks, faq];

@@ -1,4 +1,5 @@
 import { notFound } from "next/navigation";
+import { ownFaqs } from "@/content/ordering-faqs";
 import { displayName, hrefFor, productBySlug } from "@/content/routes";
 import { trail } from "@/lib/breadcrumbs";
 import { getFrontmatter } from "@/lib/content";
@@ -160,7 +161,7 @@ export default async function SkuPage(
           crumbs,
           // FAQPage from the same field the accordion renders (ticket T10,
           // 16 Oct 2026 — supersedes sheet 32 §10's "no FAQ schema on parts").
-          faqs: fm.faqs,
+          faqs: ownFaqs(fm.faqs),
           extra: [
             await skuNode(
               fm,
@@ -229,7 +230,7 @@ export default async function SkuPage(
 
       <SkuDownloads items={fm.downloads} documentation={fm.documentation} h1={fm.h1} />
 
-      <SkuFaq items={fm.faqs} />
+      <SkuFaq items={ownFaqs(fm.faqs)} />
 
       {/* The sheet's four named siblings with their differences when set;
           the category's other parts otherwise. */}
