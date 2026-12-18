@@ -4,6 +4,7 @@ import { Breadcrumb } from "@/components/ui/Breadcrumb";
 import { isFileHref } from "@/lib/downloads";
 import { Img } from "@/components/ui/Img";
 import { Container } from "@/components/ui/Section";
+import { FAQ_PATH } from "@/content/ordering-faqs";
 import type { Compound as CompoundRow, SiteSettings } from "@/content/schemas";
 import {
   SkuCompoundPicker,
@@ -107,13 +108,6 @@ const SAMPLE = {
     body: "Datasheets, dimensioned drawings and 3D models are issued per part on request, under NDA where required. Tell us the part and the format you work in — PDF, DWG, DXF or STEP — and we will send what we hold.",
     ctaLabel: "Request documentation",
   },
-  faqs: [
-    { q: "What is the minimum order quantity for this part?", a: "We supply in bulk. The minimum run is 10,000 pieces per part number, per compound, or quoted against the part where geometry or tooling makes that unrealistic. Prototype and first-article lots sit outside the minimum." },
-    { q: "Can you match a competitor specification or reverse-engineer an existing part?", a: "Yes. Send the physical sample or the drawing and we will produce a dimensioned drawing and confirm compound selection before tooling. A worn part measures smaller than it was made — we dimension to the original intent, not to the wear, and confirm with you first." },
-    { q: "What file formats do you accept for drawings?", a: "PDF, DWG, DXF and STEP. A dimensioned 2D drawing with tolerances is enough to quote; a 3D model helps with tooling. If you only have a sample, send the sample — we will produce the drawing." },
-    { q: "Do you provide material test reports with each shipment?", a: "Yes. Material test reports, dimensional inspection sheets and a certificate of conformance ship with every consignment, and batch records are retained per shipment. Hardness, tensile to ASTM D412 and compression set to ASTM D395 Method B are tested in-house." },
-    { q: "What are your payment and delivery terms for international orders?", a: "TT and LC accepted, discussed per order. Ex-works Nashik or FOB Nhava Sheva, with sea and air freight via established forwarders. Commercial invoice, packing list and certificate of origin are issued with every consignment." },
-  ],
   ctaBody: "Send your drawing or a sample. We confirm compound, hardness and tolerance, then quote against your annual quantity. We respond within 48 hours.",
 } as const;
 
@@ -1070,38 +1064,57 @@ export function SkuDownloads({
 }
 
 /* ══ 10 · FAQ ═════════════════════════════════════════════════════════════ */
+/**
+ * The part's own questions. The ordering and quality questions every part
+ * answers alike are on /faq (re-audit 11 Dec 2026), linked from here rather
+ * than repeated, so a part with none of its own shows the link alone.
+ */
 export function SkuFaq({ items }: { items: readonly { q: string; a: string }[] }) {
-  const list = items.length ? items : SAMPLE.faqs;
+  const faqLink = (
+    <Link
+      href={FAQ_PATH}
+      className="border-accent-400/40 text-accent-400 hover:bg-accent-400/8 mt-6 inline-flex items-center gap-2.5 rounded-md border px-5 py-3 text-sm font-medium transition-colors"
+    >
+      Ordering and quality questions
+      <Arrow />
+    </Link>
+  );
   return (
     <section className="bg-band border-line border-t py-[70px]">
       <Container>
-        <div className="grid gap-12 lg:grid-cols-[minmax(0,22rem)_1fr]">
+        <div className={items.length ? "grid gap-12 lg:grid-cols-[minmax(0,22rem)_1fr]" : undefined}>
           <div>
             <Eyebrow>FAQ</Eyebrow>
-            <h2 className="text-h2 mt-3">Technical &amp; Commercial Questions</h2>
-            <p className="text-ink-4 mt-5 text-sm leading-relaxed">
-              Answers to the most common questions from engineering teams and
-              procurement managers worldwide.
+            <h2 className="text-h2 mt-3">
+              {items.length ? <>Technical &amp; Commercial Questions</> : <>Ordering &amp; Quality Questions</>}
+            </h2>
+            <p className="text-ink-4 mt-5 max-w-[60ch] text-sm leading-relaxed">
+              {items.length
+                ? "Questions about this part. Minimum order, drawings, test reports and export terms are answered once for every part."
+                : "Minimum order, drawings, test reports and export terms are answered once for every part."}
             </p>
+            {faqLink}
           </div>
 
-          {/* Native <details>: answers are in the HTML whether open or not. */}
-          <ul className="space-y-4">
-            {list.map((f) => (
-              <li key={f.q} className="rounded-card border-line border bg-[#0D0F12]">
-                <details className="group">
-                  <summary className="flex cursor-pointer list-none items-center justify-between gap-6 p-5 [&::-webkit-details-marker]:hidden">
-                    {/* The question is a heading (sheet 32 §09: "Questions become <h3>, not <span>"). */}
-                    <h3 className="text-ink text-sm font-medium">{f.q}</h3>
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="text-ink-4 size-4 shrink-0 transition-transform group-open:rotate-180" aria-hidden>
-                      <path d="m6 9 6 6 6-6" />
-                    </svg>
-                  </summary>
-                  <p className="text-ink-4 max-w-[64ch] px-5 pb-5 text-sm leading-relaxed">{f.a}</p>
-                </details>
-              </li>
-            ))}
-          </ul>
+          {items.length > 0 && (
+            /* Native <details>: answers are in the HTML whether open or not. */
+            <ul className="space-y-4">
+              {items.map((f) => (
+                <li key={f.q} className="rounded-card border-line border bg-[#0D0F12]">
+                  <details className="group">
+                    <summary className="flex cursor-pointer list-none items-center justify-between gap-6 p-5 [&::-webkit-details-marker]:hidden">
+                      {/* The question is a heading (sheet 32 §09: "Questions become <h3>, not <span>"). */}
+                      <h3 className="text-ink text-sm font-medium">{f.q}</h3>
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="text-ink-4 size-4 shrink-0 transition-transform group-open:rotate-180" aria-hidden>
+                        <path d="m6 9 6 6 6-6" />
+                      </svg>
+                    </summary>
+                    <p className="text-ink-4 max-w-[64ch] px-5 pb-5 text-sm leading-relaxed">{f.a}</p>
+                  </details>
+                </li>
+              ))}
+            </ul>
+          )}
         </div>
       </Container>
     </section>

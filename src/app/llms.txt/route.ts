@@ -5,6 +5,7 @@ import { getSiteSettings } from "@/lib/settings";
 import { SITE_URL } from "@/lib/seo";
 import { isIndexable } from "@/lib/build-mode";
 import { pathFor } from "@/lib/published-paths";
+import { FAQ_PATH } from "@/content/ordering-faqs";
 import { getAllSlugs, getFrontmatter } from "@/lib/content";
 import { pageTag } from "@/lib/page-source";
 import { productTag } from "@/lib/product-source";
@@ -127,6 +128,9 @@ export async function GET() {
     ].join("\n"),
     "",
     section("Main pages", main),
+    "",
+    // /faq lives in code, not the CMS (src/content/ordering-faqs.ts).
+    `## Buyer questions\n\n- [Ordering and quality questions](${SITE_URL}${FAQ_PATH}): minimum order, drawing formats, reverse-engineering, test reports and export payment terms, answered once for every part.`,
     "",
     section("Product lines", of("productCategory")),
     "",

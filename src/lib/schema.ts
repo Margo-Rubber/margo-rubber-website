@@ -49,6 +49,8 @@ const DEFAULT_SAME_AS = [
   "https://www.instagram.com/margorubberproducts/",
   "https://www.google.com/maps/place/?q=place_id:ChIJjyRECkTr3TsRAPBPxlXi_jM",
   "https://www.wikidata.org/wiki/Q142029599",
+  // The channel's own videos name the company (re-audit 11 Dec 2026, fix n6).
+  "https://www.youtube.com/@margorubberproducts",
 ];
 
 /** Organization.openingHoursSpecification, once confirmed. Empty emits

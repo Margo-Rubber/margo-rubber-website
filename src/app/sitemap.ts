@@ -3,6 +3,7 @@ import { IS_VISION } from "@/lib/build-mode";
 import { SITE_URL } from "@/lib/seo";
 import { publishedRoutes } from "@/lib/published";
 import { landingPaths } from "@/content/industry-landings";
+import { FAQ_PATH } from "@/content/ordering-faqs";
 
 /**
  * /sitemap.xml — every published document except the product tree, which
@@ -55,5 +56,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       changeFrequency: "monthly" as const,
       priority: 0.6,
     })),
+    // /faq lives in code too (src/content/ordering-faqs.ts).
+    { url: `${SITE_URL}${FAQ_PATH}`, changeFrequency: "monthly" as const, priority: 0.5 },
   ];
 }

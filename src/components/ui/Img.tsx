@@ -33,6 +33,7 @@ export function Img({
   sizes,
   fill = false,
   alt,
+  fallbackAlt,
 }: {
   k: string;
   className?: string;
@@ -44,6 +45,12 @@ export function Img({
    * whose meaning depends on where it sits (the logo inside the home link).
    */
   alt?: string;
+  /**
+   * Used only when the registry/CMS alt is empty: a product photo whose
+   * upload has no alt text still gets a name (re-audit 11 Dec: 134 empty
+   * alts, the industry product cards among them).
+   */
+  fallbackAlt?: string;
 }) {
   const stock = getImage(k);
   const uploaded = useImageOverride(k);
@@ -51,7 +58,8 @@ export function Img({
   const base = uploaded
     ? { src: uploaded.url, alt: uploaded.alt, w: uploaded.w, h: uploaded.h, blur: uploaded.blur }
     : stock;
-  const img = alt === undefined ? base : { ...base, alt };
+  const img =
+    alt !== undefined ? { ...base, alt } : !base.alt && fallbackAlt ? { ...base, alt: fallbackAlt } : base;
 
   /**
    * No blur-up placeholders (placeholder="empty", Next's default) — D2,

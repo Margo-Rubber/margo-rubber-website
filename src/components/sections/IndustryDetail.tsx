@@ -208,6 +208,7 @@ export function ComponentTabs({ items, footnote }: { items: Component[]; footnot
                     <div className="relative aspect-[4/3] overflow-hidden bg-[#F3F7F8]">
                       <Img
                         k={c.image}
+                        fallbackAlt={c.name}
                         fill
                         sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 400px"
                         className="margo-ind-card-img object-contain"
@@ -252,6 +253,7 @@ export function ComponentTabs({ items, footnote }: { items: Component[]; footnot
             <div className="relative aspect-[4/3] overflow-hidden bg-white">
               <Img
                 k={c.image}
+                fallbackAlt={c.name}
                 fill
                 sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 400px"
                 className="margo-ind-card-img object-cover"
