@@ -1182,7 +1182,7 @@ export function SkuCompoundLinks({ links }: { links: readonly { href: string; la
         <h2 className="text-h3 mt-3">Other parts we mould in the same compounds</h2>
         <ul className="mt-6 grid gap-x-8 gap-y-3 sm:grid-cols-2 lg:grid-cols-3">
           {links.map((l) => (
-            <li key={l.href} className="text-sm">
+            <li key={l.label} className="text-sm">
               <Link href={l.href} className="text-ink hover:text-accent-400 font-medium transition-colors">
                 {l.label}
               </Link>

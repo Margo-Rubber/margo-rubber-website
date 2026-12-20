@@ -8,6 +8,12 @@
  * quotes and non-breaking spaces included. A miss names the page and the
  * string. The copy pass is a diff, not a glance.
  *
+ * When copy is changed on purpose after a sheet was applied (a CMS
+ * migration, a rewrite, questions moved to /faq), take the old strings out
+ * of the expect file and record them, with where they went, in
+ * scripts/sheets/expect-pruned/<date>.json. The 20 Dec 2026 pass removed
+ * 997 such strings; the rest are still checked.
+ *
  *   node scripts/check-copy.mts             (BASE_URL=http://localhost:3000)
  */
 
@@ -28,8 +34,9 @@ const ROUTE: Record<string, string> = {
   "caseStudiesPage-case-studies": "/case-studies",
   "whyMargoPage-why-margo": "/why-margo",
   "siteFooter-footer": "/",
-  // The certification strip (settings) is checked where it is placed.
-  "siteSettings-settings": "/products/diaphragms",
+  // The certification strip (settings) is checked where it is placed. It
+  // left /products/diaphragms; the part pages carry it in full (20 Dec 2026).
+  "siteSettings-settings": "/products/oil-seals/nbr",
 };
 const routeFor = (id: string) => {
   if (ROUTE[id]) return ROUTE[id];

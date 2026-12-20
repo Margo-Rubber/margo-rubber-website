@@ -26,6 +26,7 @@ import { readFileSync, writeFileSync, existsSync } from "node:fs";
 import { pathFor, NO_ROUTE } from "../src/lib/published-paths.ts";
 import { REDIRECTS } from "../src/content/redirects.ts";
 import type { Instruction } from "./sheets/parse-techseo.mts";
+import { ownFaqs as ownPageFaqs } from "../src/content/ordering-faqs.ts";
 
 const BASE = process.env.BASE_URL ?? "http://localhost:3000";
 const REPORT = process.argv.includes("--report");
@@ -97,6 +98,15 @@ const hasLink = (p: Page, href: string, phrase?: string) => {
   return hit.some((l) => l.text.toLowerCase().includes(ph));
 };
 
+/**
+ * A page's own questions. The five ordering and quality questions repeated
+ * on part and category pages moved to /faq on 18 Dec 2026 (4e07989); the
+ * stored copies stay on the documents but no longer render there.
+ */
+async function ownFaqs(route: string) {
+  return ownPageFaqs(docByRoute.get(route)?.faqs ?? []);
+}
+
 /* ── The rules ──────────────────────────────────────────────────────────── */
 type Rule = (i: Instruction, p: Page, route: string) => Result | null | Promise<Result | null>;
 const pass = (note?: string): Result => ({ status: "pass", note });
@@ -112,18 +122,18 @@ const RULES: Rule[] = [
     return canonical === "https://www.margorubber.com/contact" ? pass("canonical is /contact") : fail(`canonical is ${canonical}`);
   },
   // Questions are <h3>, answers <p>
-  (i, p, route) => {
+  async (i, p, route) => {
     if (!/questions? (become|are|as) <h3>|<h3> for (each|every) question|question[^.]{0,40}<h3>/i.test(i.text)) return null;
-    const faqs = docByRoute.get(route)?.faqs ?? [];
-    if (!faqs.length) return na("the page has no questions");
+    const faqs = await ownFaqs(route);
+    if (!faqs.length) return na("the page's questions are the shared ones, on /faq");
     const h3s = [...p.body.matchAll(/<h3\b[^>]*>([\s\S]*?)<\/h3>/g)].map((m) => strip(m[1]));
     const missing = faqs.filter((f) => !h3s.some((h) => h.includes(strip(f.q))));
     return missing.length ? fail(`${missing.length} question(s) not in an <h3>: "${missing[0].q.slice(0, 50)}"`) : pass(`${faqs.length} questions in <h3>`);
   },
   // All N answers/panels/cards in the DOM at first paint
-  (i, p, route) => {
+  async (i, p, route) => {
     if (!/in the DOM at first paint|all .{0,30}in the DOM/i.test(i.text)) return null;
-    const faqs = docByRoute.get(route)?.faqs ?? [];
+    const faqs = await ownFaqs(route);
     if (/answers?/i.test(i.text) && faqs.length) {
       const missing = faqs.filter((f) => !p.text.includes(strip(f.a).slice(0, 60)));
       return missing.length ? fail(`${missing.length} answer(s) not in the HTML`) : pass(`${faqs.length} answers in the HTML`);
@@ -141,7 +151,13 @@ const RULES: Rule[] = [
   // Download labels
   (i, p) => {
     if (!/never label a control .download.|download button|dead download/i.test(i.text)) return null;
-    const dead = p.links.filter((l) => /^download\b/i.test(l.text) && !/\.pdf(\?|$)/i.test(l.href));
+    // A file of any kind is a download (the guide tables are CSV). "Download
+    // Catalogue" may open the catalogue form when the page carries the PDF
+    // it hands over on submit.
+    const hasCatalogue = /\.pdf\?dl=/.test(p.html);
+    const dead = p.links.filter(
+      (l) => /^download\b/i.test(l.text) && !/\.(pdf|csv|xlsx?|zip|step|stp|dxf)(\?|$)/i.test(l.href) && !(l.href === "#catalogue" && hasCatalogue),
+    );
     return dead.length ? fail(`"${dead[0].text}" → ${dead[0].href || "(nothing)"}`) : pass("no Download control without a file");
   },
   // NAP
@@ -165,9 +181,15 @@ const RULES: Rule[] = [
   // Organization only on the homepage
   (i, p, route) => {
     if (!/organization node on the homepage|emits nothing\. the organization|footer emits nothing/i.test(i.text)) return null;
-    if (route === "/") return pass("the homepage carries the Organization node");
-    const org = p.ld.find((n) => (n as { "@type"?: string; address?: unknown })["@type"] === "Organization" && (n as { address?: unknown }).address);
-    return org ? fail("a full Organization node is emitted off the homepage") : pass("Organization by @id only");
+    // Superseded on 3 Nov 2026 (7c4c19d): the one Organization node is emitted
+    // on every page, under the same @id, so /about's Person.worksFor and every
+    // page's publisher resolve. What still fails: a second, different entity.
+    const orgs = p.ld.filter((n) => (n as { "@type"?: string })["@type"] === "Organization") as { "@id"?: string }[];
+    if (!orgs.length) return route === "/" ? fail("no Organization node on the homepage") : pass("Organization by @id only");
+    const ids = new Set(orgs.map((o) => o["@id"]));
+    return ids.size === 1 && [...ids][0] === "https://www.margorubber.com/#organization"
+      ? pass("one Organization, the shared #organization node")
+      : fail(`Organization nodes: ${[...ids].join(", ")}`);
   },
   // "View part"
   (i, p) => (/never .view part.|not .view part./i.test(i.text) ? (p.links.some((l) => /^view part$/i.test(l.text)) ? fail('a "View part" link') : pass('no "View part" anchors')) : null),
@@ -199,12 +221,16 @@ const RULES: Rule[] = [
   (i, p, route) => {
     if (!/hasCredential/i.test(i.text)) return null;
     const t = ldText(p);
-    if (route !== "/") return /hasCredential/.test(t) ? fail("hasCredential off the homepage") : pass("no hasCredential here");
-    return /IATF|14001|45001|NORSOK/.test(t.match(/"hasCredential":\[[^\]]*\]/)?.[0] ?? "") ? fail("an unheld credential in hasCredential") : pass("only the held certification");
+    // The shared Organization node (above) carries hasCredential on every
+    // page, so the test is the same everywhere: nothing unheld in it.
+    void route;
+    return /IATF|14001|45001|13485|AS9100|NORSOK/.test(t.match(/"hasCredential":\[[^\]]*\]/)?.[0] ?? "") ? fail("an unheld credential in hasCredential") : pass("only the held certification");
   },
   // material lists all eight
   (i, p) => {
     if (!/all eight compounds go in material|material.{0,40}eight/i.test(i.text)) return null;
+    // "…the three live compounds, not all eight" asks for the opposite; read by hand.
+    if (/not all eight/i.test(i.text)) return null;
     const prod = p.ld.find((n) => (n as { "@type"?: string })["@type"] === "Product") as { material?: string[] } | undefined;
     if (!prod) return na("no Product node on this page");
     return prod.material?.length === 8 ? pass("material lists eight") : fail(`material lists ${prod.material?.length ?? 0}`);

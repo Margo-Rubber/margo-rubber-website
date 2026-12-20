@@ -18,6 +18,13 @@ jobs:
   checks:
     runs-on: ubuntu-latest
     timeout-minutes: 20
+    # Build the site as production serves it. Without this the build keeps the
+    # pre-launch rule (src/lib/build-mode.ts): most pages read as unpublished,
+    # the sitemaps shrink to a handful of URLs and related-guide cards drop
+    # out, so the content checks test a site nobody sees. A public build
+    # flag, not a secret.
+    env:
+      NEXT_PUBLIC_SITE_LIVE: "true"
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
