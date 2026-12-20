@@ -5602,5 +5602,97 @@
  "*:verify the part value lands in the form field it": {
   "status": "met",
   "why": "verified in the browser: ?part= pre-fills the details field and via_part"
+ },
+ "18_Product_Extrusion_Profiles#03:real table markup with caption extrusion compoun": {
+  "status": "open",
+  "why": "waits on Margo's extrusion compound table (also blocks ticket P04 on this page)"
+ },
+ "18_Product_Extrusion_Profiles#03:this table should be the source the other ten ca": {
+  "status": "open",
+  "why": "waits on Margo's extrusion compound table (also blocks ticket P04 on this page)"
+ },
+ "18_Product_Extrusion_Profiles#03:no additionalproperty for the temperature ranges": {
+  "status": "open",
+  "why": "waits on Margo's extrusion compound table (also blocks ticket P04 on this page)"
+ },
+ "18_Product_Extrusion_Profiles#03:overflow four columns will not fit 375 px overfl": {
+  "status": "open",
+  "why": "the extrusion compound table waits on Margo's compound data; the wrapper ships with the table"
+ },
+ "SKU_11_internal-fit#02:no additionalproperty until the values are real": {
+  "status": "na",
+  "why": "superseded by dev ticket T09 (18 Oct 2026): the part's own spec-table values (hardness, temperature, standard), as the buyer reads them on the page, go in Product.additionalProperty; no offers, no price"
+ },
+ "SKU_12_seal-filler-cap-o-rings#02:no additionalproperty until the values are real": {
+  "status": "na",
+  "why": "superseded by dev ticket T09 (18 Oct 2026): the part's own spec-table values (hardness, temperature, standard), as the buyer reads them on the page, go in Product.additionalProperty; no offers, no price"
+ },
+ "SKU_13_compression-pump-inlays#02:no additionalproperty until the values are real": {
+  "status": "na",
+  "why": "superseded by dev ticket T09 (18 Oct 2026): the part's own spec-table values (hardness, temperature, standard), as the buyer reads them on the page, go in Product.additionalProperty; no offers, no price"
+ },
+ "SKU_16_fkm-compression-pump-inlays#02:no additionalproperty until the values are real ": {
+  "status": "na",
+  "why": "superseded by dev ticket T09 (18 Oct 2026): the part's own spec-table values (hardness, temperature, standard), as the buyer reads them on the page, go in Product.additionalProperty; no offers, no price"
+ },
+ "SKU_14_oil-seals-epdm#02:no additionalproperty until the values are real": {
+  "status": "na",
+  "why": "superseded by dev ticket T09 (18 Oct 2026): the part's own spec-table values (hardness, temperature, standard), as the buyer reads them on the page, go in Product.additionalProperty; no offers, no price"
+ },
+ "SKU_15_oil-seals-fkm#02:no additionalproperty until the values are real": {
+  "status": "na",
+  "why": "superseded by dev ticket T09 (18 Oct 2026): the part's own spec-table values (hardness, temperature, standard), as the buyer reads them on the page, go in Product.additionalProperty; no offers, no price"
+ },
+ "SKU_17_oil-seals-nbr#02:no additionalproperty until the values are real": {
+  "status": "na",
+  "why": "superseded by dev ticket T09 (18 Oct 2026): the part's own spec-table values (hardness, temperature, standard), as the buyer reads them on the page, go in Product.additionalProperty; no offers, no price"
+ },
+ "SKU_18_oil-seals-silicone#02:no additionalproperty until the values are real": {
+  "status": "na",
+  "why": "superseded by dev ticket T09 (18 Oct 2026): the part's own spec-table values (hardness, temperature, standard), as the buyer reads them on the page, go in Product.additionalProperty; no offers, no price"
+ },
+ "SKU_19_ac-flaps#02:no additionalproperty until the values are real": {
+  "status": "na",
+  "why": "superseded by dev ticket T09 (18 Oct 2026): the part's own spec-table values (hardness, temperature, standard), as the buyer reads them on the page, go in Product.additionalProperty; no offers, no price"
+ },
+ "SKU_20_big-support-pad#02:no additionalproperty until the values are real": {
+  "status": "na",
+  "why": "superseded by dev ticket T09 (18 Oct 2026): the part's own spec-table values (hardness, temperature, standard), as the buyer reads them on the page, go in Product.additionalProperty; no offers, no price"
+ },
+ "SKU_22_boot-tailgate-switch#02:no additionalproperty until the values are real": {
+  "status": "na",
+  "why": "superseded by dev ticket T09 (18 Oct 2026): the part's own spec-table values (hardness, temperature, standard), as the buyer reads them on the page, go in Product.additionalProperty; no offers, no price"
+ },
+ "SKU_23_c-pad#02:no additionalproperty until the values are real": {
+  "status": "na",
+  "why": "superseded by dev ticket T09 (18 Oct 2026): the part's own spec-table values (hardness, temperature, standard), as the buyer reads them on the page, go in Product.additionalProperty; no offers, no price"
+ },
+ "SKU_24_epdm-pad#02:no additionalproperty until the values are real": {
+  "status": "na",
+  "why": "superseded by dev ticket T09 (18 Oct 2026): the part's own spec-table values (hardness, temperature, standard), as the buyer reads them on the page, go in Product.additionalProperty; no offers, no price"
+ },
+ "SKU_27_l-pad#02:no additionalproperty until the values are real": {
+  "status": "na",
+  "why": "superseded by dev ticket T09 (18 Oct 2026): the part's own spec-table values (hardness, temperature, standard), as the buyer reads them on the page, go in Product.additionalProperty; no offers, no price"
+ },
+ "SKU_28_oil-filler-cap#02:no additionalproperty until the values are real ": {
+  "status": "na",
+  "why": "superseded by dev ticket T09 (18 Oct 2026): the part's own spec-table values (hardness, temperature, standard), as the buyer reads them on the page, go in Product.additionalProperty; no offers, no price"
+ },
+ "SKU_29_oil-seal-filler-cap#02:no additionalproperty emitted from two urls at o": {
+  "status": "na",
+  "why": "superseded by dev ticket T09 (18 Oct 2026): the part's own spec-table values (hardness, temperature, standard), as the buyer reads them on the page, go in Product.additionalProperty; no offers, no price"
+ },
+ "SKU_30_radiator-shroud-flaps#02:no additionalproperty until the values are real": {
+  "status": "na",
+  "why": "superseded by dev ticket T09 (18 Oct 2026): the part's own spec-table values (hardness, temperature, standard), as the buyer reads them on the page, go in Product.additionalProperty; no offers, no price"
+ },
+ "SKU_31_rubber-plungers#02:no additionalproperty until the values are real ": {
+  "status": "na",
+  "why": "superseded by dev ticket T09 (18 Oct 2026): the part's own spec-table values (hardness, temperature, standard), as the buyer reads them on the page, go in Product.additionalProperty; no offers, no price"
+ },
+ "19_Product_Sponge_Foam_Rubber#04:overflow five columns will not fit 375 px overfl": {
+  "status": "open",
+  "why": "the extrusion compound table waits on Margo's compound data; the wrapper ships with the table"
  }
 }

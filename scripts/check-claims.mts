@@ -33,7 +33,9 @@ const noSanity = process.argv.includes("--no-sanity");
 type Hit = { source: string; pattern: string; match: string; context: string };
 const hits: Hit[] = [];
 
-function scanText(source: string, text: string) {
+function scanText(rawSource: string, text: string) {
+  // Forward slashes on every OS, so a Windows run matches the baseline.
+  const source = rawSource.replace(/\\/g, "/");
   for (const h of claimHits(text)) {
     hits.push({
       source,

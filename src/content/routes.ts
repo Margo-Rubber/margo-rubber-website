@@ -22,7 +22,9 @@
  * → /products/bushes, Transport — Rail & Marine → /industries/transport.
  */
 
-import { INSIGHTS_INDEXABLE } from "@/content/press";
+// Relative, with the extension: scripts/check-matrix.mts loads this file in
+// plain Node, which knows neither the "@/" alias nor extensionless paths.
+import { INSIGHTS_INDEXABLE } from "./press.ts";
 
 export type RouteEntry = {
   slug: string;

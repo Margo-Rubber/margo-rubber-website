@@ -1,0 +1,4124 @@
+{
+ "date": "2026-12-20",
+ "why": "Strings no longer on their page after deliberate copy changes (CMS migrations, the medical rewrite, shared questions moved to /faq). Pruned so check:copy guards the copy that is live.",
+ "removed": {
+  "aboutPage-about": [
+   {
+    "string": "Markets Screened and Scored",
+    "now": "not on the site"
+   },
+   {
+    "string": "Country Playbooks Written",
+    "now": "not on the site"
+   },
+   {
+    "string": ">99%",
+    "now": "not on the site"
+   },
+   {
+    "string": "ON-TIME DELIVERY",
+    "now": "not on the site"
+   },
+   {
+    "string": "Main production floor · Nashik",
+    "now": "not on the site"
+   },
+   {
+    "string": "What We Hold,",
+    "now": "not on the site"
+   },
+   {
+    "string": "and What Is Still Coming.",
+    "now": "not on the site"
+   },
+   {
+    "string": "What We Hold,",
+    "now": "not on the site"
+   },
+   {
+    "string": "and What Is Still Coming.",
+    "now": "not on the site"
+   },
+   {
+    "string": "Reply in one business day",
+    "now": "not on the site"
+   },
+   {
+    "string": "Quotation and feasibility report in 48 hours",
+    "now": "not on the site"
+   },
+   {
+    "string": "Design-for-manufacture review at no cost",
+    "now": "on /products"
+   }
+  ],
+  "caseStudiesPage-case-studies": [
+   {
+    "string": "Certified Quality Management · certificate 09111526A",
+    "now": "not on the site"
+   }
+  ],
+  "certificationsPage-certifications": [
+   {
+    "string": "Compression moulding bay · Nashik plant",
+    "now": "not on the site"
+   }
+  ],
+  "contactPage-contact": [
+   {
+    "string": "Mon–Sat · 09:30–18:30 IST",
+    "now": "not on the site"
+   },
+   {
+    "string": "Mon–Sat · 09:30–18:30 IST",
+    "now": "not on the site"
+   }
+  ],
+  "exportPage-export": [
+   {
+    "string": "UK importers and distributors buy moulded and extruded rubber components from Margo Rubber Products under an ISO 9001:2015 quality system. Post-Brexit import procedure follows the UK Global Tariff, separate from EU rules, and we work with forwarders experienced in that regime.",
+    "now": "not on the site"
+   },
+   {
+    "string": "AU · GB · AE · SA · MY · US · SG · KE · TZ · +86 MORE",
+    "now": "not on the site"
+   },
+   {
+    "string": "Rubber Components,",
+    "now": "not on the site"
+   },
+   {
+    "string": "Exported from Nashik.",
+    "now": "not on the site"
+   },
+   {
+    "string": "Margo Rubber Products ships precision moulded and extruded rubber components from Nashik, India under an ISO 9001:2015 quality system, FOB Nhava Sheva or CIF to your port. Nine markets have a country-level sourcing playbook below — duty treatment, certificate requirements, transit time and destination port. Click a lane to jump to yours.",
+    "now": "not on the site"
+   }
+  ],
+  "homePage-home": [
+   {
+    "string": "Margo Rubber Products is a rubber component manufacturer in Nashik, India, moulding and extruding O-rings, oil seals, gaskets and bellows to customer drawing in eight compounds. Certified to ISO 9001:2015 for moulded rubber components. Five million components a month, FOB Nhava Sheva. Quotation in 48 hours.",
+    "now": "not on the site"
+   },
+   {
+    "string": "AS568 / ISO 3601 / METRIC",
+    "now": "not on the site"
+   },
+   {
+    "string": "ROTARY SHAFT / LIP / FKM",
+    "now": "not on the site"
+   },
+   {
+    "string": "FLAT / PROFILE / FOAM",
+    "now": "not on the site"
+   },
+   {
+    "string": "SUSPENSION / CENTRE / FLANGED",
+    "now": "not on the site"
+   },
+   {
+    "string": "BUMPER / DUST / PROTECTIVE",
+    "now": "not on the site"
+   },
+   {
+    "string": "SINCE 2005 · NASHIK, INDIA · ISO 9001:2015 CERTIFIED",
+    "now": "not on the site"
+   },
+   {
+    "string": "EST. 2005 · NASHIK, INDIA",
+    "now": "not on the site"
+   },
+   {
+    "string": "Certificate 09111526A, issued by Integral Certification Ltd, valid to 21 February 2027. Scope covers the manufacture of moulded rubber components; extension to the extruded and cellular lines is in hand.",
+    "now": "not on the site"
+   },
+   {
+    "string": "for Nine Industries",
+    "now": "not on the site"
+   }
+  ],
+  "industriesHub-industries": [
+   {
+    "string": "for Eleven Industries",
+    "now": "on /"
+   },
+   {
+    "string": "Precision moulded and extruded rubber components, manufactured in Nashik, India under ISO 9001:2015, supplied to demanding sectors across eleven core industries.",
+    "now": "not on the site"
+   },
+   {
+    "string": "Eleven Industries,",
+    "now": "not on the site"
+   }
+  ],
+  "industry-agriculture": [
+   {
+    "string": "View Certifications",
+    "now": "on /case-studies"
+   },
+   {
+    "string": "Bonded and unbonded variants",
+    "now": "not on the site"
+   },
+   {
+    "string": "Natural rubber — best abrasion resistance of the eight compounds we mix",
+    "now": "not on the site"
+   },
+   {
+    "string": "Bore and OD to drawing",
+    "now": "not on the site"
+   },
+   {
+    "string": "Long-run batch consistency",
+    "now": "not on the site"
+   },
+   {
+    "string": "Request Specs for Bushes & Bushings",
+    "now": "not on the site"
+   },
+   {
+    "string": "Request Specs for Anti-Vibration Mounts",
+    "now": "not on the site"
+   },
+   {
+    "string": "Request Specs for Bellows & Boots",
+    "now": "not on the site"
+   },
+   {
+    "string": "Request Specs for Diaphragms",
+    "now": "not on the site"
+   },
+   {
+    "string": "Request Specs for Gaskets",
+    "now": "not on the site"
+   },
+   {
+    "string": "Request Specs for O-Rings",
+    "now": "not on the site"
+   },
+   {
+    "string": "Request Specs for Oil Seals",
+    "now": "not on the site"
+   },
+   {
+    "string": "Request Specs for Pads, Stoppers & Caps",
+    "now": "not on the site"
+   },
+   {
+    "string": "Nashik, Maharashtra, India",
+    "now": "on /press"
+   },
+   {
+    "string": "ISO 9001:2015 certified manufacturing facility · certificate 09111526A",
+    "now": "not on the site"
+   }
+  ],
+  "industry-automotive": [
+   {
+    "string": "TIER-1 OEM SUPPLIER · DRAWING-MATCHED PRODUCTION",
+    "now": "not on the site"
+   },
+   {
+    "string": "Rubber Parts for Automotive OEMs,",
+    "now": "not on the site"
+   },
+   {
+    "string": "Manufactured in India",
+    "now": "on /, /industries/agriculture, /industries/electrical-electronics"
+   },
+   {
+    "string": "Margo’s largest sector by volume. Moulded rubber components for powertrain, chassis, body and under-bonnet assemblies, produced to your drawing at our ISO 9001:2015 certified plant in Nashik — including AEM, the compound we supply to Mahindra & Mahindra.",
+    "now": "not on the site"
+   },
+   {
+    "string": "View Certifications",
+    "now": "on /case-studies"
+   },
+   {
+    "string": "Bonded and unbonded variants",
+    "now": "not on the site"
+   },
+   {
+    "string": "Bore, OD and durometer to drawing",
+    "now": "not on the site"
+   },
+   {
+    "string": "Supplied to Mahindra & Mahindra",
+    "now": "on /, /products"
+   },
+   {
+    "string": "Request Specs for Bushes & Bushings",
+    "now": "not on the site"
+   },
+   {
+    "string": "Request Specs for Anti-Vibration Mounts",
+    "now": "not on the site"
+   },
+   {
+    "string": "Request Specs for Pads, Stoppers & Caps",
+    "now": "not on the site"
+   },
+   {
+    "string": "Request Specs for Oil Seals",
+    "now": "not on the site"
+   },
+   {
+    "string": "Request Specs for O-Rings",
+    "now": "not on the site"
+   },
+   {
+    "string": "Request Specs for Gaskets",
+    "now": "not on the site"
+   },
+   {
+    "string": "Request Specs for Grommets",
+    "now": "not on the site"
+   },
+   {
+    "string": "Request Specs for Bellows & Boots",
+    "now": "not on the site"
+   },
+   {
+    "string": "Nashik, Maharashtra, India",
+    "now": "on /press"
+   },
+   {
+    "string": "ISO 9001:2015 certified manufacturing facility",
+    "now": "not on the site"
+   }
+  ],
+  "industry-construction": [
+   {
+    "string": "Extruded EPDM glazing and weatherseal profiles, cellular expansion joint seals, building-services gaskets and vibration mounts for plant — extruded and moulded to your drawing at our ISO 9001:2015 plant in Nashik. Compounded in-house, so the ozone and UV resistance a facade needs for twenty years is formulated rather than bought in.",
+    "now": "not on the site"
+   },
+   {
+    "string": "Dimensional Standards, Not Approvals",
+    "now": "not on the site"
+   },
+   {
+    "string": "Standard",
+    "now": "on /export, /industries, /industries/oil-gas"
+   },
+   {
+    "string": "Covers",
+    "now": "on /industries/automotive, /industries/mining, /resources"
+   },
+   {
+    "string": "Our position",
+    "now": "not on the site"
+   },
+   {
+    "string": "ASTM C864",
+    "now": "not on the site"
+   },
+   {
+    "string": "Dense elastomeric compression seal gaskets, setting blocks and spacers — the solid glazing sections",
+    "now": "not on the site"
+   },
+   {
+    "string": "We mould and extrude to it",
+    "now": "not on the site"
+   },
+   {
+    "string": "ASTM C509",
+    "now": "not on the site"
+   },
+   {
+    "string": "Elastomeric cellular preformed gasket and sealing material — the sponge glazing sections",
+    "now": "not on the site"
+   },
+   {
+    "string": "We extrude to it",
+    "now": "not on the site"
+   },
+   {
+    "string": "ASTM C1115",
+    "now": "not on the site"
+   },
+   {
+    "string": "Dense elastomeric silicone rubber gaskets and accessories",
+    "now": "not on the site"
+   },
+   {
+    "string": "Where silicone is specified",
+    "now": "not on the site"
+   },
+   {
+    "string": "Rubber sealing rings for gas mains, water mains and sewers",
+    "now": "not on the site"
+   },
+   {
+    "string": "Supplied — see /industries/water-fluid-management",
+    "now": "not on the site"
+   },
+   {
+    "string": "Elastomeric seals for water supply and drainage pipe joints",
+    "now": "not on the site"
+   },
+   {
+    "string": "Supplied",
+    "now": "on /, /products, /products/anti-vibration-mounts/cv-suspension-bump-stop"
+   },
+   {
+    "string": "ASTM D2000",
+    "now": "on /about, /resources/fkm-vs-nbr-oil-seal-guide, /resources/gasket-material-selection-guide"
+   },
+   {
+    "string": "Line-callout classification for the compound itself",
+    "now": "not on the site"
+   },
+   {
+    "string": "We quote against a callout if you have one",
+    "now": "not on the site"
+   },
+   {
+    "string": "ISO 3302-1",
+    "now": "on /, /about, /legal/disclaimer"
+   },
+   {
+    "string": "Dimensional tolerances — class E1–E3 extruded, M1–M4 moulded",
+    "now": "not on the site"
+   },
+   {
+    "string": "Tolerance follows the section",
+    "now": "on /about, /legal/disclaimer, /products/bonded-components"
+   },
+   {
+    "string": "Ozone resistance test method",
+    "now": "not on the site"
+   },
+   {
+    "string": "Tested at our NABL partner laboratory",
+    "now": "not on the site"
+   },
+   {
+    "string": "IRC:83 · IS 15462 · EN 1337-3",
+    "now": "not on the site"
+   },
+   {
+    "string": "Structural elastomeric bearings",
+    "now": "not on the site"
+   },
+   {
+    "string": "Not held. See section 06",
+    "now": "not on the site"
+   },
+   {
+    "string": "IS 3809 · BS 476 · EN 1366",
+    "now": "not on the site"
+   },
+   {
+    "string": "Fire resistance of building elements",
+    "now": "not on the site"
+   },
+   {
+    "string": "Not held. See section 06",
+    "now": "not on the site"
+   },
+   {
+    "string": "Four Things We Will Not Quote",
+    "now": "not on the site"
+   },
+   {
+    "string": "Rubber appears in parts of a building where the product is not really rubber, it is a certified assembly. We would rather tell you now than at qualification.",
+    "now": "not on the site"
+   },
+   {
+    "string": "Not supplied",
+    "now": "not on the site"
+   },
+   {
+    "string": "Why",
+    "now": "on /, /export, /resources/india-vs-china-rubber-sourcing"
+   },
+   {
+    "string": "What we can do",
+    "now": "not on the site"
+   },
+   {
+    "string": "A structural product type-tested and load-certified to IRC:83 Section IX, IS 15462 or EN 1337-3. We hold no structural product approval and a bearing sits under a deck.",
+    "now": "not on the site"
+   },
+   {
+    "string": "Plain rubber bearing pads and acoustic isolation pads for non-structural duty, quoted against your load and area",
+    "now": "not on the site"
+   },
+   {
+    "string": "Fire-rated and intumescent seals",
+    "now": "not on the site"
+   },
+   {
+    "string": "A fire rating is certified against a specific tested assembly by a third-party laboratory to IS 3809, BS 476 or EN 1366. A flame-retardant compound is not a fire rating and we will not let the two be confused.",
+    "now": "not on the site"
+   },
+   {
+    "string": "Flame-retardant neoprene grades where the specification asks for a compound property rather than a tested assembly. Third-party testing arranged on request",
+    "now": "not on the site"
+   },
+   {
+    "string": "EPDM roofing membrane systems",
+    "now": "not on the site"
+   },
+   {
+    "string": "Single-ply roofing is a warranted system with installer certification behind it. The warranty is the product.",
+    "now": "not on the site"
+   },
+   {
+    "string": "Closed-cell EPDM tape, upstand and penetration seals, and termination detailing that goes with someone else’s membrane",
+    "now": "not on the site"
+   },
+   {
+    "string": "PVC waterstops",
+    "now": "not on the site"
+   },
+   {
+    "string": "PVC is not a vulcanised rubber and we do not extrude it — the same reason we decline polyurethane liners and polyurethane hydraulic seals.",
+    "now": "not on the site"
+   },
+   {
+    "string": "Rubber waterstops and construction-joint seals in EPDM or natural rubber, where the specification permits them",
+    "now": "not on the site"
+   },
+   {
+    "string": "Integral Certification Ltd · Valid to 21 February 2027",
+    "now": "on /resources/sponge-foam-datasheet, /products/extrusion/rear-windscreen-glazing-rubber, /products/gaskets/epdm"
+   },
+   {
+    "string": "Scope: rubber moulded components — quality management, not a product approval",
+    "now": "on /about, /products, /resources/sponge-foam-datasheet"
+   },
+   {
+    "string": "IATF 16949 — upgrade in progress, certification targeted by end 2026",
+    "now": "on /resources/sponge-foam-datasheet, /products/grommets/3-pin-hole-pad, /products/grommets/internal-fit"
+   },
+   {
+    "string": "ISO 14001 and ISO 45001 — targeted 2027",
+    "now": "on /resources/sponge-foam-datasheet, /products/grommets/3-pin-hole-pad, /products/grommets/internal-fit"
+   },
+   {
+    "string": "09 · ENQUIRIES",
+    "now": "on /products/seals"
+   }
+  ],
+  "industry-electrical-electronics": [
+   {
+    "string": "View Certifications",
+    "now": "on /case-studies"
+   },
+   {
+    "string": "Panel hole and thickness to drawing",
+    "now": "not on the site"
+   },
+   {
+    "string": "Open, blind and multi-hole",
+    "now": "not on the site"
+   },
+   {
+    "string": "Flame-retardant compounds on request",
+    "now": "not on the site"
+   },
+   {
+    "string": "3-pin hole pads available",
+    "now": "not on the site"
+   },
+   {
+    "string": "Request Specs for Grommets",
+    "now": "not on the site"
+   },
+   {
+    "string": "Request Specs for Gaskets",
+    "now": "not on the site"
+   },
+   {
+    "string": "Request Specs for Pads, Stoppers & Caps",
+    "now": "not on the site"
+   },
+   {
+    "string": "Request Specs for Sponge & Foam Rubber",
+    "now": "not on the site"
+   },
+   {
+    "string": "Request Specs for Extrusion Profiles",
+    "now": "not on the site"
+   },
+   {
+    "string": "Request Specs for Anti-Vibration Mounts",
+    "now": "not on the site"
+   },
+   {
+    "string": "Request Specs for O-Rings",
+    "now": "not on the site"
+   },
+   {
+    "string": "Nashik, Maharashtra, India",
+    "now": "on /press"
+   },
+   {
+    "string": "ISO 9001:2015 certified manufacturing facility",
+    "now": "not on the site"
+   }
+  ],
+  "industry-hvac": [
+   {
+    "string": "View Certifications",
+    "now": "on /case-studies"
+   },
+   {
+    "string": "Load and deflection to spec",
+    "now": "not on the site"
+   },
+   {
+    "string": "Bonded and unbonded variants",
+    "now": "not on the site"
+   },
+   {
+    "string": "Low-noise isolation",
+    "now": "not on the site"
+   },
+   {
+    "string": "Natural rubber and neoprene — highest fatigue resistance of the eight compounds we mix",
+    "now": "not on the site"
+   },
+   {
+    "string": "Request Specs for Anti-Vibration Mounts",
+    "now": "not on the site"
+   },
+   {
+    "string": "Request Specs for Grommets",
+    "now": "not on the site"
+   },
+   {
+    "string": "Request Specs for Gaskets",
+    "now": "not on the site"
+   },
+   {
+    "string": "Request Specs for Sponge & Foam Rubber",
+    "now": "not on the site"
+   },
+   {
+    "string": "Request Specs for Extrusion Profiles",
+    "now": "not on the site"
+   },
+   {
+    "string": "Request Specs for Bushes & Bushings",
+    "now": "not on the site"
+   },
+   {
+    "string": "Request Specs for O-Rings",
+    "now": "not on the site"
+   },
+   {
+    "string": "Request Specs for Pads, Stoppers & Caps",
+    "now": "not on the site"
+   },
+   {
+    "string": "Nashik, Maharashtra, India",
+    "now": "on /press"
+   },
+   {
+    "string": "ISO 9001:2015 certified manufacturing facility",
+    "now": "not on the site"
+   }
+  ],
+  "industry-medical-devices": [
+   {
+    "string": "OEM COMPONENT SUPPLIER · DRAWING-MATCHED PRODUCTION",
+    "now": "on /industries/agriculture, /industries/electrical-electronics, /industries/hvac"
+   },
+   {
+    "string": "Silicone & Rubber Components for Medical Devices,",
+    "now": "not on the site"
+   },
+   {
+    "string": "Manufactured in India",
+    "now": "on /, /industries/agriculture, /industries/electrical-electronics"
+   },
+   {
+    "string": "Clean-room-compatible rubber components for diagnostic and laboratory equipment, moulded in biocompatible silicone at our ISO 9001:2015 facility in Nashik, India.",
+    "now": "not on the site"
+   },
+   {
+    "string": "View Certifications",
+    "now": "on /case-studies"
+   },
+   {
+    "string": "Fluid-path and static seals for analysers, sample handling and connector assemblies",
+    "now": "not on the site"
+   },
+   {
+    "string": "Biocompatible silicone (VMQ) as standard",
+    "now": "not on the site"
+   },
+   {
+    "string": "AS568 and ISO 3601 sizes",
+    "now": "on /resources/o-ring-size-chart, /products/o-rings"
+   },
+   {
+    "string": "Cut-to-print available",
+    "now": "not on the site"
+   },
+   {
+    "string": "−60 to +220 °C — clears autoclave at 121 to 134 °C",
+    "now": "not on the site"
+   },
+   {
+    "string": "Request Specs for O-Rings",
+    "now": "not on the site"
+   },
+   {
+    "string": "Housing, closure and instrument panel gaskets in biocompatible silicone",
+    "now": "not on the site"
+   },
+   {
+    "string": "Request Specs for Gaskets",
+    "now": "not on the site"
+   },
+   {
+    "string": "Bellows & Boots",
+    "now": "on /industries/agriculture, /industries/automotive, /industries/mining"
+   },
+   {
+    "string": "Protective bellows and covers for actuated mechanisms and sample probes",
+    "now": "not on the site"
+   },
+   {
+    "string": "Request Specs for Bellows & Boots",
+    "now": "not on the site"
+   },
+   {
+    "string": "Valve and metering-pump diaphragms produced against controlled drawing revisions",
+    "now": "not on the site"
+   },
+   {
+    "string": "Request Specs for Diaphragms",
+    "now": "not on the site"
+   },
+   {
+    "string": "Extruded Tubing & Profiles",
+    "now": "not on the site"
+   },
+   {
+    "string": "Silicone tubing for peristaltic and metering pump sets, cut to length",
+    "now": "not on the site"
+   },
+   {
+    "string": "Request Specs for Extruded Tubing & Profiles",
+    "now": "not on the site"
+   },
+   {
+    "string": "Cable and tube pass-through seals for instrument housings and panels",
+    "now": "not on the site"
+   },
+   {
+    "string": "Request Specs for Grommets",
+    "now": "not on the site"
+   },
+   {
+    "string": "Instrument feet, closures, stoppers and bench isolation pads",
+    "now": "not on the site"
+   },
+   {
+    "string": "Request Specs for Pads, Stoppers & Caps",
+    "now": "not on the site"
+   },
+   {
+    "string": "Diagnostic instrumentation",
+    "now": "not on the site"
+   },
+   {
+    "string": "Fluid-path seals and gaskets for analysers and sample-handling equipment, in biocompatible silicone assessed to ISO 10993.",
+    "now": "not on the site"
+   },
+   {
+    "string": "Peristaltic & metering pumps",
+    "now": "not on the site"
+   },
+   {
+    "string": "Laboratory equipment",
+    "now": "not on the site"
+   },
+   {
+    "string": "Housing gaskets, closures, instrument feet and vibration isolation for benchtop instrumentation.",
+    "now": "not on the site"
+   },
+   {
+    "string": "Fluid handling assemblies",
+    "now": "not on the site"
+   },
+   {
+    "string": "Valve diaphragms and connector seals in biocompatible silicone.",
+    "now": "not on the site"
+   },
+   {
+    "string": "Medical and laboratory equipment places specific demands on the materials in the fluid path. Compound selection is driven by biocompatibility requirements, sterilisation method and service temperature.",
+    "now": "not on the site"
+   },
+   {
+    "string": "Biocompatible silicone",
+    "now": "on /industries, /products"
+   },
+   {
+    "string": "Biocompatible silicone compounds for fluid-path and patient-adjacent components, assessed to ISO 10993. Tell us which parts of the standard your device requires and we will confirm what the compound supplier can evidence.",
+    "now": "not on the site"
+   },
+   {
+    "string": "Sterilisation tolerance",
+    "now": "not on the site"
+   },
+   {
+    "string": "Silicone holds −60 to +220 °C, which clears autoclave and steam at 121 to 134 °C with headroom. Tell us if the cycle is gamma or ethylene oxide instead — the method changes which compound is viable.",
+    "now": "not on the site"
+   },
+   {
+    "string": "Low compression set",
+    "now": "on /products/bushes/aem-insulation-bush, /products/oil-seals/silicone, /products/pads-stoppers-caps/glove-box-stopper"
+   },
+   {
+    "string": "Seal geometry and hardness chosen to hold sealing force across repeated assembly and cleaning cycles. Compression set measured to ASTM D395 Method B, which we run in-house.",
+    "now": "not on the site"
+   },
+   {
+    "string": "Clean handling",
+    "now": "not on the site"
+   },
+   {
+    "string": "Clean-room-compatible handling and packaging available on request for sensitive assemblies.",
+    "now": "not on the site"
+   },
+   {
+    "string": "Margo operates dedicated tooling capability for custom rubber components. Send us your OEM drawing, an existing part, or the equipment make and model — we reverse-engineer and produce to your specification.",
+    "now": "on /industries/automotive, /industries/electrical-electronics, /industries/hvac"
+   },
+   {
+    "string": "OEM drawing and sample matching",
+    "now": "on /industries/agriculture, /industries/automotive, /industries/electrical-electronics"
+   },
+   {
+    "string": "Custom mould tooling in-house",
+    "now": "on /industries/agriculture, /industries/automotive, /industries/electrical-electronics"
+   },
+   {
+    "string": "Compound selection by application",
+    "now": "on /industries/agriculture, /industries/automotive, /industries/electrical-electronics"
+   },
+   {
+    "string": "Pre-production sample approval process",
+    "now": "on /industries/automotive, /industries/electrical-electronics, /industries/hvac"
+   },
+   {
+    "string": "Long-run production with consistent batch quality",
+    "now": "on /industries/agriculture, /industries/automotive, /industries/electrical-electronics"
+   },
+   {
+    "string": "Nashik, Maharashtra, India",
+    "now": "on /press"
+   },
+   {
+    "string": "ISO 9001:2015 certified manufacturing facility",
+    "now": "not on the site"
+   },
+   {
+    "string": "Margo Rubber Products holds ISO 9001:2015 certification, certificate 09111526A, issued by Integral Certification Ltd and valid to 21 February 2027. Our quality management system covers incoming raw material inspection, in-process control and outgoing batch documentation.",
+    "now": "on /industries/automotive, /industries/electrical-electronics, /industries/hvac"
+   },
+   {
+    "string": "OEM compliance",
+    "now": "on /industries/automotive, /industries/electrical-electronics, /industries/hvac"
+   },
+   {
+    "string": "Every component produced against a controlled drawing revision. No substitutions without approval.",
+    "now": "on /industries/agriculture, /industries/automotive, /industries/electrical-electronics"
+   },
+   {
+    "string": "Batch traceability",
+    "now": "on /, /industries/automotive, /industries/electrical-electronics"
+   },
+   {
+    "string": "Raw material certificates and batch records retained per shipment. Available to medical device buyers on request.",
+    "now": "not on the site"
+   },
+   {
+    "string": "Direct supply from Nashik to device manufacturers.",
+    "now": "not on the site"
+   },
+   {
+    "string": "Margo Rubber Products exports moulded silicone components directly to diagnostic and laboratory equipment manufacturers, with full export documentation managed from Nashik.",
+    "now": "not on the site"
+   },
+   {
+    "string": "Direct OEM supply chain from Nashik, Maharashtra",
+    "now": "on /industries/agriculture, /industries/electrical-electronics, /industries/hvac"
+   },
+   {
+    "string": "Do you hold FDA or ISO 13485 approval?",
+    "now": "not on the site"
+   },
+   {
+    "string": "Margo Rubber Products holds ISO 9001:2015 certification, certificate 09111526A. We are working toward ISO 13485 certification, targeted for 2027. We are not FDA registered. We supply biocompatible silicone components as a moulding capability; regulatory responsibility for the finished device remains with the manufacturer, and we provide the material certificates, batch records and drawing-revision documentation your device file requires.",
+    "now": "not on the site"
+   },
+   {
+    "string": "Biocompatible silicone (VMQ) is the usual choice, −60 to +220 °C and assessed to ISO 10993. Send your biocompatibility standard reference and sterilisation method — autoclave, gamma or ethylene oxide — and we will confirm the compound and what the supplier can evidence.",
+    "now": "not on the site"
+   },
+   {
+    "string": "Can you support clean-room packaging?",
+    "now": "not on the site"
+   },
+   {
+    "string": "Clean-room-compatible handling and packaging is available on request. Confirm the class and the bagging requirement with your enquiry so we can quote it — it is a per-order arrangement rather than a standing capability.",
+    "now": "not on the site"
+   },
+   {
+    "string": "Is there a minimum order quantity?",
+    "now": "on /industries/electrical-electronics, /industries/hvac, /industries/pumps-valves"
+   },
+   {
+    "string": "Yes — we are a volume manufacturer. Margo produces in bulk against OEM schedules rather than in small lots. Minimum run is 10,000 pieces per part number, per compound, and on larger or more complex parts the minimum is quoted against the part, because the economics are set by tooling and cure time rather than by piece count. Prototype and first-article lots sit outside the minimum and are quoted separately, with a prototype within 48 to 72 hours of an approved drawing.",
+    "now": "not on the site"
+   },
+   {
+    "string": "Send the drawing, an existing part, or the instrument make and model — with the fluid contacted, the sterilisation method and your biocompatibility standard reference. Our engineering team responds within 48 hours with a compound recommendation, dimensional confirmation and a quotation, and confirms what the compound supplier can evidence.",
+    "now": "not on the site"
+   }
+  ],
+  "industry-mining": [
+   {
+    "string": "View Certifications",
+    "now": "on /case-studies"
+   },
+   {
+    "string": "Natural rubber, neoprene or EPDM compound",
+    "now": "not on the site"
+   },
+   {
+    "string": "Load ratings per OEM spec",
+    "now": "not on the site"
+   },
+   {
+    "string": "Bonded or unbonded variants",
+    "now": "not on the site"
+   },
+   {
+    "string": "Highest fatigue resistance of the eight compounds we mix",
+    "now": "not on the site"
+   },
+   {
+    "string": "Request Specs for Anti-Vibration Mounts",
+    "now": "not on the site"
+   },
+   {
+    "string": "Request Specs for Bushes & Bushings",
+    "now": "not on the site"
+   },
+   {
+    "string": "Request Specs for O-Rings",
+    "now": "not on the site"
+   },
+   {
+    "string": "Request Specs for Oil Seals",
+    "now": "not on the site"
+   },
+   {
+    "string": "Request Specs for Gaskets",
+    "now": "not on the site"
+   },
+   {
+    "string": "Request Specs for Bellows & Boots",
+    "now": "not on the site"
+   },
+   {
+    "string": "Request Specs for Grommets",
+    "now": "not on the site"
+   },
+   {
+    "string": "Request Specs for Sponge & Foam Rubber",
+    "now": "not on the site"
+   },
+   {
+    "string": "Nashik, Maharashtra, India",
+    "now": "on /press"
+   },
+   {
+    "string": "ISO 9001:2015 certified manufacturing facility",
+    "now": "not on the site"
+   }
+  ],
+  "industry-oil-gas": [
+   {
+    "string": "View Certifications",
+    "now": "on /case-studies"
+   },
+   {
+    "string": "AS568, ISO 3601, JIS B2401 and DIN 3771 sizes",
+    "now": "on /resources/rubber-components-guide, /industries/automotive/o-rings, /industries/automotive/tier-2-suppliers"
+   },
+   {
+    "string": "FKM to +250 °C for aggressive media",
+    "now": "not on the site"
+   },
+   {
+    "string": "Cut-to-print from approved drawings",
+    "now": "not on the site"
+   },
+   {
+    "string": "Dimensional conformity to ISO 3302-1, class M1 to M4",
+    "now": "on /products/bushes, /products/gaskets, /products/grommets"
+   },
+   {
+    "string": "Request Specs for O-Rings",
+    "now": "not on the site"
+   },
+   {
+    "string": "Request Specs for Oil Seals",
+    "now": "not on the site"
+   },
+   {
+    "string": "Request Specs for Gaskets",
+    "now": "not on the site"
+   },
+   {
+    "string": "Request Specs for Bellows & Boots",
+    "now": "not on the site"
+   },
+   {
+    "string": "Request Specs for Bushes & Bushings",
+    "now": "not on the site"
+   },
+   {
+    "string": "Request Specs for Grommets",
+    "now": "not on the site"
+   },
+   {
+    "string": "Request Specs for Sponge & Foam Rubber",
+    "now": "not on the site"
+   },
+   {
+    "string": "Request Specs for Anti-Vibration Mounts",
+    "now": "not on the site"
+   },
+   {
+    "string": "Nashik, Maharashtra, India",
+    "now": "on /press"
+   },
+   {
+    "string": "ISO 9001:2015 certified manufacturing facility",
+    "now": "not on the site"
+   }
+  ],
+  "industry-pumps-valves": [
+   {
+    "string": "View Certifications",
+    "now": "on /case-studies"
+   },
+   {
+    "string": "ASME B16.21, EN 1514-1 and JIS B2404",
+    "now": "on /industries/oil-gas, /products/gaskets"
+   },
+   {
+    "string": "EPDM, NBR and FKM",
+    "now": "not on the site"
+   },
+   {
+    "string": "Moulded and die-cut",
+    "now": "not on the site"
+   },
+   {
+    "string": "Full material certification",
+    "now": "not on the site"
+   },
+   {
+    "string": "Request Specs for Gaskets",
+    "now": "not on the site"
+   },
+   {
+    "string": "Request Specs for O-Rings",
+    "now": "not on the site"
+   },
+   {
+    "string": "Request Specs for Oil Seals",
+    "now": "not on the site"
+   },
+   {
+    "string": "Request Specs for Diaphragms",
+    "now": "not on the site"
+   },
+   {
+    "string": "Request Specs for Bellows & Boots",
+    "now": "not on the site"
+   },
+   {
+    "string": "Request Specs for Bushes & Bushings",
+    "now": "not on the site"
+   },
+   {
+    "string": "Request Specs for Anti-Vibration Mounts",
+    "now": "not on the site"
+   },
+   {
+    "string": "Request Specs for Extruded Profiles & Cord",
+    "now": "not on the site"
+   },
+   {
+    "string": "Nashik, Maharashtra, India",
+    "now": "on /press"
+   },
+   {
+    "string": "ISO 9001:2015 certified manufacturing facility",
+    "now": "not on the site"
+   }
+  ],
+  "industry-transport": [
+   {
+    "string": "Window, door and hatch seals in extruded EPDM, cellular acoustic insulation, gaskets and vibration mounts — made to the builder’s drawing at our ISO 9001:2015 plant in Nashik. We supply rolling stock builders, integrators and shipyards who hold their own approvals and buy components to their own specification.",
+    "now": "not on the site"
+   },
+   {
+    "string": "What We Hold, and What We Do Not",
+    "now": "not on the site"
+   },
+   {
+    "string": "Standard or approval",
+    "now": "not on the site"
+   },
+   {
+    "string": "Covers",
+    "now": "on /industries/automotive, /industries/mining, /resources"
+   },
+   {
+    "string": "Our position",
+    "now": "not on the site"
+   },
+   {
+    "string": "Quality management system",
+    "now": "on /about, /industries/automotive, /industries/mining"
+   },
+   {
+    "string": "Held — certificate 09111526A, valid to 21 February 2027",
+    "now": "not on the site"
+   },
+   {
+    "string": "ASTM D2000",
+    "now": "on /about, /resources/fkm-vs-nbr-oil-seal-guide, /resources/gasket-material-selection-guide"
+   },
+   {
+    "string": "Line-callout classification for the compound",
+    "now": "not on the site"
+   },
+   {
+    "string": "We quote against a callout if you have one",
+    "now": "not on the site"
+   },
+   {
+    "string": "ISO 3302-1",
+    "now": "on /, /about, /legal/disclaimer"
+   },
+   {
+    "string": "Dimensional tolerances — E1–E3 extruded, M1–M4 moulded",
+    "now": "not on the site"
+   },
+   {
+    "string": "Tolerance follows the section",
+    "now": "on /about, /legal/disclaimer, /products/bonded-components"
+   },
+   {
+    "string": "Ozone resistance test method",
+    "now": "not on the site"
+   },
+   {
+    "string": "Tested at our NABL partner laboratory",
+    "now": "not on the site"
+   },
+   {
+    "string": "EN 681-1",
+    "now": "on /industries/construction, /industries/water-fluid-management, /products/gaskets/epdm"
+   },
+   {
+    "string": "Elastomeric seals for water and drainage pipe joints",
+    "now": "not on the site"
+   },
+   {
+    "string": "Supplied",
+    "now": "on /, /products, /products/anti-vibration-mounts/cv-suspension-bump-stop"
+   },
+   {
+    "string": "Eligibility to supply rubber components for Indian Railways projects. Item-specific",
+    "now": "not on the site"
+   },
+   {
+    "string": "Application in process — not yet held, and never to be stated as held until it is granted. See section 06",
+    "now": "not on the site"
+   },
+   {
+    "string": "Fire behaviour of railway vehicle materials — hazard levels HL1, HL2, HL3",
+    "now": "not on the site"
+   },
+   {
+    "string": "Not held. See section 06",
+    "now": "not on the site"
+   },
+   {
+    "string": "DNV · Lloyd’s Register · ABS · Bureau Veritas · IRS",
+    "now": "not on the site"
+   },
+   {
+    "string": "Class society type approval for components in a surveyed scope",
+    "now": "not on the site"
+   },
+   {
+    "string": "Not held. See section 06",
+    "now": "not on the site"
+   },
+   {
+    "string": "IMO FTP Code",
+    "now": "not on the site"
+   },
+   {
+    "string": "Fire test procedures for marine materials",
+    "now": "not on the site"
+   },
+   {
+    "string": "Not held. See section 06",
+    "now": "not on the site"
+   },
+   {
+    "string": "We Supply the Builder, Not the Railway",
+    "now": "not on the site"
+   },
+   {
+    "string": "Rail and marine are approval-gated sectors. Supplying rubber components directly into an Indian Railways project requires RDSO vendor approval for the item; supplying into a classification society’s surveyed scope requires type approval from that society. We hold neither, and we will not imply otherwise. What we do is supply the builders, integrators and shipyards who hold their own approvals and buy components made to their own drawings — which is most of the rubber on a train or a vessel, and all of it in non-safety-critical positions.",
+    "now": "not on the site"
+   },
+   {
+    "string": "We do not",
+    "now": "on /, /export, /industries"
+   },
+   {
+    "string": "Window, door, gangway, hatch and porthole seals to the builder’s drawing",
+    "now": "not on the site"
+   },
+   {
+    "string": "Anything requiring EN 45545-2 HL1, HL2 or HL3 classification",
+    "now": "not on the site"
+   },
+   {
+    "string": "Acoustic and thermal insulation cut to the builder’s development",
+    "now": "not on the site"
+   },
+   {
+    "string": "Direct supply to Indian Railways or any RDSO-gated item",
+    "now": "not on the site"
+   },
+   {
+    "string": "Gaskets, grommets and vibration mounts for auxiliary and services positions",
+    "now": "not on the site"
+   },
+   {
+    "string": "Components inside a class society’s surveyed hull or machinery scope",
+    "now": "not on the site"
+   },
+   {
+    "string": "Aftermarket and MRO supply for privately operated fleets",
+    "now": "not on the site"
+   },
+   {
+    "string": "Brake, suspension, stern tube or any safety-critical sealing element",
+    "now": "not on the site"
+   },
+   {
+    "string": "Export supply where the OEM holds the approval",
+    "now": "not on the site"
+   },
+   {
+    "string": "Fire-barrier or fire-stopping products of any kind",
+    "now": "not on the site"
+   },
+   {
+    "string": "Integral Certification Ltd · Valid to 21 February 2027",
+    "now": "on /resources/sponge-foam-datasheet, /products/extrusion/rear-windscreen-glazing-rubber, /products/gaskets/epdm"
+   },
+   {
+    "string": "Scope: rubber moulded components — quality management, not a product approval",
+    "now": "on /about, /products, /resources/sponge-foam-datasheet"
+   },
+   {
+    "string": "IATF 16949 — upgrade in progress, certification targeted by end 2026",
+    "now": "on /resources/sponge-foam-datasheet, /products/grommets/3-pin-hole-pad, /products/grommets/internal-fit"
+   },
+   {
+    "string": "ISO 14001 and ISO 45001 — targeted 2027",
+    "now": "on /resources/sponge-foam-datasheet, /products/grommets/3-pin-hole-pad, /products/grommets/internal-fit"
+   },
+   {
+    "string": "09 · ENQUIRIES",
+    "now": "on /products/seals"
+   }
+  ],
+  "industry-water-fluid-management": [
+   {
+    "string": "View Certifications",
+    "now": "on /case-studies"
+   },
+   {
+    "string": "EPDM for water and steam — −40 to +140 °C",
+    "now": "not on the site"
+   },
+   {
+    "string": "ASME B16.21, AWWA C111/A21.11 and EN 681-1 dimensions",
+    "now": "not on the site"
+   },
+   {
+    "string": "Moulded and die-cut",
+    "now": "not on the site"
+   },
+   {
+    "string": "Full material certification per batch",
+    "now": "not on the site"
+   },
+   {
+    "string": "Request Specs for Gaskets",
+    "now": "not on the site"
+   },
+   {
+    "string": "Request Specs for O-Rings",
+    "now": "not on the site"
+   },
+   {
+    "string": "Request Specs for Oil Seals",
+    "now": "not on the site"
+   },
+   {
+    "string": "Request Specs for Diaphragms",
+    "now": "not on the site"
+   },
+   {
+    "string": "Request Specs for Bellows & Boots",
+    "now": "not on the site"
+   },
+   {
+    "string": "Request Specs for Pads, Stoppers & Caps",
+    "now": "not on the site"
+   },
+   {
+    "string": "Request Specs for Anti-Vibration Mounts",
+    "now": "not on the site"
+   },
+   {
+    "string": "Request Specs for Extrusion Profiles",
+    "now": "not on the site"
+   },
+   {
+    "string": "Request Specs for Sheet Lining",
+    "now": "not on the site"
+   },
+   {
+    "string": "Nashik, Maharashtra, India",
+    "now": "on /press"
+   },
+   {
+    "string": "ISO 9001:2015 certified manufacturing facility · certificate 09111526A",
+    "now": "not on the site"
+   }
+  ],
+  "legal-disclaimer": [
+   {
+    "string": "This disclaimer applies to all technical and product information published on margorubber.in by Margo Rubber Products, including compound descriptions, temperature ranges, hardness bands, dimensional tolerance classes, test standard references, capacity and process figures, export transit times, and application guidance on our product, industry and resource pages.",
+    "now": "not on the site"
+   }
+  ],
+  "legal-privacy-policy": [
+   {
+    "string": "Margo Rubber Products (“Margo”, “we”, “us”) is the data fiduciary responsible for personal data collected through margorubber.in. Our registered office is at SRNO. 4494/10, behind Furniture Stop, opposite Samarth Dies, Vilholi, Nashik, Maharashtra 422010, India. Our GSTIN is 27AAKFM8595Q1Z1.",
+    "now": "not on the site"
+   },
+   {
+    "string": "Margo Rubber Products manufactures precision rubber components in Nashik, Maharashtra. This policy explains what personal data we collect when you use margorubber.in or contact us, why we collect it, how long we keep it, and what you can ask us to do with it.",
+    "now": "not on the site"
+   }
+  ],
+  "legal-terms": [
+   {
+    "string": "These terms govern your use of margorubber.in and the quotation, sampling and ordering processes you can start from it. Please read them before submitting an enquiry. Where we accept an order, these terms apply unless we have signed a separate supply agreement with you, in which case that agreement governs.",
+    "now": "not on the site"
+   }
+  ],
+  "productCategory-anti-vibration-mounts": [
+   {
+    "string": "Showing 8 of 8 entries. How a mount is selected: the mount and the mass it carries form a spring-mass system with a natural frequency. Isolation only begins once the disturbing frequency is more than about 1.4 times that natural frequency, and is worth having at a ratio of three or more — which is why a softer mount usually isolates better, and why a mount that is too stiff for its load does nothing at all. Give us the supported mass per mounting point and the running speed of the machine and we will size it. Load and hardness bands are typical for the mount type and are not a specification for a particular part; see our technical disclaimer.",
+    "now": "not on the site"
+   },
+   {
+    "string": "04 · IN THIS CATEGORY",
+    "now": "not on the site"
+   },
+   {
+    "string": "05 · COMMERCIAL TERMS",
+    "now": "on /products/gaskets, /products/o-rings"
+   },
+   {
+    "string": "06 · ENQUIRIES",
+    "now": "on /industries/ev-energy-storage-renewables, /industries/food-beverage-pharma, /products/gaskets"
+   }
+  ],
+  "productCategory-bellows": [
+   {
+    "string": "03 · MATERIAL SELECTION",
+    "now": "on /products/anti-vibration-mounts, /products/bushes, /products/gaskets"
+   },
+   {
+    "string": "04 · COMMERCIAL TERMS",
+    "now": "on /products/anti-vibration-mounts, /products/bushes, /products/grommets"
+   }
+  ],
+  "productCategory-bonded-components": [
+   {
+    "string": "05 · COMPOUND",
+    "now": "not on the site"
+   },
+   {
+    "string": "The Duty Picks the Compound. The Compound Picks the Primer.",
+    "now": "not on the site"
+   },
+   {
+    "string": "If the duty is",
+    "now": "on /industries/construction, /industries/transport"
+   },
+   {
+    "string": "Compound",
+    "now": "on /, /about, /case-studies"
+   },
+   {
+    "string": "Note",
+    "now": "on /industries/construction, /industries/transport, /legal/privacy-policy"
+   },
+   {
+    "string": "Vibration isolation, dynamic load, high deflection",
+    "now": "not on the site"
+   },
+   {
+    "string": "−20 to +90 °C",
+    "now": "on /industries/agriculture, /industries/construction, /industries/transport"
+   },
+   {
+    "string": "Oil, fuel or grease contact",
+    "now": "not on the site"
+   },
+   {
+    "string": "−30 to +120 °C",
+    "now": "on /industries/construction, /industries/ev-energy-storage-renewables, /industries/food-beverage-pharma"
+   },
+   {
+    "string": "Weather, ozone, outdoor, water and steam",
+    "now": "not on the site"
+   },
+   {
+    "string": "−40 to +140 °C",
+    "now": "on /industries/agriculture, /industries/construction, /industries/electrical-electronics"
+   },
+   {
+    "string": "General purpose, marine, moderate oil, flame-retardant",
+    "now": "not on the site"
+   },
+   {
+    "string": "−40 to +120 °C",
+    "now": "on /industries/agriculture, /industries/construction, /industries/ev-energy-storage-renewables"
+   },
+   {
+    "string": "Abrasion, slurry, lining, low cost",
+    "now": "not on the site"
+   },
+   {
+    "string": "−30 to +100 °C",
+    "now": "on /industries/construction, /industries/transport, /resources/gasket-material-selection-guide"
+   },
+   {
+    "string": "Hot oil and oil mist above nitrile’s ceiling",
+    "now": "on /industries/transport"
+   },
+   {
+    "string": "−40 to +175 °C",
+    "now": "on /industries/construction, /industries/transport, /resources/fkm-vs-nbr-oil-seal-guide"
+   },
+   {
+    "string": "continuous to +160 °C",
+    "now": "on /industries/construction, /industries/transport, /products/anti-vibration-mounts/ac-vibration-weight"
+   },
+   {
+    "string": "Aggressive chemistry, solvents, hot hydrocarbons",
+    "now": "not on the site"
+   },
+   {
+    "string": "−20 to +250 °C",
+    "now": "on /industries/construction, /industries/food-beverage-pharma, /industries/oil-gas"
+   },
+   {
+    "string": "continuous to +200 °C",
+    "now": "on /industries/construction, /industries/mining, /industries/oil-gas"
+   },
+   {
+    "string": "Clean, high-temperature, low-load duty",
+    "now": "not on the site"
+   },
+   {
+    "string": "−60 to +220 °C",
+    "now": "on /industries/construction, /industries/electrical-electronics, /industries/hvac"
+   },
+   {
+    "string": "Integral Certification Ltd · Valid to 21 February 2027",
+    "now": "on /resources/sponge-foam-datasheet, /products/extrusion/rear-windscreen-glazing-rubber, /products/gaskets/epdm"
+   },
+   {
+    "string": "Scope: rubber moulded components — quality management, not a product approval",
+    "now": "on /about, /products, /resources/sponge-foam-datasheet"
+   },
+   {
+    "string": "IATF 16949 — upgrade in progress, certification targeted by end 2026",
+    "now": "on /resources/sponge-foam-datasheet, /products/grommets/3-pin-hole-pad, /products/grommets/internal-fit"
+   },
+   {
+    "string": "ISO 14001 and ISO 45001 — targeted 2027",
+    "now": "on /resources/sponge-foam-datasheet, /products/grommets/3-pin-hole-pad, /products/grommets/internal-fit"
+   },
+   {
+    "string": "What are your payment and delivery terms for international orders?",
+    "now": "on /faq"
+   },
+   {
+    "string": "TT and LC accepted, discussed per order. Ex-works Nashik or FOB Nhava Sheva. Commercial invoice, packing list and certificate of origin are issued with every consignment. Production is three to four weeks from drawing approval, or two weeks on an express basis where we have confirmed capacity.",
+    "now": "not on the site"
+   },
+   {
+    "string": "10 · ENQUIRIES",
+    "now": "not on the site"
+   }
+  ],
+  "productCategory-bushes": [
+   {
+    "string": "Rubber Bushes and Bushings,",
+    "now": "not on the site"
+   },
+   {
+    "string": "Margo Rubber Products moulds silent-block, bonded and insulation bushes to your bore, outer diameter and durometer at its ISO 9001:2015 certified plant in Nashik, India — including AEM, the compound Margo supplies to Mahindra & Mahindra.",
+    "now": "not on the site"
+   },
+   {
+    "string": "04 · IN THIS CATEGORY",
+    "now": "not on the site"
+   },
+   {
+    "string": "Silent-Block Bushes",
+    "now": "not on the site"
+   },
+   {
+    "string": "Suspension Arm Bushes",
+    "now": "not on the site"
+   },
+   {
+    "string": "Spring Eye Bushes",
+    "now": "not on the site"
+   },
+   {
+    "string": "Torque Rod Bushes",
+    "now": "not on the site"
+   },
+   {
+    "string": "Engine Mounting Bushes",
+    "now": "not on the site"
+   },
+   {
+    "string": "Double-Sleeve Bonded Bushes",
+    "now": "not on the site"
+   },
+   {
+    "string": "05 · COMMERCIAL TERMS",
+    "now": "on /products/gaskets, /products/o-rings"
+   },
+   {
+    "string": "06 · ENQUIRIES",
+    "now": "on /industries/ev-energy-storage-renewables, /industries/food-beverage-pharma, /products/gaskets"
+   }
+  ],
+  "productCategory-diaphragms": [
+   {
+    "string": "02 · TYPES",
+    "now": "not on the site"
+   },
+   {
+    "string": "03 · SPECIFICATION",
+    "now": "not on the site"
+   },
+   {
+    "string": "04 · COMPOUND",
+    "now": "on /industries/construction, /industries/transport"
+   },
+   {
+    "string": "Tell Us the Medium. The Compound Follows.",
+    "now": "not on the site"
+   },
+   {
+    "string": "If the medium is",
+    "now": "not on the site"
+   },
+   {
+    "string": "Compound",
+    "now": "on /, /about, /case-studies"
+   },
+   {
+    "string": "Note",
+    "now": "on /industries/construction, /industries/transport, /legal/privacy-policy"
+   },
+   {
+    "string": "Water, coolant, steam, dosing chemicals, dilute acids and alkalis, brake fluid",
+    "now": "not on the site"
+   },
+   {
+    "string": "−40 to +140 °C",
+    "now": "on /industries/agriculture, /industries/construction, /industries/electrical-electronics"
+   },
+   {
+    "string": "Mineral oil, fuel, hydraulic fluid, grease",
+    "now": "not on the site"
+   },
+   {
+    "string": "−30 to +120 °C",
+    "now": "on /industries/construction, /industries/ev-energy-storage-renewables, /industries/food-beverage-pharma"
+   },
+   {
+    "string": "Solvents, aggressive chemistry, hot hydrocarbons",
+    "now": "not on the site"
+   },
+   {
+    "string": "−20 to +250 °C",
+    "now": "on /industries/construction, /industries/food-beverage-pharma, /industries/oil-gas"
+   },
+   {
+    "string": "continuous to +200 °C",
+    "now": "on /industries/construction, /industries/mining, /industries/oil-gas"
+   },
+   {
+    "string": "The escalation when NBR is out of range. Poor in the cold and it fails in steam and glycol brake fluid",
+    "now": "not on the site"
+   },
+   {
+    "string": "Hot oil and oil mist above nitrile’s ceiling",
+    "now": "on /industries/transport"
+   },
+   {
+    "string": "−40 to +175 °C",
+    "now": "on /industries/construction, /industries/transport, /resources/fkm-vs-nbr-oil-seal-guide"
+   },
+   {
+    "string": "continuous to +160 °C",
+    "now": "on /industries/construction, /industries/transport, /products/anti-vibration-mounts/ac-vibration-weight"
+   },
+   {
+    "string": "The middle answer between NBR and FKM, at well under FKM cost. Absent from almost every competitor’s menu",
+    "now": "not on the site"
+   },
+   {
+    "string": "Refrigerants, moderate oil, outdoor and marine",
+    "now": "not on the site"
+   },
+   {
+    "string": "−40 to +120 °C",
+    "now": "on /industries/agriculture, /industries/construction, /industries/ev-energy-storage-renewables"
+   },
+   {
+    "string": "General purpose with flame-retardant grades available",
+    "now": "not on the site"
+   },
+   {
+    "string": "Large low-pressure diaphragms, high stroke, air or water",
+    "now": "not on the site"
+   },
+   {
+    "string": "−20 to +90 °C",
+    "now": "on /industries/agriculture, /industries/construction, /industries/transport"
+   },
+   {
+    "string": "Abrasive slurry, low cost, water",
+    "now": "not on the site"
+   },
+   {
+    "string": "−30 to +100 °C",
+    "now": "on /industries/construction, /industries/transport, /resources/gasket-material-selection-guide"
+   },
+   {
+    "string": "Clean, high-temperature, low-pressure duty",
+    "now": "not on the site"
+   },
+   {
+    "string": "−60 to +220 °C",
+    "now": "on /industries/construction, /industries/electrical-electronics, /industries/hvac"
+   },
+   {
+    "string": "Widest temperature range and the weakest diaphragm. Low tear strength and poor flex fatigue — specify it only where temperature genuinely forces it, and expect a shorter life",
+    "now": "not on the site"
+   },
+   {
+    "string": "05 · CONSTRUCTION",
+    "now": "not on the site"
+   },
+   {
+    "string": "06 · QUALITY",
+    "now": "not on the site"
+   },
+   {
+    "string": "Integral Certification Ltd · Valid to 21 February 2027",
+    "now": "on /resources/sponge-foam-datasheet, /products/extrusion/rear-windscreen-glazing-rubber, /products/gaskets/epdm"
+   },
+   {
+    "string": "Scope: rubber moulded components — quality management, not a product approval",
+    "now": "on /about, /products, /resources/sponge-foam-datasheet"
+   },
+   {
+    "string": "IATF 16949 — upgrade in progress, certification targeted by end 2026",
+    "now": "on /resources/sponge-foam-datasheet, /products/grommets/3-pin-hole-pad, /products/grommets/internal-fit"
+   },
+   {
+    "string": "ISO 14001 and ISO 45001 — targeted 2027",
+    "now": "on /resources/sponge-foam-datasheet, /products/grommets/3-pin-hole-pad, /products/grommets/internal-fit"
+   },
+   {
+    "string": "What are your payment and delivery terms for international orders?",
+    "now": "on /faq"
+   },
+   {
+    "string": "TT and LC accepted, discussed per order. Ex-works Nashik or FOB Nhava Sheva. Commercial invoice, packing list and certificate of origin are issued with every consignment. Production is three to four weeks from drawing approval, or two weeks on an express basis where we have confirmed capacity.",
+    "now": "not on the site"
+   },
+   {
+    "string": "09 · ENQUIRIES",
+    "now": "on /products/seals"
+   }
+  ],
+  "productCategory-extrusion": [
+   {
+    "string": "−40 → +140 °C",
+    "now": "not on the site"
+   },
+   {
+    "string": "−30 → +120 °C",
+    "now": "not on the site"
+   },
+   {
+    "string": "Oils and fuels",
+    "now": "not on the site"
+   },
+   {
+    "string": "−20 → +250 °C\ncontinuous to +200 °C",
+    "now": "not on the site"
+   },
+   {
+    "string": "VMQ (Silicone)",
+    "now": "not on the site"
+   },
+   {
+    "string": "−60 → +220 °C",
+    "now": "not on the site"
+   },
+   {
+    "string": "CR (Neoprene)",
+    "now": "not on the site"
+   },
+   {
+    "string": "−40 → +120 °C",
+    "now": "not on the site"
+   },
+   {
+    "string": "Rubber Extrusion Profiles,",
+    "now": "not on the site"
+   },
+   {
+    "string": "Continuous-length seals, channels and structural profiles extruded to drawing at our ISO 9001:2015 certified plant in Nashik, India. Five compounds, eight standard sections, and per-metre pricing quoted against your total run length.",
+    "now": "not on the site"
+   },
+   {
+    "string": "Service range",
+    "now": "on /, /industries/ev-energy-storage-renewables, /industries/food-beverage-pharma"
+   },
+   {
+    "string": "Specified for",
+    "now": "on /products, /products/anti-vibration-mounts, /products/bellows"
+   }
+  ],
+  "productCategory-gaskets": [
+   {
+    "string": "Custom Rubber Gaskets,",
+    "now": "not on the site"
+   },
+   {
+    "string": "Margo Rubber Products moulds and die-cuts rubber gaskets to ASME B16.21, EN 1514-1 and JIS B2404 at its ISO 9001:2015 certified plant in Nashik, India — flange, enclosure, sponge and cut-to-print profiles in eight compounds. Tolerance follows ISO 3302-1 and the section.",
+    "now": "not on the site"
+   },
+   {
+    "string": "Rubber-to-Metal Bonded Gaskets",
+    "now": "not on the site"
+   }
+  ],
+  "productCategory-grommets": [
+   {
+    "string": "04 · IN THIS CATEGORY",
+    "now": "not on the site"
+   },
+   {
+    "string": "05 · COMMERCIAL TERMS",
+    "now": "on /products/gaskets, /products/o-rings"
+   },
+   {
+    "string": "06 · ENQUIRIES",
+    "now": "on /industries/ev-energy-storage-renewables, /industries/food-beverage-pharma, /products/gaskets"
+   }
+  ],
+  "productCategory-o-rings": [
+   {
+    "string": "Margo Rubber Products moulds O-rings to AS568, ISO 3601, JIS B2401 and DIN 3771 at its ISO 9001:2015 certified plant in Nashik, India — catalogue sizes or cut to print, in AEM, FKM, NBR, EPDM and silicone. Tolerance follows the standard and the section.",
+    "now": "not on the site"
+   }
+  ],
+  "productCategory-oil-seals": [
+   {
+    "string": "Rotary and Static Oil Seals,",
+    "now": "not on the site"
+   },
+   {
+    "string": "Margo Rubber Products moulds rotary and static oil seals to your shaft diameter, housing bore and width at its ISO 9001:2015 certified plant in Nashik, India — in AEM, FKM, NBR, EPDM and silicone, to DIN 3760 and ISO 6194 profiles or cut to print. AEM seals go to Mahindra & Mahindra for transmission applications.",
+    "now": "not on the site"
+   },
+   {
+    "string": "Wheel Hub Seals",
+    "now": "not on the site"
+   },
+   {
+    "string": "Valve Stem Seals",
+    "now": "not on the site"
+   },
+   {
+    "string": "05 · COMMERCIAL TERMS",
+    "now": "on /products/gaskets, /products/o-rings"
+   }
+  ],
+  "productCategory-pads-stoppers-caps": [
+   {
+    "string": "Rubber Pads, Stoppers and Caps,",
+    "now": "not on the site"
+   },
+   {
+    "string": "04 · IN THIS CATEGORY",
+    "now": "not on the site"
+   },
+   {
+    "string": "05 · COMMERCIAL TERMS",
+    "now": "on /products/gaskets, /products/o-rings"
+   },
+   {
+    "string": "06 · ENQUIRIES",
+    "now": "on /industries/ev-energy-storage-renewables, /industries/food-beverage-pharma, /products/gaskets"
+   }
+  ],
+  "productCategory-rubber-lining": [
+   {
+    "string": "02 · APPLICATIONS",
+    "now": "on /industries/ev-energy-storage-renewables, /industries/food-beverage-pharma, /products/bonded-components"
+   },
+   {
+    "string": "03 · SPECIFICATION",
+    "now": "not on the site"
+   },
+   {
+    "string": "04 · COMPOUND",
+    "now": "on /industries/construction, /industries/transport"
+   },
+   {
+    "string": "Abrasive or Aggressive? They Need Different Rubber.",
+    "now": "not on the site"
+   },
+   {
+    "string": "If the duty is",
+    "now": "on /industries/construction, /industries/transport"
+   },
+   {
+    "string": "Service temperature",
+    "now": "on /, /industries/construction, /industries/transport"
+   },
+   {
+    "string": "Abrasion, impact, slurry — the standard lining duty",
+    "now": "not on the site"
+   },
+   {
+    "string": "−20 to +90 °C",
+    "now": "on /industries/agriculture, /industries/construction, /industries/transport"
+   },
+   {
+    "string": "Abrasion at lower cost, dry duty",
+    "now": "not on the site"
+   },
+   {
+    "string": "−30 to +100 °C",
+    "now": "on /industries/construction, /industries/transport, /resources/gasket-material-selection-guide"
+   },
+   {
+    "string": "Water, steam, dilute acids and alkalis, outdoor",
+    "now": "not on the site"
+   },
+   {
+    "string": "−40 to +140 °C",
+    "now": "on /industries/agriculture, /industries/construction, /industries/electrical-electronics"
+   },
+   {
+    "string": "Oil, fuel or grease contamination in the stream",
+    "now": "not on the site"
+   },
+   {
+    "string": "−30 to +120 °C",
+    "now": "on /industries/construction, /industries/ev-energy-storage-renewables, /industries/food-beverage-pharma"
+   },
+   {
+    "string": "Marine, moderate oil, flame-retardant grades",
+    "now": "not on the site"
+   },
+   {
+    "string": "−40 to +120 °C",
+    "now": "on /industries/agriculture, /industries/construction, /industries/ev-energy-storage-renewables"
+   },
+   {
+    "string": "Aggressive chemistry, solvents, hot service",
+    "now": "not on the site"
+   },
+   {
+    "string": "−20 to +250 °C",
+    "now": "on /industries/construction, /industries/food-beverage-pharma, /industries/oil-gas"
+   },
+   {
+    "string": "continuous to +200 °C",
+    "now": "on /industries/construction, /industries/mining, /industries/oil-gas"
+   },
+   {
+    "string": "Hot oil and oil mist",
+    "now": "on /industries/construction, /industries/transport"
+   },
+   {
+    "string": "−40 to +175 °C",
+    "now": "on /industries/construction, /industries/transport, /resources/fkm-vs-nbr-oil-seal-guide"
+   },
+   {
+    "string": "continuous to +160 °C",
+    "now": "on /industries/construction, /industries/transport, /products/anti-vibration-mounts/ac-vibration-weight"
+   },
+   {
+    "string": "Clean, high-temperature, non-abrasive",
+    "now": "not on the site"
+   },
+   {
+    "string": "−60 to +220 °C",
+    "now": "on /industries/construction, /industries/electrical-electronics, /industries/hvac"
+   },
+   {
+    "string": "05 · SKIRTING",
+    "now": "not on the site"
+   },
+   {
+    "string": "06 · TESTING",
+    "now": "not on the site"
+   },
+   {
+    "string": "Integral Certification Ltd · Valid to 21 February 2027",
+    "now": "on /resources/sponge-foam-datasheet, /products/extrusion/rear-windscreen-glazing-rubber, /products/gaskets/epdm"
+   },
+   {
+    "string": "Scope: rubber moulded components — quality management, not a product approval",
+    "now": "on /about, /products, /resources/sponge-foam-datasheet"
+   },
+   {
+    "string": "IATF 16949 — upgrade in progress, certification targeted by end 2026",
+    "now": "on /resources/sponge-foam-datasheet, /products/grommets/3-pin-hole-pad, /products/grommets/internal-fit"
+   },
+   {
+    "string": "ISO 14001 and ISO 45001 — targeted 2027",
+    "now": "on /resources/sponge-foam-datasheet, /products/grommets/3-pin-hole-pad, /products/grommets/internal-fit"
+   },
+   {
+    "string": "What are your payment and delivery terms for international orders?",
+    "now": "on /faq"
+   },
+   {
+    "string": "TT and LC accepted, discussed per order. Ex-works Nashik or FOB Nhava Sheva. Commercial invoice, packing list and certificate of origin are issued with every consignment. Lining sheet is rolled for transport; tell us the container type and we will pack to suit.",
+    "now": "not on the site"
+   },
+   {
+    "string": "10 · ENQUIRIES",
+    "now": "not on the site"
+   }
+  ],
+  "productCategory-seals": [
+   {
+    "string": "Reciprocating Rubber Seals",
+    "now": "not on the site"
+   },
+   {
+    "string": "Plunger cups, U-cups, rod and piston seals, V-packings and wipers — moulded to your stroke, working pressure and clearance gap at our ISO 9001:2015 plant in Nashik. A reciprocating seal is not an oil seal with a different name: it has no garter spring, it works a stroke rather than a rotation, and the rod finish matters more than the compound.",
+    "now": "not on the site"
+   },
+   {
+    "string": "02 · FIND YOUR SEAL",
+    "now": "not on the site"
+   },
+   {
+    "string": "03 · TYPES",
+    "now": "on /products/diaphragms"
+   },
+   {
+    "string": "04 · SPECIFICATION",
+    "now": "on /products/diaphragms, /products/rubber-lining"
+   },
+   {
+    "string": "05 · COMPOUND",
+    "now": "not on the site"
+   },
+   {
+    "string": "The Medium Decides. The Pressure Sets the Hardness.",
+    "now": "not on the site"
+   },
+   {
+    "string": "If the medium is",
+    "now": "not on the site"
+   },
+   {
+    "string": "Compound",
+    "now": "on /, /about, /case-studies"
+   },
+   {
+    "string": "Note",
+    "now": "on /industries/construction, /industries/transport, /legal/privacy-policy"
+   },
+   {
+    "string": "Mineral oil, hydraulic fluid, grease, fuel",
+    "now": "on /products/oil-seals/nbr"
+   },
+   {
+    "string": "The default for reciprocating duty and the compound most of this category is made from. Good abrasion resistance at seal hardnesses",
+    "now": "not on the site"
+   },
+   {
+    "string": "Water, coolant, steam, dosing chemicals, brake fluid",
+    "now": "not on the site"
+   },
+   {
+    "string": "Solvents, aggressive chemistry, hot hydrocarbons",
+    "now": "not on the site"
+   },
+   {
+    "string": "continuous to +200 °C",
+    "now": "on /industries/construction, /industries/mining, /industries/oil-gas"
+   },
+   {
+    "string": "Hot oil above nitrile’s ceiling",
+    "now": "on /resources/gasket-material-selection-guide"
+   },
+   {
+    "string": "−40 to +175 °C",
+    "now": "on /industries/construction, /industries/transport, /resources/fkm-vs-nbr-oil-seal-guide"
+   },
+   {
+    "string": "continuous to +160 °C",
+    "now": "on /industries/construction, /industries/transport, /products/anti-vibration-mounts/ac-vibration-weight"
+   },
+   {
+    "string": "The middle answer between NBR and FKM at well under FKM cost. Absent from almost every competitor’s menu",
+    "now": "not on the site"
+   },
+   {
+    "string": "Refrigerants, marine, moderate oil",
+    "now": "not on the site"
+   },
+   {
+    "string": "−40 to +120 °C",
+    "now": "on /industries/agriculture, /industries/construction, /industries/ev-energy-storage-renewables"
+   },
+   {
+    "string": "Low pressure, high stroke, water or air",
+    "now": "not on the site"
+   },
+   {
+    "string": "−20 to +90 °C",
+    "now": "on /industries/agriculture, /industries/construction, /industries/transport"
+   },
+   {
+    "string": "Best flex-fatigue resistance of the eight. Too soft for pressure duty and no oil contact — a narrow but real fit",
+    "now": "not on the site"
+   },
+   {
+    "string": "Abrasive water, low cost",
+    "now": "not on the site"
+   },
+   {
+    "string": "−30 to +100 °C",
+    "now": "on /industries/construction, /industries/transport, /resources/gasket-material-selection-guide"
+   },
+   {
+    "string": "Where abrasion governs and pressure is low. No oil contact",
+    "now": "not on the site"
+   },
+   {
+    "string": "Clean, high temperature, very low pressure",
+    "now": "not on the site"
+   },
+   {
+    "string": "Almost never right on a reciprocating seal. Low tear strength and poor abrasion resistance, and it extrudes readily — three properties this duty punishes. Available, and we will say so if you ask for it",
+    "now": "not on the site"
+   },
+   {
+    "string": "06 · WHAT KILLS THEM",
+    "now": "not on the site"
+   },
+   {
+    "string": "07 · QUALITY",
+    "now": "on /products/diaphragms"
+   },
+   {
+    "string": "Integral Certification Ltd · Valid to 21 February 2027",
+    "now": "on /resources/sponge-foam-datasheet, /products/extrusion/rear-windscreen-glazing-rubber, /products/gaskets/epdm"
+   },
+   {
+    "string": "Scope: rubber moulded components — quality management, not a product approval",
+    "now": "on /about, /products, /resources/sponge-foam-datasheet"
+   },
+   {
+    "string": "IATF 16949 — upgrade in progress, certification targeted by end 2026",
+    "now": "on /resources/sponge-foam-datasheet, /products/grommets/3-pin-hole-pad, /products/grommets/internal-fit"
+   },
+   {
+    "string": "ISO 14001 and ISO 45001 — targeted 2027",
+    "now": "on /resources/sponge-foam-datasheet, /products/grommets/3-pin-hole-pad, /products/grommets/internal-fit"
+   },
+   {
+    "string": "What are your payment and delivery terms for international orders?",
+    "now": "on /faq"
+   },
+   {
+    "string": "TT and LC accepted, discussed per order. Ex-works Nashik or FOB Nhava Sheva. Commercial invoice, packing list and certificate of origin are issued with every consignment. Seals are packed to protect the sealing lip.",
+    "now": "not on the site"
+   },
+   {
+    "string": "10 · ENQUIRIES",
+    "now": "not on the site"
+   }
+  ],
+  "productCategory-sponge-foam-rubber": [
+   {
+    "string": "Marine seals, refrigerant lines, adhesive tape backing",
+    "now": "on /resources/sponge-foam-datasheet"
+   },
+   {
+    "string": "Hydraulic seals, oil-resistant gaskets, fuel system foam",
+    "now": "on /resources/sponge-foam-datasheet"
+   },
+   {
+    "string": "Anti-vibration mounts, acoustic panels, packaging foam",
+    "now": "on /resources/sponge-foam-datasheet"
+   },
+   {
+    "string": "Clean-room seals, food-contact grades, high-temperature ovens",
+    "now": "not on the site"
+   },
+   {
+    "string": "Foam core (EPDM or CR)",
+    "now": "not on the site"
+   },
+   {
+    "string": "Acrylic or rubber adhesive",
+    "now": "not on the site"
+   },
+   {
+    "string": "Release liner (PE / silicone)",
+    "now": "not on the site"
+   },
+   {
+    "string": "EPDM CLOSED CELL",
+    "now": "not on the site"
+   },
+   {
+    "string": "HVAC insulation",
+    "now": "on /products"
+   },
+   {
+    "string": "Pipe wrap and duct liner rated for −50 °C to +120 °C service",
+    "now": "not on the site"
+   },
+   {
+    "string": "NBR / CR SHEET",
+    "now": "not on the site"
+   },
+   {
+    "string": "Industrial gaskets",
+    "now": "not on the site"
+   },
+   {
+    "string": "Die-cut gaskets for oil-resistant and refrigerant environments",
+    "now": "not on the site"
+   },
+   {
+    "string": "EPDM SPONGE",
+    "now": "on /products/sponge-foam-rubber/c-pillar-garnish-seal"
+   },
+   {
+    "string": "Automotive seals",
+    "now": "not on the site"
+   },
+   {
+    "string": "Extruded door and window seals, with ozone and weathering resistance tested to ISO 1431-1",
+    "now": "not on the site"
+   },
+   {
+    "string": "VMQ SILICONE",
+    "now": "not on the site"
+   },
+   {
+    "string": "Clean-room foam",
+    "now": "not on the site"
+   },
+   {
+    "string": "Food-contact and biocompatible grade profiles for pharmaceutical and food processing environments",
+    "now": "not on the site"
+   },
+   {
+    "string": "e.g. −30 °C to +110 °C",
+    "now": "not on the site"
+   },
+   {
+    "string": "Minimum and maximum service temperature in °C. Include any cyclic or shock excursions — constant duty and intermittent excursion are different specifications on cellular rubber.",
+    "now": "not on the site"
+   },
+   {
+    "string": "Fluid contact",
+    "now": "on /products/extrusion"
+   },
+   {
+    "string": "e.g. R-410A + UV exterior",
+    "now": "not on the site"
+   },
+   {
+    "string": "List any chemicals, oils, UV, ozone or steam the foam will contact.",
+    "now": "not on the site"
+   },
+   {
+    "string": "Duty cycle",
+    "now": "on /products/extrusion, /products/oil-seals/silicone"
+   },
+   {
+    "string": "e.g. static seal, 50% compression",
+    "now": "not on the site"
+   },
+   {
+    "string": "Static seal or dynamic compression? Cyclic frequency if known, and the closing force available.",
+    "now": "not on the site"
+   },
+   {
+    "string": "e.g. < 25% after 70 h",
+    "now": "not on the site"
+   },
+   {
+    "string": "Maximum allowable permanent deformation after long-term compression. We test to ASTM D395 Method B as standard.",
+    "now": "not on the site"
+   },
+   {
+    "string": "Closed-cell and open-cell cellular elastomers moulded, extruded and die-cut at our ISO 9001:2015 certified plant in Nashik, India — engineered for thermal insulation, acoustic damping and precision sealing, from EPDM weatherstripping to silicone medical-grade profiles.",
+    "now": "not on the site"
+   },
+   {
+    "string": "Five elastomer families, each optimised for distinct thermal, chemical and mechanical operating envelopes. Pick the tab that matches your environment; the full comparison is in the table below.",
+    "now": "not on the site"
+   },
+   {
+    "string": "COMPOUND REFERENCE",
+    "now": "not on the site"
+   },
+   {
+    "string": "All Five Compared",
+    "now": "not on the site"
+   },
+   {
+    "string": "Full name",
+    "now": "on /certifications, /industries, /resources/sponge-foam-datasheet"
+   },
+   {
+    "string": "Service temperature",
+    "now": "on /, /industries/construction, /industries/transport"
+   },
+   {
+    "string": "Key applications",
+    "now": "on /resources/sponge-foam-datasheet"
+   },
+   {
+    "string": "Sponge grades carry lower service temperatures than the same compound in solid rubber. The cell structure degrades before the polymer does, so a closed-cell EPDM sponge is rated below a solid EPDM moulding — the figures above are cellular ratings to ASTM D1056 and are not the same as the solid-compound table published elsewhere on this site. Constant service is the figure to design to; intermittent covers short excursions, not duty. Density and cell structure both shift these limits, so confirm against the grade quoted for your part.",
+    "now": "not on the site"
+   },
+   {
+    "string": "APPLICATIONS IN THE FIELD",
+    "now": "not on the site"
+   },
+   {
+    "string": "In Production",
+    "now": "not on the site"
+   },
+   {
+    "string": "Margo foam compounds installed across four critical industrial environments.",
+    "now": "not on the site"
+   },
+   {
+    "string": "ENGINEERING BRIEF",
+    "now": "not on the site"
+   },
+   {
+    "string": "Specify Foam in Four Lines",
+    "now": "not on the site"
+   },
+   {
+    "string": "Our engineers can size a compound and a density from four operating parameters. No lengthy RFQ forms — just these four data points, and a recommendation back within 48 hours.",
+    "now": "not on the site"
+   }
+  ],
+  "productsHub-products": [
+   {
+    "string": "Automotive Quality",
+    "now": "not on the site"
+   },
+   {
+    "string": "Our quality management system is being upgraded to IATF 16949:2016, with certification targeted by the end of 2026. Automotive supply today runs against controlled drawing revisions with first-article approval and batch-level traceability.",
+    "now": "not on the site"
+   },
+   {
+    "string": "Oil & Gas Elastomer Qualification",
+    "now": "not on the site"
+   },
+   {
+    "string": "The qualification programme for hydrocarbon service is under way and is targeted for 2027. FKM compounds ship against published temperature and fluid-resistance data in the meantime.",
+    "now": "not on the site"
+   },
+   {
+    "string": "Environmental Management",
+    "now": "not on the site"
+   },
+   {
+    "string": "Not currently held. The plant is fully compliant with MIDC environmental and industrial norms, and material utilisation improved 20% after automation.",
+    "now": "not on the site"
+   },
+   {
+    "string": "Occupational Health & Safety",
+    "now": "not on the site"
+   },
+   {
+    "string": "Not currently held. Industrial-grade fire extinguishers, smoke detectors and ventilation throughout the plant, under MIDC industrial norms.",
+    "now": "not on the site"
+   },
+   {
+    "string": "Yes. Compound, hardness and dimensions are set from your drawing or sample on every one of the 15 product lines. Mould and die tooling is designed and cut in-house from a CAD file, a section drawing or a worn part — no third-party toolroom in the loop.",
+    "now": "not on the site"
+   },
+   {
+    "string": "Margo Rubber Products moulds and extrudes fifteen lines of precision rubber components at its ISO 9001:2015 certified plant in Nashik, India — sealing, anti-vibration, protection, continuous profile and cellular. Compound, hardness and dimensions set from your drawing or a physical sample.",
+    "now": "not on the site"
+   },
+   {
+    "string": "INSTALLED CAPACITY",
+    "now": "not on the site"
+   },
+   {
+    "string": "5M pcs / month · 30% utilised",
+    "now": "not on the site"
+   },
+   {
+    "string": "What We Hold,",
+    "now": "not on the site"
+   },
+   {
+    "string": "and What We Do Not",
+    "now": "not on the site"
+   },
+   {
+    "string": "One list, with the status of each certification stated on the badge rather than implied. A supplier who names that boundary is one you can plan around. Compound composition declarations are produced per part on request.",
+    "now": "not on the site"
+   }
+  ],
+  "sku-anti-vibration-mounts--ac-vibration-weight": [
+   {
+    "string": "Years in operation",
+    "now": "not on the site"
+   },
+   {
+    "string": "On request",
+    "now": "on /products/extrusion, /products/pads-stoppers-caps/bolero-support-pad"
+   },
+   {
+    "string": "First-pass yield",
+    "now": "not on the site"
+   },
+   {
+    "string": "On request",
+    "now": "on /products/extrusion, /products/pads-stoppers-caps/bolero-support-pad"
+   },
+   {
+    "string": "What is the minimum order quantity for this part?",
+    "now": "not on the site"
+   },
+   {
+    "string": "We supply in bulk. The minimum run is 10,000 pieces per part number, per compound, or quoted against the part where geometry or tooling makes that unrealistic. Prototype and first-article lots sit outside the minimum.",
+    "now": "on /faq"
+   },
+   {
+    "string": "Can you match a competitor specification or reverse-engineer an existing part?",
+    "now": "on /faq"
+   },
+   {
+    "string": "Yes. Send the physical sample or the drawing and we will produce a dimensioned drawing and confirm compound selection before tooling. A worn part measures smaller than it was made — we dimension to the original intent, not to the wear, and confirm with you first.",
+    "now": "not on the site"
+   },
+   {
+    "string": "What file formats do you accept for drawings?",
+    "now": "on /faq"
+   },
+   {
+    "string": "PDF, DWG, DXF and STEP. A dimensioned 2D drawing with tolerances is enough to quote; a 3D model helps with tooling. If you only have a sample, send the sample — we will produce the drawing.",
+    "now": "not on the site"
+   },
+   {
+    "string": "Do you provide material test reports with each shipment?",
+    "now": "on /faq"
+   },
+   {
+    "string": "Yes. Material test reports, dimensional inspection sheets and a certificate of conformance ship with every consignment, and batch records are retained per shipment. Hardness, tensile to ASTM D412 and compression set to ASTM D395 Method B are tested in-house.",
+    "now": "on /faq"
+   },
+   {
+    "string": "What are your payment and delivery terms for international orders?",
+    "now": "on /faq"
+   },
+   {
+    "string": "TT and LC accepted, discussed per order. Ex-works Nashik or FOB Nhava Sheva. Commercial invoice, packing list and certificate of origin are issued with every consignment.",
+    "now": "not on the site"
+   }
+  ],
+  "sku-anti-vibration-mounts--bumper-stopper": [
+   {
+    "string": "Years in operation",
+    "now": "not on the site"
+   },
+   {
+    "string": "On request",
+    "now": "on /products/extrusion, /products/pads-stoppers-caps/bolero-support-pad"
+   },
+   {
+    "string": "First-pass yield",
+    "now": "not on the site"
+   },
+   {
+    "string": "On request",
+    "now": "on /products/extrusion, /products/pads-stoppers-caps/bolero-support-pad"
+   },
+   {
+    "string": "What is the minimum order quantity for this part?",
+    "now": "not on the site"
+   },
+   {
+    "string": "We supply in bulk. The minimum run is 10,000 pieces per part number, per compound, or quoted against the part where geometry or tooling makes that unrealistic. Prototype and first-article lots sit outside the minimum.",
+    "now": "on /faq"
+   },
+   {
+    "string": "Can you match a competitor specification or reverse-engineer an existing part?",
+    "now": "on /faq"
+   },
+   {
+    "string": "Yes. Send the physical sample or the drawing and we will produce a dimensioned drawing and confirm compound before tooling. A used bump stop has taken a set and measures short — we dimension to the original free height, not to the compressed sample, and confirm with you first.",
+    "now": "not on the site"
+   },
+   {
+    "string": "What file formats do you accept for drawings?",
+    "now": "on /faq"
+   },
+   {
+    "string": "PDF, DWG, DXF and STEP. A dimensioned 2D drawing with tolerances is enough to quote; a 3D model helps with tooling. If you only have a sample, send the sample — we will produce the drawing.",
+    "now": "not on the site"
+   },
+   {
+    "string": "Do you provide material test reports with each shipment?",
+    "now": "on /faq"
+   },
+   {
+    "string": "Yes. Material test reports, dimensional inspection sheets and a certificate of conformance ship with every consignment. Hardness, tensile to ASTM D412 and compression set to ASTM D395 Method B are tested in-house — on this part, compression set is the one to ask for.",
+    "now": "not on the site"
+   },
+   {
+    "string": "What are your payment and delivery terms for international orders?",
+    "now": "on /faq"
+   },
+   {
+    "string": "TT and LC accepted, discussed per order. Ex-works Nashik or FOB Nhava Sheva. Commercial invoice, packing list and certificate of origin are issued with every consignment.",
+    "now": "not on the site"
+   }
+  ],
+  "sku-anti-vibration-mounts--cv-suspension-bump-stop": [
+   {
+    "string": "Years in operation",
+    "now": "not on the site"
+   },
+   {
+    "string": "On request",
+    "now": "on /products/extrusion, /products/pads-stoppers-caps/bolero-support-pad"
+   },
+   {
+    "string": "First-pass yield",
+    "now": "not on the site"
+   },
+   {
+    "string": "On request",
+    "now": "on /products/extrusion, /products/pads-stoppers-caps/bolero-support-pad"
+   },
+   {
+    "string": "What is the minimum order quantity for this part?",
+    "now": "not on the site"
+   },
+   {
+    "string": "We supply in bulk. The minimum run is 10,000 pieces per part number, per compound, or quoted against the part where geometry or tooling makes that unrealistic. Prototype and first-article lots sit outside the minimum.",
+    "now": "on /faq"
+   },
+   {
+    "string": "Can you match a competitor specification or reverse-engineer an existing part?",
+    "now": "on /faq"
+   },
+   {
+    "string": "Yes. Send the old part or the OE number. We will produce a dimensioned drawing, confirm compound and bracket detail, and quote against it. A used bump stop has taken a set and measures short — we dimension to the original free height, not to the compressed sample.",
+    "now": "not on the site"
+   },
+   {
+    "string": "What file formats do you accept for drawings?",
+    "now": "on /faq"
+   },
+   {
+    "string": "PDF, DWG, DXF and STEP. A dimensioned 2D drawing with tolerances is enough to quote; a 3D model helps with tooling. If you only have the part, send the part — we will produce the drawing.",
+    "now": "not on the site"
+   },
+   {
+    "string": "Do you provide material test reports with each shipment?",
+    "now": "on /faq"
+   },
+   {
+    "string": "Yes. Material test reports, dimensional inspection sheets and a certificate of conformance ship with every consignment. Hardness, tensile to ASTM D412 and compression set to ASTM D395 Method B are tested in-house — on a load-bearing stop, compression set is the one to ask for.",
+    "now": "not on the site"
+   },
+   {
+    "string": "What are your payment and delivery terms for international orders?",
+    "now": "on /faq"
+   },
+   {
+    "string": "TT and LC accepted, discussed per order. Ex-works Nashik or FOB Nhava Sheva. Commercial invoice, packing list and certificate of origin are issued with every consignment.",
+    "now": "not on the site"
+   }
+  ],
+  "sku-bushes--aem-insulation-bush": [
+   {
+    "string": "Years in operation",
+    "now": "not on the site"
+   },
+   {
+    "string": "On request",
+    "now": "on /products/extrusion, /products/pads-stoppers-caps/bolero-support-pad"
+   },
+   {
+    "string": "First-pass yield",
+    "now": "not on the site"
+   },
+   {
+    "string": "On request",
+    "now": "on /products/extrusion, /products/pads-stoppers-caps/bolero-support-pad"
+   },
+   {
+    "string": "What is the minimum order quantity for this part?",
+    "now": "not on the site"
+   },
+   {
+    "string": "We supply in bulk. The minimum run is 10,000 pieces per part number, per compound, or quoted against the part where geometry or tooling makes that unrealistic. Prototype and first-article lots sit outside the minimum.",
+    "now": "on /faq"
+   },
+   {
+    "string": "Can you match a competitor specification or reverse-engineer an existing part?",
+    "now": "on /faq"
+   },
+   {
+    "string": "Yes. Send the sample or the drawing and we will produce a dimensioned drawing and confirm compound before tooling. If the sample has hardened in service, tell us — a bush that has aged has also shrunk, and we dimension to the original, not to the aged part.",
+    "now": "not on the site"
+   },
+   {
+    "string": "What file formats do you accept for drawings?",
+    "now": "on /faq"
+   },
+   {
+    "string": "PDF, DWG, DXF and STEP. A dimensioned 2D drawing with tolerances is enough to quote; a 3D model helps with tooling. If you only have a sample, send the sample — we will produce the drawing.",
+    "now": "not on the site"
+   },
+   {
+    "string": "Do you provide material test reports with each shipment?",
+    "now": "on /faq"
+   },
+   {
+    "string": "Yes. Material test reports, dimensional inspection sheets and a certificate of conformance ship with every consignment. Hardness, tensile to ASTM D412 and compression set to ASTM D395 Method B are tested in-house. For AEM we can also report heat-ageing and fluid-immersion results against your service condition.",
+    "now": "not on the site"
+   },
+   {
+    "string": "What are your payment and delivery terms for international orders?",
+    "now": "on /faq"
+   },
+   {
+    "string": "TT and LC accepted, discussed per order. Ex-works Nashik or FOB Nhava Sheva. Commercial invoice, packing list and certificate of origin are issued with every consignment.",
+    "now": "not on the site"
+   }
+  ],
+  "sku-extrusion--rear-windscreen-glazing-rubber": [
+   {
+    "string": "Years in operation",
+    "now": "not on the site"
+   },
+   {
+    "string": "On request",
+    "now": "on /products/extrusion, /products/pads-stoppers-caps/bolero-support-pad"
+   },
+   {
+    "string": "First-pass yield",
+    "now": "not on the site"
+   },
+   {
+    "string": "On request",
+    "now": "on /products/extrusion, /products/pads-stoppers-caps/bolero-support-pad"
+   },
+   {
+    "string": "What is the minimum order quantity for this part?",
+    "now": "not on the site"
+   },
+   {
+    "string": "We supply in bulk. For extruded profile the minimum is quoted against the die and your annual metreage rather than a piece count; for moulded parts it is 10,000 pieces per part number, per compound. Prototype and first-article lengths sit outside the minimum.",
+    "now": "not on the site"
+   },
+   {
+    "string": "Can you match a competitor specification or reverse-engineer an existing part?",
+    "now": "on /faq"
+   },
+   {
+    "string": "Yes. Send a 150 mm length of the existing rubber and we will section it, produce a dimensioned drawing and confirm compound before the die is cut. An old glazing rubber has taken a set and shrunk — we dimension to the original section, not to the aged sample.",
+    "now": "not on the site"
+   },
+   {
+    "string": "What file formats do you accept for drawings?",
+    "now": "on /faq"
+   },
+   {
+    "string": "PDF, DWG and DXF for the section. A dimensioned cross-section with tolerances is all we need to quote a profile — a 3D model is not required. If you only have a length of the old rubber, send that.",
+    "now": "not on the site"
+   },
+   {
+    "string": "Do you provide material test reports with each shipment?",
+    "now": "on /faq"
+   },
+   {
+    "string": "Yes. Material test reports, dimensional inspection sheets and a certificate of conformance ship with every consignment. Hardness, tensile to ASTM D412 and compression set to ASTM D395 Method B are tested in-house.",
+    "now": "not on the site"
+   },
+   {
+    "string": "What are your payment and delivery terms for international orders?",
+    "now": "on /faq"
+   },
+   {
+    "string": "TT and LC accepted, discussed per order. Ex-works Nashik or FOB Nhava Sheva. Commercial invoice, packing list and certificate of origin are issued with every consignment. Profile ships coiled or cut to length, as specified.",
+    "now": "not on the site"
+   }
+  ],
+  "sku-gaskets--epdm": [
+   {
+    "string": "Years in operation",
+    "now": "not on the site"
+   },
+   {
+    "string": "On request",
+    "now": "on /products/extrusion, /products/pads-stoppers-caps/bolero-support-pad"
+   },
+   {
+    "string": "First-pass yield",
+    "now": "not on the site"
+   },
+   {
+    "string": "On request",
+    "now": "on /products/extrusion, /products/pads-stoppers-caps/bolero-support-pad"
+   },
+   {
+    "string": "What is the minimum order quantity for this part?",
+    "now": "not on the site"
+   },
+   {
+    "string": "We supply in bulk. The minimum run is 10,000 pieces per part number, per compound, or quoted against the part where geometry or tooling makes that unrealistic. Prototype and first-article lots sit outside the minimum.",
+    "now": "on /faq"
+   },
+   {
+    "string": "Can you match a competitor specification or reverse-engineer an existing part?",
+    "now": "on /faq"
+   },
+   {
+    "string": "Yes. Send the sample gasket or the flange standard and nominal bore. An in-service gasket has taken a compression set and measures thinner than it was cut — we specify to the original thickness, not to the compressed sample.",
+    "now": "not on the site"
+   },
+   {
+    "string": "What file formats do you accept for drawings?",
+    "now": "on /faq"
+   },
+   {
+    "string": "PDF, DWG and DXF. For a flange gasket the standard and the nominal bore are often enough — ASME B16.21, AWWA C111 or EN 681-1 — and we will cut to the dimensional tables. A 3D model is not required.",
+    "now": "not on the site"
+   },
+   {
+    "string": "Do you provide material test reports with each shipment?",
+    "now": "on /faq"
+   },
+   {
+    "string": "Yes. Material test reports, dimensional inspection sheets and a certificate of conformance ship with every consignment. Hardness, tensile to ASTM D412 and compression set to ASTM D395 Method B are tested in-house.",
+    "now": "not on the site"
+   },
+   {
+    "string": "What are your payment and delivery terms for international orders?",
+    "now": "on /faq"
+   },
+   {
+    "string": "TT and LC accepted, discussed per order. Ex-works Nashik or FOB Nhava Sheva. Commercial invoice, packing list and certificate of origin are issued with every consignment.",
+    "now": "not on the site"
+   }
+  ],
+  "sku-grommets--3-pin-hole-pad": [
+   {
+    "string": "Assigned on order",
+    "now": "not on the site"
+   },
+   {
+    "string": "Years in operation",
+    "now": "not on the site"
+   },
+   {
+    "string": "On request",
+    "now": "on /products/extrusion, /products/pads-stoppers-caps/bolero-support-pad"
+   },
+   {
+    "string": "First-pass yield",
+    "now": "not on the site"
+   },
+   {
+    "string": "On request",
+    "now": "on /products/extrusion, /products/pads-stoppers-caps/bolero-support-pad"
+   },
+   {
+    "string": "What is the minimum order quantity for this part?",
+    "now": "not on the site"
+   },
+   {
+    "string": "We supply in bulk. The minimum run is 10,000 pieces per part number, per compound, or quoted against the part where geometry or tooling makes that unrealistic. Prototype and first-article lots sit outside the minimum.",
+    "now": "on /faq"
+   },
+   {
+    "string": "Can you match a competitor specification or reverse-engineer an existing part?",
+    "now": "on /faq"
+   },
+   {
+    "string": "Yes. Send the sample and a piece of the panel it fits. The groove has to match the panel gauge, and a used grommet has relaxed — we measure the panel, not the worn part, and set the hole interference from your wire sizes.",
+    "now": "not on the site"
+   },
+   {
+    "string": "What file formats do you accept for drawings?",
+    "now": "on /faq"
+   },
+   {
+    "string": "PDF, DWG, DXF and STEP. Mark the panel gauge, the panel hole diameter, the three wire diameters and the hole pitch — those four, plus the compound, are enough for us to quote and tool.",
+    "now": "not on the site"
+   },
+   {
+    "string": "Do you provide material test reports with each shipment?",
+    "now": "on /faq"
+   },
+   {
+    "string": "Yes. Material test reports, dimensional inspection sheets and a certificate of conformance ship with every consignment. Hardness, tensile to ASTM D412, compression set to ASTM D395 Method B and tear strength to ASTM D624 are tested in-house.",
+    "now": "not on the site"
+   },
+   {
+    "string": "What are your payment and delivery terms for international orders?",
+    "now": "on /faq"
+   },
+   {
+    "string": "TT and LC accepted, discussed per order. Ex-works Nashik or FOB Nhava Sheva. Commercial invoice, packing list and certificate of origin are issued with every consignment.",
+    "now": "not on the site"
+   }
+  ],
+  "sku-grommets--internal-fit": [
+   {
+    "string": "Assigned on order",
+    "now": "not on the site"
+   },
+   {
+    "string": "Years in operation",
+    "now": "not on the site"
+   },
+   {
+    "string": "On request",
+    "now": "on /products/extrusion, /products/pads-stoppers-caps/bolero-support-pad"
+   },
+   {
+    "string": "First-pass yield",
+    "now": "not on the site"
+   },
+   {
+    "string": "On request",
+    "now": "on /products/extrusion, /products/pads-stoppers-caps/bolero-support-pad"
+   },
+   {
+    "string": "What is the minimum order quantity for this part?",
+    "now": "not on the site"
+   },
+   {
+    "string": "We supply in bulk. The minimum run is 10,000 pieces per part number, per compound, or quoted against the part where geometry or tooling makes that unrealistic. Prototype and first-article lots sit outside the minimum.",
+    "now": "on /faq"
+   },
+   {
+    "string": "Can you match a competitor specification or reverse-engineer an existing part?",
+    "now": "on /faq"
+   },
+   {
+    "string": "Yes — and send a piece of the panel with the sample. A grommet that has been in service has relaxed and measures loose; the panel does not change. We take the groove from the panel gauge and the bore from your cable size.",
+    "now": "not on the site"
+   },
+   {
+    "string": "What file formats do you accept for drawings?",
+    "now": "on /faq"
+   },
+   {
+    "string": "PDF, DWG, DXF and STEP. Mark the finished panel thickness, the panel hole diameter, the cable size and the push-out force you need — those four, plus the compound, are enough for us to quote and tool.",
+    "now": "not on the site"
+   },
+   {
+    "string": "Do you provide material test reports with each shipment?",
+    "now": "on /faq"
+   },
+   {
+    "string": "Yes. Material test reports, dimensional inspection sheets and a certificate of conformance ship with every consignment. Hardness, tensile to ASTM D412, compression set to ASTM D395 Method B and tear strength to ASTM D624 are tested in-house, and push-out force is verified on first article.",
+    "now": "not on the site"
+   },
+   {
+    "string": "What are your payment and delivery terms for international orders?",
+    "now": "on /faq"
+   },
+   {
+    "string": "TT and LC accepted, discussed per order. Ex-works Nashik or FOB Nhava Sheva. Commercial invoice, packing list and certificate of origin are issued with every consignment.",
+    "now": "not on the site"
+   }
+  ],
+  "sku-o-rings--seal-filler-cap-o-rings": [
+   {
+    "string": "ISO 3601-1 designation or AS568 dash number",
+    "now": "not on the site"
+   },
+   {
+    "string": "Years in operation",
+    "now": "not on the site"
+   },
+   {
+    "string": "On request",
+    "now": "on /products/extrusion, /products/pads-stoppers-caps/bolero-support-pad"
+   },
+   {
+    "string": "First-pass yield",
+    "now": "not on the site"
+   },
+   {
+    "string": "On request",
+    "now": "on /products/extrusion, /products/pads-stoppers-caps/bolero-support-pad"
+   },
+   {
+    "string": "What is the minimum order quantity for this part?",
+    "now": "not on the site"
+   },
+   {
+    "string": "We supply in bulk. The minimum run is 10,000 pieces per part number, per compound, or quoted against the part where geometry or tooling makes that unrealistic. Prototype and first-article lots sit outside the minimum.",
+    "now": "on /faq"
+   },
+   {
+    "string": "Can you match a competitor specification or reverse-engineer an existing part?",
+    "now": "on /faq"
+   },
+   {
+    "string": "Yes. Send the size code if you have one — that is the whole specification. If not, send the old ring, and tell us the medium and temperature: a used O-ring has taken a set and measures smaller than it was moulded, so we size from the groove, not the sample.",
+    "now": "not on the site"
+   },
+   {
+    "string": "What file formats do you accept for drawings?",
+    "now": "on /faq"
+   },
+   {
+    "string": "PDF, DWG and DXF — but for an O-ring a drawing is usually unnecessary. An ISO 3601 designation or AS568 dash number, plus the compound and hardness, is a complete specification. Groove dimensions to ISO 3601-2 if you have them.",
+    "now": "not on the site"
+   },
+   {
+    "string": "Do you provide material test reports with each shipment?",
+    "now": "on /faq"
+   },
+   {
+    "string": "Yes. Material test reports, dimensional inspection sheets and a certificate of conformance ship with every consignment. Hardness, tensile to ASTM D412 and compression set to ASTM D395 Method B are tested in-house, with dimensions and surface quality checked to ISO 3601-1 and -3.",
+    "now": "not on the site"
+   },
+   {
+    "string": "What are your payment and delivery terms for international orders?",
+    "now": "on /faq"
+   },
+   {
+    "string": "TT and LC accepted, discussed per order. Ex-works Nashik or FOB Nhava Sheva. Commercial invoice, packing list and certificate of origin are issued with every consignment. O-rings ship bagged and labelled by size code.",
+    "now": "not on the site"
+   }
+  ],
+  "sku-oil-seals--compression-pump-inlays": [
+   {
+    "string": "Assigned on order",
+    "now": "not on the site"
+   },
+   {
+    "string": "Years in operation",
+    "now": "not on the site"
+   },
+   {
+    "string": "On request",
+    "now": "on /products/extrusion, /products/pads-stoppers-caps/bolero-support-pad"
+   },
+   {
+    "string": "First-pass yield",
+    "now": "not on the site"
+   },
+   {
+    "string": "On request",
+    "now": "on /products/extrusion, /products/pads-stoppers-caps/bolero-support-pad"
+   },
+   {
+    "string": "What is the minimum order quantity for this part?",
+    "now": "not on the site"
+   },
+   {
+    "string": "We supply in bulk. The minimum run is 10,000 pieces per part number, per compound — and because silicone, FKM and NBR shrink differently, each compound needs its own tool. Prototype and first-article lots sit outside the minimum.",
+    "now": "not on the site"
+   },
+   {
+    "string": "Can you match a competitor specification or reverse-engineer an existing part?",
+    "now": "on /faq"
+   },
+   {
+    "string": "Yes. Send the worn inlay and tell us what the pump handles and how hot it runs — a used insert has taken a compression set and measures thinner than moulded, so we work to the housing and the free thickness, not to the sample.",
+    "now": "not on the site"
+   },
+   {
+    "string": "What file formats do you accept for drawings?",
+    "now": "on /faq"
+   },
+   {
+    "string": "PDF, DWG, DXF and STEP. Mark the housing bore, the free thickness and the working compression — and state the medium and temperature, which decide the compound before any dimension matters.",
+    "now": "not on the site"
+   },
+   {
+    "string": "Do you provide material test reports with each shipment?",
+    "now": "on /faq"
+   },
+   {
+    "string": "Yes. Material test reports, dimensional inspection sheets and a certificate of conformance ship with every consignment. Hardness, tensile to ASTM D412 and compression set to ASTM D395 Method B are tested in-house. We do not hold food-contact or pharmaceutical approvals — tell us which scheme you need and we will confirm what we can supply.",
+    "now": "not on the site"
+   },
+   {
+    "string": "What are your payment and delivery terms for international orders?",
+    "now": "on /faq"
+   },
+   {
+    "string": "TT and LC accepted, discussed per order. Ex-works Nashik or FOB Nhava Sheva. Commercial invoice, packing list and certificate of origin are issued with every consignment.",
+    "now": "not on the site"
+   }
+  ],
+  "sku-oil-seals--epdm": [
+   {
+    "string": "The size designation",
+    "now": "not on the site"
+   },
+   {
+    "string": "The elastomer is moulded and bonded to the metal case in the same operation. Margo does rubber-to-metal bonding in-house (client-confirmed).",
+    "now": "not on the site"
+   },
+   {
+    "string": "Years in operation",
+    "now": "not on the site"
+   },
+   {
+    "string": "On request",
+    "now": "on /products/extrusion, /products/pads-stoppers-caps/bolero-support-pad"
+   },
+   {
+    "string": "First-pass yield",
+    "now": "not on the site"
+   },
+   {
+    "string": "On request",
+    "now": "on /products/extrusion, /products/pads-stoppers-caps/bolero-support-pad"
+   },
+   {
+    "string": "What is the minimum order quantity for this part?",
+    "now": "not on the site"
+   },
+   {
+    "string": "We supply in bulk. The minimum run is 10,000 pieces per part number, per compound, or quoted against the part where geometry or tooling makes that unrealistic. Prototype and first-article lots sit outside the minimum.",
+    "now": "on /faq"
+   },
+   {
+    "string": "Can you match a competitor specification or reverse-engineer an existing part?",
+    "now": "on /faq"
+   },
+   {
+    "string": "Yes. Send the old seal and, if you can, tell us how it failed — a hardened, cracked lip means heat, a grooved lip means an abrasive medium, and a polished band on the shaft means the shaft is the problem, not the seal. We size from the housing and the shaft, not from the worn part.",
+    "now": "not on the site"
+   },
+   {
+    "string": "What file formats do you accept for drawings?",
+    "now": "on /faq"
+   },
+   {
+    "string": "PDF, DWG, DXF and STEP — but a drawing is often unnecessary. Shaft diameter, housing bore, width, type A or AS, plus the medium and shaft speed is a complete specification. Add the shaft surface finish if you have it.",
+    "now": "not on the site"
+   },
+   {
+    "string": "Do you provide material test reports with each shipment?",
+    "now": "on /faq"
+   },
+   {
+    "string": "Yes. Material test reports, dimensional inspection sheets and a certificate of conformance ship with every consignment. Hardness, tensile to ASTM D412 and compression set to ASTM D395 Method B are tested in-house, with dimensions checked against DIN 3760.",
+    "now": "not on the site"
+   },
+   {
+    "string": "What are your payment and delivery terms for international orders?",
+    "now": "on /faq"
+   },
+   {
+    "string": "TT and LC accepted, discussed per order. Ex-works Nashik or FOB Nhava Sheva. Commercial invoice, packing list and certificate of origin are issued with every consignment. Seals are packed to protect the sealing lip.",
+    "now": "not on the site"
+   }
+  ],
+  "sku-oil-seals--fkm": [
+   {
+    "string": "The size designation — shaft Ø × bore Ø × width, plus type",
+    "now": "not on the site"
+   },
+   {
+    "string": "Elastomer moulded and bonded to the case in one operation. Rubber-to-metal bonding in-house (client-confirmed). Pending the complete-seal CONFIRM.",
+    "now": "not on the site"
+   },
+   {
+    "string": "Years in operation",
+    "now": "not on the site"
+   },
+   {
+    "string": "On request",
+    "now": "on /products/extrusion, /products/pads-stoppers-caps/bolero-support-pad"
+   },
+   {
+    "string": "First-pass yield",
+    "now": "not on the site"
+   },
+   {
+    "string": "On request",
+    "now": "on /products/extrusion, /products/pads-stoppers-caps/bolero-support-pad"
+   },
+   {
+    "string": "What is the minimum order quantity for this part?",
+    "now": "not on the site"
+   },
+   {
+    "string": "We supply in bulk. The minimum run is 10,000 pieces per part number, per compound, or quoted against the part where geometry or tooling makes that unrealistic. Prototype and first-article lots sit outside the minimum.",
+    "now": "on /faq"
+   },
+   {
+    "string": "Can you match a competitor specification or reverse-engineer an existing part?",
+    "now": "on /faq"
+   },
+   {
+    "string": "Yes. Send the old seal, the medium and both temperatures. If the incumbent seal is FKM, tell us why it was chosen — often the answer is a peak the shaft only sees at shutdown, and sometimes AEM at half the price covers it.",
+    "now": "not on the site"
+   },
+   {
+    "string": "What file formats do you accept for drawings?",
+    "now": "on /faq"
+   },
+   {
+    "string": "PDF, DWG, DXF and STEP — but a drawing is often unnecessary. Shaft diameter, housing bore, width, type A or AS, plus the medium and both temperatures is a complete specification. Name the FKM grade if your drawing calls one out.",
+    "now": "not on the site"
+   },
+   {
+    "string": "Do you provide material test reports with each shipment?",
+    "now": "on /faq"
+   },
+   {
+    "string": "Yes. Material test reports, dimensional inspection sheets and a certificate of conformance ship with every consignment. Hardness, tensile to ASTM D412 and compression set to ASTM D395 Method B are tested in-house, with dimensions checked against DIN 3760. Post-cure is recorded on the batch record, since it is what makes the temperature rating real.",
+    "now": "not on the site"
+   },
+   {
+    "string": "What are your payment and delivery terms for international orders?",
+    "now": "on /faq"
+   },
+   {
+    "string": "TT and LC accepted, discussed per order. Ex-works Nashik or FOB Nhava Sheva. Commercial invoice, packing list and certificate of origin are issued with every consignment. Seals are packed to protect the sealing lip.",
+    "now": "not on the site"
+   }
+  ],
+  "sku-oil-seals--nbr": [
+   {
+    "string": "The size designation",
+    "now": "not on the site"
+   },
+   {
+    "string": "The elastomer is moulded and bonded to the metal case in the same operation. Margo does rubber-to-metal bonding in-house (client-confirmed). Pending the assembly question.",
+    "now": "not on the site"
+   },
+   {
+    "string": "The sealing edge trimmed to profile and the garter spring fitted. Pending the assembly question.",
+    "now": "not on the site"
+   },
+   {
+    "string": "Years in operation",
+    "now": "not on the site"
+   },
+   {
+    "string": "On request",
+    "now": "on /products/extrusion, /products/pads-stoppers-caps/bolero-support-pad"
+   },
+   {
+    "string": "First-pass yield",
+    "now": "not on the site"
+   },
+   {
+    "string": "On request",
+    "now": "on /products/extrusion, /products/pads-stoppers-caps/bolero-support-pad"
+   },
+   {
+    "string": "What is the minimum order quantity for this part?",
+    "now": "not on the site"
+   },
+   {
+    "string": "We supply in bulk. The minimum run is 10,000 pieces per part number, per compound, or quoted against the part where geometry or tooling makes that unrealistic. Prototype and first-article lots sit outside the minimum.",
+    "now": "on /faq"
+   },
+   {
+    "string": "Can you match a competitor specification or reverse-engineer an existing part?",
+    "now": "on /faq"
+   },
+   {
+    "string": "Yes. Send the old seal and, if you can, tell us how it failed — a hardened, cracked lip means heat or ozone, a grooved lip means abrasive contamination, and a polished band on the shaft means the shaft is the problem, not the seal. We size from the housing and the shaft, not from the worn part.",
+    "now": "not on the site"
+   },
+   {
+    "string": "What file formats do you accept for drawings?",
+    "now": "on /faq"
+   },
+   {
+    "string": "PDF, DWG, DXF and STEP — but a drawing is often unnecessary. Shaft diameter, housing bore, width, type A or AS, plus the medium and the temperature range is a complete specification. State the coldest start temperature separately — it sets the nitrile content.",
+    "now": "not on the site"
+   },
+   {
+    "string": "Do you provide material test reports with each shipment?",
+    "now": "on /faq"
+   },
+   {
+    "string": "Yes. Material test reports, dimensional inspection sheets and a certificate of conformance ship with every consignment. Hardness, tensile to ASTM D412 and compression set to ASTM D395 Method B are tested in-house, with dimensions checked against DIN 3760.",
+    "now": "not on the site"
+   },
+   {
+    "string": "What are your payment and delivery terms for international orders?",
+    "now": "on /faq"
+   },
+   {
+    "string": "TT and LC accepted, discussed per order. Ex-works Nashik or FOB Nhava Sheva. Commercial invoice, packing list and certificate of origin are issued with every consignment. Seals are packed to protect the sealing lip.",
+    "now": "not on the site"
+   }
+  ],
+  "sku-oil-seals--silicone": [
+   {
+    "string": "The size designation — shaft Ø × bore Ø × width, plus type",
+    "now": "not on the site"
+   },
+   {
+    "string": "Elastomer moulded and bonded to the case. Rubber-to-metal bonding in-house (client-confirmed). Pending the assembly question.",
+    "now": "not on the site"
+   },
+   {
+    "string": "Years in operation",
+    "now": "not on the site"
+   },
+   {
+    "string": "On request",
+    "now": "on /products/extrusion, /products/pads-stoppers-caps/bolero-support-pad"
+   },
+   {
+    "string": "First-pass yield",
+    "now": "not on the site"
+   },
+   {
+    "string": "On request",
+    "now": "on /products/extrusion, /products/pads-stoppers-caps/bolero-support-pad"
+   },
+   {
+    "string": "What is the minimum order quantity for this part?",
+    "now": "not on the site"
+   },
+   {
+    "string": "We supply in bulk. The minimum run is 10,000 pieces per part number, per compound — and because silicone shrinks differently from nitrile and FKM, it needs its own tool. Prototype and first-article lots sit outside the minimum.",
+    "now": "not on the site"
+   },
+   {
+    "string": "Can you match a competitor specification or reverse-engineer an existing part?",
+    "now": "on /faq"
+   },
+   {
+    "string": "Yes — and if the seal you are replacing is silicone, tell us how long it lasted. A short life on a running shaft usually means the compound was chosen for temperature without checking the speed. We would rather quote you FKM than sell you the same failure twice.",
+    "now": "not on the site"
+   },
+   {
+    "string": "What file formats do you accept for drawings?",
+    "now": "on /faq"
+   },
+   {
+    "string": "PDF, DWG, DXF and STEP — but a drawing is often unnecessary. Shaft diameter, housing bore, width, type A or AS, plus the shaft speed, the duty cycle and both temperatures is a complete specification for this compound.",
+    "now": "not on the site"
+   },
+   {
+    "string": "Do you provide material test reports with each shipment?",
+    "now": "on /faq"
+   },
+   {
+    "string": "Yes. Material test reports, dimensional inspection sheets and a certificate of conformance ship with every consignment. Hardness, tensile to ASTM D412 and compression set to ASTM D395 Method B are tested in-house, and post-cure is recorded on the batch record — it is what makes the temperature rating real. We do not hold food-contact or pharmaceutical approvals.",
+    "now": "not on the site"
+   },
+   {
+    "string": "What are your payment and delivery terms for international orders?",
+    "now": "on /faq"
+   },
+   {
+    "string": "TT and LC accepted, discussed per order. Ex-works Nashik or FOB Nhava Sheva. Commercial invoice, packing list and certificate of origin are issued with every consignment. Seals are packed to protect the sealing lip.",
+    "now": "not on the site"
+   }
+  ],
+  "sku-pads-stoppers-caps--ac-flaps": [
+   {
+    "string": "Assigned on order",
+    "now": "not on the site"
+   },
+   {
+    "string": "Years in operation",
+    "now": "not on the site"
+   },
+   {
+    "string": "On request",
+    "now": "on /products/extrusion, /products/pads-stoppers-caps/bolero-support-pad"
+   },
+   {
+    "string": "First-pass yield",
+    "now": "not on the site"
+   },
+   {
+    "string": "On request",
+    "now": "on /products/extrusion, /products/pads-stoppers-caps/bolero-support-pad"
+   },
+   {
+    "string": "What is the minimum order quantity for this part?",
+    "now": "not on the site"
+   },
+   {
+    "string": "We supply in bulk. The minimum run is 10,000 pieces per part number, per compound, or quoted against the part where geometry or tooling makes that unrealistic. Prototype and first-article lots sit outside the minimum.",
+    "now": "on /faq"
+   },
+   {
+    "string": "Can you match a competitor specification or reverse-engineer an existing part?",
+    "now": "on /faq"
+   },
+   {
+    "string": "Yes. Send the sample and, if you can, tell us what went wrong with it — a flap that stands open has taken a compression set, a flap that buzzes is too thin or too soft, and a flap that has hardened and split was the wrong compound rather than the wrong shape.",
+    "now": "not on the site"
+   },
+   {
+    "string": "What file formats do you accept for drawings?",
+    "now": "on /faq"
+   },
+   {
+    "string": "PDF, DWG, DXF and STEP. Mark the aperture, the flap thickness and the opening pressure — and say whether you want loose flaps or a bonded frame assembly, because they are different parts to quote.",
+    "now": "not on the site"
+   },
+   {
+    "string": "Do you provide material test reports with each shipment?",
+    "now": "on /faq"
+   },
+   {
+    "string": "Yes. Material test reports, dimensional inspection sheets and a certificate of conformance ship with every consignment. Hardness, tensile to ASTM D412 and compression set to ASTM D395 Method B are tested in-house, and opening pressure is verified on first article.",
+    "now": "not on the site"
+   },
+   {
+    "string": "What are your payment and delivery terms for international orders?",
+    "now": "on /faq"
+   },
+   {
+    "string": "TT and LC accepted, discussed per order. Ex-works Nashik or FOB Nhava Sheva. Commercial invoice, packing list and certificate of origin are issued with every consignment. Flaps ship packed flat, since a folded flap takes a set.",
+    "now": "not on the site"
+   }
+  ],
+  "sku-pads-stoppers-caps--big-support-pad": [
+   {
+    "string": "Assigned on order",
+    "now": "not on the site"
+   },
+   {
+    "string": "Years in operation",
+    "now": "not on the site"
+   },
+   {
+    "string": "On request",
+    "now": "on /products/extrusion, /products/pads-stoppers-caps/bolero-support-pad"
+   },
+   {
+    "string": "First-pass yield",
+    "now": "not on the site"
+   },
+   {
+    "string": "On request",
+    "now": "on /products/extrusion, /products/pads-stoppers-caps/bolero-support-pad"
+   },
+   {
+    "string": "What is the minimum order quantity for this part?",
+    "now": "not on the site"
+   },
+   {
+    "string": "We supply in bulk. The minimum run is 10,000 pieces per part number, per compound, or quoted against the part where geometry or tooling makes that unrealistic. Prototype and first-article lots sit outside the minimum.",
+    "now": "on /faq"
+   },
+   {
+    "string": "Can you match a competitor specification or reverse-engineer an existing part?",
+    "now": "on /faq"
+   },
+   {
+    "string": "Yes — but send us the load as well as the pad. A used pad has crept and measures thinner than it was moulded, so copying its dimensions reproduces a part that is already part-worn. We work back from what it has to carry and how far it may sink.",
+    "now": "not on the site"
+   },
+   {
+    "string": "What file formats do you accept for drawings?",
+    "now": "on /faq"
+   },
+   {
+    "string": "PDF, DWG, DXF and STEP. Mark the load per pad, the deflection you can allow and the space available — those three, plus where the pad sits, are enough for us to quote. Hardness is our output, not your input.",
+    "now": "not on the site"
+   },
+   {
+    "string": "Do you provide material test reports with each shipment?",
+    "now": "on /faq"
+   },
+   {
+    "string": "Yes. Material test reports, dimensional inspection sheets and a certificate of conformance ship with every consignment. Hardness, tensile to ASTM D412 and compression set to ASTM D395 Method B are tested in-house, and load-deflection is checked on batch samples against the approved drawing.",
+    "now": "not on the site"
+   },
+   {
+    "string": "What are your payment and delivery terms for international orders?",
+    "now": "on /faq"
+   },
+   {
+    "string": "TT and LC accepted, discussed per order. Ex-works Nashik or FOB Nhava Sheva. Commercial invoice, packing list and certificate of origin are issued with every consignment. Pads ship unloaded and unstacked under compression.",
+    "now": "not on the site"
+   }
+  ],
+  "sku-pads-stoppers-caps--bolero-support-pad": [
+   {
+    "string": "Margo part number",
+    "now": "not on the site"
+   },
+   {
+    "string": "Years in operation",
+    "now": "not on the site"
+   },
+   {
+    "string": "First-pass yield",
+    "now": "not on the site"
+   },
+   {
+    "string": "What is the minimum order quantity for this part?",
+    "now": "not on the site"
+   },
+   {
+    "string": "We supply in bulk. The minimum run is 10,000 pieces per part number, per compound. That suits a distributor or a fleet operator rather than a workshop — if you need smaller quantities, we will point you to a stockist. Prototype and first-article lots sit outside the minimum.",
+    "now": "not on the site"
+   },
+   {
+    "string": "Can you match a competitor specification or reverse-engineer an existing part?",
+    "now": "on /faq"
+   },
+   {
+    "string": "Yes — that is what this part is. Send a sample, ideally an unused one. A mount taken off a vehicle has crept and measures thinner than it was moulded, so copying its dimensions reproduces a part that is already part-worn. We match the original load and deflection, not the worn shape.",
+    "now": "not on the site"
+   },
+   {
+    "string": "What file formats do you accept for drawings?",
+    "now": "on /faq"
+   },
+   {
+    "string": "PDF, DWG and DXF — but for this part you do not need a drawing. Tell us the vehicle, the variant, the model year and the mount position, or send a sample pad, and that is a complete specification.",
+    "now": "not on the site"
+   },
+   {
+    "string": "Do you provide material test reports with each shipment?",
+    "now": "on /faq"
+   },
+   {
+    "string": "Yes. Material test reports, dimensional inspection sheets and a certificate of conformance ship with every consignment. Hardness, tensile to ASTM D412 and compression set to ASTM D395 Method B are tested in-house, and load-deflection is checked on batch samples against the original specification.",
+    "now": "not on the site"
+   },
+   {
+    "string": "What are your payment and delivery terms for international orders?",
+    "now": "on /faq"
+   },
+   {
+    "string": "TT and LC accepted, discussed per order. Ex-works Nashik or FOB Nhava Sheva. Commercial invoice, packing list and certificate of origin are issued with every consignment. Parts are packed and labelled by part number and set quantity.",
+    "now": "not on the site"
+   }
+  ],
+  "sku-pads-stoppers-caps--boot-tailgate-switch": [
+   {
+    "string": "Assigned on order",
+    "now": "not on the site"
+   },
+   {
+    "string": "Years in operation",
+    "now": "not on the site"
+   },
+   {
+    "string": "On request",
+    "now": "on /products/extrusion, /products/pads-stoppers-caps/bolero-support-pad"
+   },
+   {
+    "string": "First-pass yield",
+    "now": "not on the site"
+   },
+   {
+    "string": "On request",
+    "now": "on /products/extrusion, /products/pads-stoppers-caps/bolero-support-pad"
+   },
+   {
+    "string": "What is the minimum order quantity for this part?",
+    "now": "not on the site"
+   },
+   {
+    "string": "We supply in bulk. The minimum run is 10,000 pieces per part number, per compound, or quoted against the part where geometry or tooling makes that unrealistic. Prototype and first-article lots sit outside the minimum.",
+    "now": "on /faq"
+   },
+   {
+    "string": "Can you match a competitor specification or reverse-engineer an existing part?",
+    "now": "on /faq"
+   },
+   {
+    "string": "Yes — and send the switch with the boot if you can. A boot removed from service has usually hardened, so copying its wall thickness reproduces a part that already feels stiff. We work back from the force the switch needs and the force you want the user to feel.",
+    "now": "not on the site"
+   },
+   {
+    "string": "What file formats do you accept for drawings?",
+    "now": "on /faq"
+   },
+   {
+    "string": "PDF, DWG, DXF and STEP. For this part a sample switch is worth more than a drawing. If you are sending files, mark the plunger travel, the panel aperture and the force the boot may add — and state the coldest working temperature.",
+    "now": "not on the site"
+   },
+   {
+    "string": "Do you provide material test reports with each shipment?",
+    "now": "on /faq"
+   },
+   {
+    "string": "Yes. Material test reports, dimensional inspection sheets and a certificate of conformance ship with every consignment. Hardness, tensile to ASTM D412 and compression set to ASTM D395 Method B are tested in-house, and actuation force is measured on batch samples.",
+    "now": "not on the site"
+   },
+   {
+    "string": "What are your payment and delivery terms for international orders?",
+    "now": "on /faq"
+   },
+   {
+    "string": "TT and LC accepted, discussed per order. Ex-works Nashik or FOB Nhava Sheva. Commercial invoice, packing list and certificate of origin are issued with every consignment. Boots ship bagged loose, not compressed.",
+    "now": "not on the site"
+   }
+  ],
+  "sku-pads-stoppers-caps--c-pad": [
+   {
+    "string": "Assigned on order",
+    "now": "not on the site"
+   },
+   {
+    "string": "Years in operation",
+    "now": "not on the site"
+   },
+   {
+    "string": "On request",
+    "now": "on /products/extrusion, /products/pads-stoppers-caps/bolero-support-pad"
+   },
+   {
+    "string": "First-pass yield",
+    "now": "not on the site"
+   },
+   {
+    "string": "On request",
+    "now": "on /products/extrusion, /products/pads-stoppers-caps/bolero-support-pad"
+   },
+   {
+    "string": "What is the minimum order quantity for this part?",
+    "now": "not on the site"
+   },
+   {
+    "string": "We supply in bulk. The minimum run is 10,000 pieces per part number, per compound, or quoted against the part where geometry or tooling makes that unrealistic. Prototype and first-article lots sit outside the minimum.",
+    "now": "on /faq"
+   },
+   {
+    "string": "Can you match a competitor specification or reverse-engineer an existing part?",
+    "now": "on /faq"
+   },
+   {
+    "string": "Yes — but send the load as well as the pad. A pad taken out of service has crept and measures thinner than it was moulded, so copying its dimensions reproduces a part that is already part-worn. We work back from the gap it has to hold and what sits on it.",
+    "now": "not on the site"
+   },
+   {
+    "string": "What file formats do you accept for drawings?",
+    "now": "on /faq"
+   },
+   {
+    "string": "PDF, DWG and DXF. For this part a marked-up outline is enough — slot width to clear your fastener, overall size, and the thickness you need held. Add the load per pad and hardness becomes our output rather than your input.",
+    "now": "not on the site"
+   },
+   {
+    "string": "Do you provide material test reports with each shipment?",
+    "now": "on /faq"
+   },
+   {
+    "string": "Yes. Material test reports, dimensional inspection sheets and a certificate of conformance ship with every consignment. Hardness, tensile to ASTM D412 and compression set to ASTM D395 Method B are tested in-house, and slot width is gauged against the fastener size on every batch.",
+    "now": "not on the site"
+   },
+   {
+    "string": "What are your payment and delivery terms for international orders?",
+    "now": "on /faq"
+   },
+   {
+    "string": "TT and LC accepted, discussed per order. Ex-works Nashik or FOB Nhava Sheva. Commercial invoice, packing list and certificate of origin are issued with every consignment. Pads ship flat and unloaded.",
+    "now": "not on the site"
+   }
+  ],
+  "sku-pads-stoppers-caps--epdm-pad": [
+   {
+    "string": "Assigned on order",
+    "now": "not on the site"
+   },
+   {
+    "string": "Years in operation",
+    "now": "not on the site"
+   },
+   {
+    "string": "On request",
+    "now": "on /products/extrusion, /products/pads-stoppers-caps/bolero-support-pad"
+   },
+   {
+    "string": "First-pass yield",
+    "now": "not on the site"
+   },
+   {
+    "string": "On request",
+    "now": "on /products/extrusion, /products/pads-stoppers-caps/bolero-support-pad"
+   },
+   {
+    "string": "What is the minimum order quantity for this part?",
+    "now": "not on the site"
+   },
+   {
+    "string": "We supply in bulk. The minimum run is 10,000 pieces per part number, per compound, or quoted against the part where geometry or tooling makes that unrealistic. Prototype and first-article lots sit outside the minimum.",
+    "now": "on /faq"
+   },
+   {
+    "string": "Can you match a competitor specification or reverse-engineer an existing part?",
+    "now": "on /faq"
+   },
+   {
+    "string": "Yes — but send the load as well as the pad. A pad taken out of service has crept and measures thinner than it was moulded, so copying its dimensions reproduces a part that is already part-worn. We work back from the gap it has to hold and what sits on it.",
+    "now": "not on the site"
+   },
+   {
+    "string": "What file formats do you accept for drawings?",
+    "now": "on /faq"
+   },
+   {
+    "string": "PDF, DWG and DXF. An outline with the bolt pattern marked is enough — add the load per pad and the deflection you can allow, and hardness becomes our output rather than your input. A 3D model is not required for a flat pad.",
+    "now": "not on the site"
+   },
+   {
+    "string": "Do you provide material test reports with each shipment?",
+    "now": "on /faq"
+   },
+   {
+    "string": "Yes. Material test reports, dimensional inspection sheets and a certificate of conformance ship with every consignment. Hardness, tensile to ASTM D412 and compression set to ASTM D395 Method B are tested in-house, and load-deflection is checked on batch samples against the approved drawing.",
+    "now": "not on the site"
+   },
+   {
+    "string": "What are your payment and delivery terms for international orders?",
+    "now": "on /faq"
+   },
+   {
+    "string": "TT and LC accepted, discussed per order. Ex-works Nashik or FOB Nhava Sheva. Commercial invoice, packing list and certificate of origin are issued with every consignment. Pads ship flat and unloaded.",
+    "now": "not on the site"
+   }
+  ],
+  "sku-pads-stoppers-caps--glove-box-stopper": [
+   {
+    "string": "Assigned on order",
+    "now": "not on the site"
+   },
+   {
+    "string": "Years in operation",
+    "now": "not on the site"
+   },
+   {
+    "string": "On request",
+    "now": "on /products/extrusion, /products/pads-stoppers-caps/bolero-support-pad"
+   },
+   {
+    "string": "First-pass yield",
+    "now": "not on the site"
+   },
+   {
+    "string": "On request",
+    "now": "on /products/extrusion, /products/pads-stoppers-caps/bolero-support-pad"
+   },
+   {
+    "string": "What is the minimum order quantity for this part?",
+    "now": "not on the site"
+   },
+   {
+    "string": "We supply in bulk. The minimum run is 10,000 pieces per part number, per compound, or quoted against the part where geometry or tooling makes that unrealistic. Prototype and first-article lots sit outside the minimum.",
+    "now": "on /faq"
+   },
+   {
+    "string": "Can you match a competitor specification or reverse-engineer an existing part?",
+    "now": "on /faq"
+   },
+   {
+    "string": "Yes — and send an unused one if you can. A stopper taken out of a car has taken a set and measures shorter than it was moulded, so copying it reproduces a part that already rattles. We work back from the mounting hole and how far the lid closes onto it.",
+    "now": "not on the site"
+   },
+   {
+    "string": "What file formats do you accept for drawings?",
+    "now": "on /faq"
+   },
+   {
+    "string": "PDF, DWG, DXF and STEP. Mark the mounting hole, the free height and the closed position — and send your fogging and odour limits with them. Those limits change the compound, so they are worth stating before the geometry.",
+    "now": "not on the site"
+   },
+   {
+    "string": "Do you provide material test reports with each shipment?",
+    "now": "on /faq"
+   },
+   {
+    "string": "Yes. Material test reports, dimensional inspection sheets and a certificate of conformance ship with every consignment. Hardness, tensile to ASTM D412 and compression set to ASTM D395 Method B are tested in-house. Fogging to DIN 75201 and odour to VDA 270 are reported at approval, against your specification.",
+    "now": "not on the site"
+   },
+   {
+    "string": "What are your payment and delivery terms for international orders?",
+    "now": "on /faq"
+   },
+   {
+    "string": "TT and LC accepted, discussed per order. Ex-works Nashik or FOB Nhava Sheva. Commercial invoice, packing list and certificate of origin are issued with every consignment. Stoppers ship bagged loose and uncompressed.",
+    "now": "not on the site"
+   }
+  ],
+  "sku-pads-stoppers-caps--insulator-head-cover": [
+   {
+    "string": "Assigned on order",
+    "now": "not on the site"
+   },
+   {
+    "string": "Years in operation",
+    "now": "not on the site"
+   },
+   {
+    "string": "On request",
+    "now": "on /products/extrusion, /products/pads-stoppers-caps/bolero-support-pad"
+   },
+   {
+    "string": "First-pass yield",
+    "now": "not on the site"
+   },
+   {
+    "string": "On request",
+    "now": "on /products/extrusion, /products/pads-stoppers-caps/bolero-support-pad"
+   },
+   {
+    "string": "What is the minimum order quantity for this part?",
+    "now": "not on the site"
+   },
+   {
+    "string": "We supply in bulk. The minimum run is 10,000 pieces per part number, per compound, or quoted against the part where geometry or tooling makes that unrealistic. Prototype and first-article lots sit outside the minimum.",
+    "now": "on /faq"
+   },
+   {
+    "string": "Can you match a competitor specification or reverse-engineer an existing part?",
+    "now": "on /faq"
+   },
+   {
+    "string": "Yes — send the head cover as well as the insulator if you can. The fit has to follow a casting, and a cover copied from a used sample reproduces whatever distortion the heat has already put into it. We work from the casting and the clearance you have.",
+    "now": "not on the site"
+   },
+   {
+    "string": "What file formats do you accept for drawings?",
+    "now": "on /faq"
+   },
+   {
+    "string": "PDF, DWG, DXF and STEP. A 3D model is worth more than a drawing on this part — the cover follows a casting and has to clear the bonnet with the engine moving on its mounts. Mark the attenuation you need and the surface temperature at the cover.",
+    "now": "not on the site"
+   },
+   {
+    "string": "Do you provide material test reports with each shipment?",
+    "now": "on /faq"
+   },
+   {
+    "string": "Yes. Material test reports, dimensional inspection sheets and a certificate of conformance ship with every consignment. Hardness, tensile to ASTM D412 and compression set to ASTM D395 Method B are tested in-house. We do not test electrical properties — this is a thermal and acoustic part.",
+    "now": "not on the site"
+   },
+   {
+    "string": "What are your payment and delivery terms for international orders?",
+    "now": "on /faq"
+   },
+   {
+    "string": "TT and LC accepted, discussed per order. Ex-works Nashik or FOB Nhava Sheva. Commercial invoice, packing list and certificate of origin are issued with every consignment. Covers ship nested and unstacked.",
+    "now": "not on the site"
+   }
+  ],
+  "sku-pads-stoppers-caps--l-pad": [
+   {
+    "string": "Assigned on order",
+    "now": "not on the site"
+   },
+   {
+    "string": "Years in operation",
+    "now": "not on the site"
+   },
+   {
+    "string": "On request",
+    "now": "on /products/extrusion, /products/pads-stoppers-caps/bolero-support-pad"
+   },
+   {
+    "string": "First-pass yield",
+    "now": "not on the site"
+   },
+   {
+    "string": "On request",
+    "now": "on /products/extrusion, /products/pads-stoppers-caps/bolero-support-pad"
+   },
+   {
+    "string": "What is the minimum order quantity for this part?",
+    "now": "not on the site"
+   },
+   {
+    "string": "We supply in bulk. The minimum run is 10,000 pieces per part number, per compound — or quoted per metre where the section is extruded, since the minimum then follows the die rather than the piece. Prototype and first-article lots sit outside the minimum.",
+    "now": "not on the site"
+   },
+   {
+    "string": "Can you match a competitor specification or reverse-engineer an existing part?",
+    "now": "on /faq"
+   },
+   {
+    "string": "Yes — and measure the angle on the part before you send it. Sections come out of some tools a degree or two off, and if the incumbent was out of square the assembly has usually been shimmed to suit. We work from the corner it has to sit in, not from the part that has been packing it.",
+    "now": "not on the site"
+   },
+   {
+    "string": "What file formats do you accept for drawings?",
+    "now": "on /faq"
+   },
+   {
+    "string": "PDF, DWG and DXF. A dimensioned section is enough — angle, both leg lengths and both leg thicknesses, with the inside radius if you have a preference. Add the load on each leg and hardness becomes our output rather than your input.",
+    "now": "not on the site"
+   },
+   {
+    "string": "Do you provide material test reports with each shipment?",
+    "now": "on /faq"
+   },
+   {
+    "string": "Yes. Material test reports, dimensional inspection sheets and a certificate of conformance ship with every consignment. Hardness, tensile to ASTM D412 and compression set to ASTM D395 Method B are tested in-house, and the included angle is gauged on every batch.",
+    "now": "not on the site"
+   },
+   {
+    "string": "What are your payment and delivery terms for international orders?",
+    "now": "on /faq"
+   },
+   {
+    "string": "TT and LC accepted, discussed per order. Ex-works Nashik or FOB Nhava Sheva. Commercial invoice, packing list and certificate of origin are issued with every consignment. Sections ship nested and unloaded.",
+    "now": "not on the site"
+   }
+  ],
+  "sku-pads-stoppers-caps--oil-filler-cap": [
+   {
+    "string": "Assigned on order",
+    "now": "not on the site"
+   },
+   {
+    "string": "Years in operation",
+    "now": "not on the site"
+   },
+   {
+    "string": "On request",
+    "now": "on /products/extrusion, /products/pads-stoppers-caps/bolero-support-pad"
+   },
+   {
+    "string": "First-pass yield",
+    "now": "not on the site"
+   },
+   {
+    "string": "On request",
+    "now": "on /products/extrusion, /products/pads-stoppers-caps/bolero-support-pad"
+   },
+   {
+    "string": "What is the minimum order quantity for this part?",
+    "now": "not on the site"
+   },
+   {
+    "string": "We supply in bulk. The minimum run is 10,000 pieces per part number, per compound, or quoted against the part where geometry or tooling makes that unrealistic. Prototype and first-article lots sit outside the minimum.",
+    "now": "on /faq"
+   },
+   {
+    "string": "Can you match a competitor specification or reverse-engineer an existing part?",
+    "now": "on /faq"
+   },
+   {
+    "string": "Yes — and send the filler neck measurement, not just the cap. A cap that has been in service has swollen or set, so its dimensions are no longer the ones it was moulded to. We work from the bore it has to seal against. Tell us as well whether the old cap vented.",
+    "now": "not on the site"
+   },
+   {
+    "string": "What file formats do you accept for drawings?",
+    "now": "on /faq"
+   },
+   {
+    "string": "PDF, DWG, DXF and STEP. For this part the bore diameter and depth are usually enough — add the oil temperature at the neck, whether it must vent, and how much force is acceptable to remove it by hand.",
+    "now": "not on the site"
+   },
+   {
+    "string": "Do you provide material test reports with each shipment?",
+    "now": "on /faq"
+   },
+   {
+    "string": "Yes. Material test reports, dimensional inspection sheets and a certificate of conformance ship with every consignment. Hardness, tensile to ASTM D412 and compression set to ASTM D395 Method B are tested in-house, and the sealing lip is gauged against the neck bore on every batch.",
+    "now": "not on the site"
+   },
+   {
+    "string": "What are your payment and delivery terms for international orders?",
+    "now": "on /faq"
+   },
+   {
+    "string": "TT and LC accepted, discussed per order. Ex-works Nashik or FOB Nhava Sheva. Commercial invoice, packing list and certificate of origin are issued with every consignment. Caps ship bagged loose so the sealing lip is not deformed.",
+    "now": "not on the site"
+   }
+  ],
+  "sku-pads-stoppers-caps--radiator-shroud-flaps": [
+   {
+    "string": "Assigned on order",
+    "now": "not on the site"
+   },
+   {
+    "string": "Years in operation",
+    "now": "not on the site"
+   },
+   {
+    "string": "On request",
+    "now": "on /products/extrusion, /products/pads-stoppers-caps/bolero-support-pad"
+   },
+   {
+    "string": "First-pass yield",
+    "now": "not on the site"
+   },
+   {
+    "string": "On request",
+    "now": "on /products/extrusion, /products/pads-stoppers-caps/bolero-support-pad"
+   },
+   {
+    "string": "What is the minimum order quantity for this part?",
+    "now": "not on the site"
+   },
+   {
+    "string": "We supply in bulk. The minimum run is 10,000 pieces per part number, per compound, or quoted per metre where the flap is a cut strip. Prototype and first-article lots sit outside the minimum.",
+    "now": "not on the site"
+   },
+   {
+    "string": "Can you match a competitor specification or reverse-engineer an existing part?",
+    "now": "on /faq"
+   },
+   {
+    "string": "Yes — and measure the gap, not only the old flap. A flap that has hardened has usually stopped touching the panel, and one that was too hard when new never touched it properly. The gap is the specification; the old part may never have met it.",
+    "now": "not on the site"
+   },
+   {
+    "string": "What file formats do you accept for drawings?",
+    "now": "on /faq"
+   },
+   {
+    "string": "PDF, DWG and DXF. A flat outline with the thickness marked is enough — add the smallest and largest gap the flap must close, and whether you want self-adhesive backing. A 3D model is not required for a cut flap.",
+    "now": "not on the site"
+   },
+   {
+    "string": "Do you provide material test reports with each shipment?",
+    "now": "on /faq"
+   },
+   {
+    "string": "Yes. Material test reports, dimensional inspection sheets and a certificate of conformance ship with every consignment. Hardness and tensile to ASTM D412 on solid grades, density and compression force deflection to ASTM D1056 on sponge grades, tested in-house.",
+    "now": "not on the site"
+   },
+   {
+    "string": "What are your payment and delivery terms for international orders?",
+    "now": "on /faq"
+   },
+   {
+    "string": "TT and LC accepted, discussed per order. Ex-works Nashik or FOB Nhava Sheva. Commercial invoice, packing list and certificate of origin are issued with every consignment. Flaps ship flat and uncompressed.",
+    "now": "not on the site"
+   }
+  ],
+  "sku-pads-stoppers-caps--side-step-pad": [
+   {
+    "string": "Years in operation",
+    "now": "not on the site"
+   },
+   {
+    "string": "On request",
+    "now": "on /products/extrusion, /products/pads-stoppers-caps/bolero-support-pad"
+   },
+   {
+    "string": "First-pass yield",
+    "now": "not on the site"
+   },
+   {
+    "string": "On request",
+    "now": "on /products/extrusion, /products/pads-stoppers-caps/bolero-support-pad"
+   },
+   {
+    "string": "What is the minimum order quantity for this part?",
+    "now": "not on the site"
+   },
+   {
+    "string": "We supply in bulk. The minimum run is 10,000 pieces per part number, per compound, or quoted against the part where geometry or tooling makes that unrealistic. Prototype and first-article lots sit outside the minimum.",
+    "now": "on /faq"
+   },
+   {
+    "string": "Can you match a competitor specification or reverse-engineer an existing part?",
+    "now": "on /faq"
+   },
+   {
+    "string": "Yes. Send the pad or the step frame and we will match the tread pattern, the outline and the fixing centres, then confirm compound before tooling. A used pad has worn tread and a shrunk outline — we dimension to the original, not to the worn sample.",
+    "now": "not on the site"
+   },
+   {
+    "string": "What file formats do you accept for drawings?",
+    "now": "on /faq"
+   },
+   {
+    "string": "PDF, DWG, DXF and STEP. For a tread pad the pattern artwork matters as much as the outline — send it as a DXF or a vector PDF if you have it. If you only have a sample pad, send the sample.",
+    "now": "not on the site"
+   },
+   {
+    "string": "Do you provide material test reports with each shipment?",
+    "now": "on /faq"
+   },
+   {
+    "string": "Yes. Material test reports, dimensional inspection sheets and a certificate of conformance ship with every consignment. Hardness, tensile to ASTM D412 and abrasion are tested in-house — on this part, abrasion is the one to ask for.",
+    "now": "not on the site"
+   },
+   {
+    "string": "What are your payment and delivery terms for international orders?",
+    "now": "on /faq"
+   },
+   {
+    "string": "TT and LC accepted, discussed per order. Ex-works Nashik or FOB Nhava Sheva. Commercial invoice, packing list and certificate of origin are issued with every consignment.",
+    "now": "not on the site"
+   }
+  ],
+  "sku-seals--plunger-seals": [
+   {
+    "string": "Assigned on order",
+    "now": "not on the site"
+   },
+   {
+    "string": "Years in operation",
+    "now": "not on the site"
+   },
+   {
+    "string": "On request",
+    "now": "on /products/extrusion, /products/pads-stoppers-caps/bolero-support-pad"
+   },
+   {
+    "string": "First-pass yield",
+    "now": "not on the site"
+   },
+   {
+    "string": "On request",
+    "now": "on /products/extrusion, /products/pads-stoppers-caps/bolero-support-pad"
+   },
+   {
+    "string": "What is the minimum order quantity for this part?",
+    "now": "not on the site"
+   },
+   {
+    "string": "We supply in bulk. The minimum run is 10,000 pieces per part number, per compound. A plunger in two compounds is two part numbers — and on this part that is common, since the same pump body is sold for water and for oil. Prototype and first-article lots sit outside the minimum.",
+    "now": "not on the site"
+   },
+   {
+    "string": "Can you match a competitor specification or reverse-engineer an existing part?",
+    "now": "on /faq"
+   },
+   {
+    "string": "Yes — send the plunger and tell us what the pump moves. A swollen plunger measures larger than it was made, and a worn one measures smaller, so a used sample copied dimensionally reproduces the failure rather than the part. The fluid tells us what happened to it.",
+    "now": "not on the site"
+   },
+   {
+    "string": "What file formats do you accept for drawings?",
+    "now": "on /faq"
+   },
+   {
+    "string": "PDF, DWG, DXF and STEP. A plunger drawing needs the bore it runs in — diameter, material and surface finish — along with the stroke, the strokes per minute and the fluid. Without the bore, the diameter tolerance cannot be set.",
+    "now": "not on the site"
+   },
+   {
+    "string": "Do you provide material test reports with each shipment?",
+    "now": "on /faq"
+   },
+   {
+    "string": "Yes. Material test reports, dimensional inspection sheets and a certificate of conformance ship with every consignment. Hardness and tensile to ASTM D412 and compression set to ASTM D395 Method B, tested in-house. Abrasion testing to DIN 53516 is arranged externally where the duty warrants it.",
+    "now": "not on the site"
+   },
+   {
+    "string": "What are your payment and delivery terms for international orders?",
+    "now": "on /faq"
+   },
+   {
+    "string": "TT and LC accepted, discussed per order. Ex-works Nashik or FOB Nhava Sheva. Commercial invoice, packing list and certificate of origin are issued with every consignment. Plungers ship so the sealing band is not deformed in transit.",
+    "now": "not on the site"
+   }
+  ],
+  "sku-sponge-foam-rubber--c-pillar-garnish-seal": [
+   {
+    "string": "Years in operation",
+    "now": "not on the site"
+   },
+   {
+    "string": "On request",
+    "now": "on /products/extrusion, /products/pads-stoppers-caps/bolero-support-pad"
+   },
+   {
+    "string": "First-pass yield",
+    "now": "not on the site"
+   },
+   {
+    "string": "On request",
+    "now": "on /products/extrusion, /products/pads-stoppers-caps/bolero-support-pad"
+   },
+   {
+    "string": "What is the minimum order quantity for this part?",
+    "now": "not on the site"
+   },
+   {
+    "string": "We supply in bulk. The minimum run is 10,000 pieces per part number, per compound, or quoted against the part where geometry or tooling makes that unrealistic. Prototype and first-article lots sit outside the minimum.",
+    "now": "on /faq"
+   },
+   {
+    "string": "Can you match a competitor specification or reverse-engineer an existing part?",
+    "now": "on /faq"
+   },
+   {
+    "string": "Yes. Send a sample of the existing seal and we will measure density, section and compression behaviour, then match it. A used foam seal has taken a compression set and measures thinner than it was made — we specify to the original free thickness, not to the compressed sample.",
+    "now": "not on the site"
+   },
+   {
+    "string": "What file formats do you accept for drawings?",
+    "now": "on /faq"
+   },
+   {
+    "string": "PDF, DWG and DXF. For a die-cut seal a flat profile with tolerances is all we need — a 3D model is not required. If you only have a sample, send the sample.",
+    "now": "not on the site"
+   },
+   {
+    "string": "Do you provide material test reports with each shipment?",
+    "now": "on /faq"
+   },
+   {
+    "string": "Yes. Material test reports, dimensional inspection sheets and a certificate of conformance ship with every consignment. For sponge we report density and compression behaviour to ASTM D1056 rather than solid-rubber hardness.",
+    "now": "not on the site"
+   },
+   {
+    "string": "What are your payment and delivery terms for international orders?",
+    "now": "on /faq"
+   },
+   {
+    "string": "TT and LC accepted, discussed per order. Ex-works Nashik or FOB Nhava Sheva. Commercial invoice, packing list and certificate of origin are issued with every consignment.",
+    "now": "not on the site"
+   }
+  ],
+  "sku-sponge-foam-rubber--foam-gaskets": [
+   {
+    "string": "Assigned on order",
+    "now": "not on the site"
+   },
+   {
+    "string": "Years in operation",
+    "now": "not on the site"
+   },
+   {
+    "string": "On request",
+    "now": "on /products/extrusion, /products/pads-stoppers-caps/bolero-support-pad"
+   },
+   {
+    "string": "First-pass yield",
+    "now": "not on the site"
+   },
+   {
+    "string": "On request",
+    "now": "on /products/extrusion, /products/pads-stoppers-caps/bolero-support-pad"
+   },
+   {
+    "string": "What is the minimum order quantity for this part?",
+    "now": "not on the site"
+   },
+   {
+    "string": "We supply in bulk. The minimum run is 10,000 pieces per part number, per compound, or quoted against the part where geometry or tooling makes that unrealistic. Prototype and first-article lots sit outside the minimum.",
+    "now": "on /faq"
+   },
+   {
+    "string": "Can you match a competitor specification or reverse-engineer an existing part?",
+    "now": "on /faq"
+   },
+   {
+    "string": "Yes. Send the sample or the ASTM D1056 code. Measure a sponge sample uncompressed and off the panel — a gasket that has been clamped for a year measures thinner than it was cut, and matching the compressed thickness gives you a gasket that will not seal.",
+    "now": "not on the site"
+   },
+   {
+    "string": "What file formats do you accept for drawings?",
+    "now": "on /faq"
+   },
+   {
+    "string": "PDF, DWG and DXF. For a die-cut gasket a flat DXF outline is ideal. Mark the free thickness, the compressed thickness you need, and whether the part needs self-adhesive backing. A 3D model is not required.",
+    "now": "not on the site"
+   },
+   {
+    "string": "Do you provide material test reports with each shipment?",
+    "now": "on /faq"
+   },
+   {
+    "string": "Yes. Material test reports, dimensional inspection sheets and a certificate of conformance ship with every consignment. For sponge grades we report density and compression force deflection against the ASTM D1056 designation — not Shore A hardness, which is not a sponge measurement.",
+    "now": "not on the site"
+   },
+   {
+    "string": "What are your payment and delivery terms for international orders?",
+    "now": "on /faq"
+   },
+   {
+    "string": "TT and LC accepted, discussed per order. Ex-works Nashik or FOB Nhava Sheva. Commercial invoice, packing list and certificate of origin are issued with every consignment. Sponge is shipped uncompressed, which affects volumetric freight.",
+    "now": "not on the site"
+   }
+  ]
+ }
+}

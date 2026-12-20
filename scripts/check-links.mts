@@ -38,7 +38,9 @@ function walk(dir: string, out: string[] = []): string[] {
   for (const entry of readdirSync(dir)) {
     const p = join(dir, entry);
     if (statSync(p).isDirectory()) walk(p, out);
-    else out.push(p);
+    // Forward slashes on every OS: the route parsing below splits on "/",
+    // and on Windows every page read as unbuilt and every link as broken.
+    else out.push(p.replace(/\\/g, "/"));
   }
   return out;
 }
@@ -84,6 +86,37 @@ for (const s of slugs("products")) live.add(`/products/${s}`);
 for (const s of slugs("industries")) live.add(`/industries/${s}`);
 for (const s of slugs("resources")) live.add(`/resources/${s}`);
 for (const s of slugs("legal")) live.add(`/legal/${s}`);
+// Part pages: content/skus/<category>--<part>.mdx → /products/<category>/<part>.
+for (const s of slugs("skus")) live.add(`/products/${s.replace("--", "/")}`);
+
+// Static files under public/. The href pattern below stops at the first
+// ".", so "/images/brand/margo-logo.png" is matched as "/images/brand/margo-logo".
+for (const f of walk("public")) {
+  const p = f.slice("public".length);
+  live.add(p);
+  live.add(p.replace(/\.[^/.]+$/, ""));
+}
+
+// Pages that exist only in the CMS (industries and product lines added after
+// the content files, e.g. /industries/construction) and pages built from
+// .ts content (the industry landing pages). Every published page is in a
+// sitemap, so when a server is running — CI starts one before this check —
+// its sitemaps are the full list. Without a server they are simply skipped.
+const BASE = process.env.BASE_URL ?? "http://localhost:3000";
+let fromSitemaps = 0;
+for (const sm of ["/sitemap.xml", "/products/sitemap/0.xml"]) {
+  try {
+    const xml = await (await fetch(BASE + sm)).text();
+    for (const m of xml.matchAll(/<loc>https?:\/\/[^/<]+(\/[^<]*)<\/loc>/g)) {
+      live.add(m[1].replace(/\/$/, "") || "/");
+      fromSitemaps++;
+    }
+  } catch {
+    /* no server: file-based routes only */
+  }
+}
+if (!fromSitemaps)
+  console.log(`\n  ○  No sitemap at ${BASE}: CMS-only pages are not known to this run.`);
 
 /* ── What is linked? ────────────────────────────────────────────────────── */
 type Hit = { href: string; file: string };
