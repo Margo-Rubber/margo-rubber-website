@@ -40,7 +40,9 @@ function scanText(rawSource: string, text: string) {
     hits.push({
       source,
       pattern: h.rule.pattern.source.slice(0, 40),
-      match: h.match,
+      // One space for any run of whitespace: a match across a line break is
+      // CRLF on a Windows checkout and LF on CI.
+      match: h.match.replace(/\s+/g, " "),
       context: text.slice(Math.max(0, h.index - 40), h.index + h.match.length + 40).replace(/\s+/g, " ").trim(),
     });
   }
