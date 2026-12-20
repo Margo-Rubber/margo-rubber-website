@@ -4,6 +4,7 @@ import { SITE_URL } from "@/lib/seo";
 import { publishedRoutes } from "@/lib/published";
 import { landingPaths } from "@/content/industry-landings";
 import { FAQ_PATH } from "@/content/ordering-faqs";
+import { INSIGHTS_INDEXABLE } from "@/content/press";
 
 /**
  * /sitemap.xml — every published document except the product tree, which
@@ -40,6 +41,9 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   if (IS_VISION) return [];
 
   const routes = await publishedRoutes();
+  // Pages built in code rather than from a CMS document (tickets P01, P08).
+  // /insights joins once it lists something — see src/content/press.ts.
+  const coded = ["/press", ...(INSIGHTS_INDEXABLE ? ["/insights"] : [])];
   return [
     ...routes
       .filter((r) => r.type !== "productCategory" && r.type !== "sku")
@@ -58,5 +62,10 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     })),
     // /faq lives in code too (src/content/ordering-faqs.ts).
     { url: `${SITE_URL}${FAQ_PATH}`, changeFrequency: "monthly" as const, priority: 0.5 },
+    ...coded.map((path) => ({
+      url: `${SITE_URL}${path}`,
+      changeFrequency: "monthly" as const,
+      priority: 0.5,
+    })),
   ];
 }

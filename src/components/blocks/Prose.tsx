@@ -43,7 +43,75 @@ export function headingSlug(text: string): string {
     .replace(/^-|-$/g, "");
 }
 
-const components: PortableTextComponents = {
+/** One numbered data table in a guide, as the page renders it and the CSV route serves it. */
+export type GuideTable = { n: number; caption?: string; columns: string[]; rows: string[][] };
+
+type RawBlock = {
+  _type?: string;
+  _key?: string;
+  caption?: unknown;
+  columns?: unknown;
+  rows?: unknown;
+  markDefs?: Array<{ _key?: string; _type?: string; href?: string }>;
+  children?: Array<{ text?: string; marks?: string[] }>;
+};
+
+function tableOf(block: RawBlock): Omit<GuideTable, "n"> | null {
+  if (block?._type !== "guideTable") return null;
+  const columns = (Array.isArray(block.columns) ? block.columns : []).map(String);
+  const rows = (Array.isArray(block.rows) ? block.rows : []).map((r) => String(r).split("|").map((c) => c.trim()));
+  if (!columns.length || !rows.length) return null;
+  return { caption: block.caption ? String(block.caption) : undefined, columns, rows };
+}
+
+/**
+ * Every table in a guide body, numbered in reading order from 1 (3rd Shade
+ * ticket P03). The number is the table's address: `#table-2` on the page and
+ * `/resources/<slug>/table-2.csv` for its data, so another site can cite one
+ * table rather than the whole guide.
+ */
+export function guideTables(value: unknown): GuideTable[] {
+  if (!Array.isArray(value)) return [];
+  const out: GuideTable[] = [];
+  let heading: string | undefined;
+  for (const block of value as (RawBlock & { style?: string })[]) {
+    // A table with no caption of its own is captioned by the section it
+    // sits in — the nearest heading above it.
+    if (block?._type === "block" && /^h[2-4]$/.test(block.style ?? "")) {
+      heading = (block.children ?? []).map((c) => c.text ?? "").join("").trim() || heading;
+    }
+    const t = tableOf(block);
+    if (t) out.push({ n: out.length + 1, ...t, caption: t.caption ?? heading });
+  }
+  return out;
+}
+
+/**
+ * The external sources a guide links to, in the order they first appear —
+ * the "References" list under the article. Taken from the links the writer
+ * already put in the prose, so the list never names a source the text does
+ * not use.
+ */
+export function guideReferences(value: unknown): { href: string; label: string }[] {
+  if (!Array.isArray(value)) return [];
+  const seen = new Map<string, string>();
+  for (const block of value as RawBlock[]) {
+    if (block?._type !== "block") continue;
+    for (const def of block.markDefs ?? []) {
+      const href = String(def.href ?? "");
+      if (def._type !== "link" || !/^https?:\/\//.test(href) || seen.has(href)) continue;
+      const text = (block.children ?? [])
+        .filter((c) => c.marks?.includes(def._key ?? ""))
+        .map((c) => c.text ?? "")
+        .join("")
+        .trim();
+      seen.set(href, text || href);
+    }
+  }
+  return [...seen].map(([href, label]) => ({ href, label }));
+}
+
+const componentsFor = (slug?: string): PortableTextComponents => ({
   block: {
     normal: ({ children }) => <p>{children}</p>,
     // H2 is the section level the content sheets write the guides at; the
@@ -82,15 +150,29 @@ const components: PortableTextComponents = {
 
   types: {
     // A data table. Cells arrive as pipe-separated strings — the plainest
-    // thing an editor can type — and are split here.
+    // thing an editor can type — and are split here. Each one is numbered
+    // (stamped by <Prose>), carries an id another page can link to, a
+    // caption saying what it is, and a link to the same data as CSV (P03).
     guideTable: ({ value }) => {
-      const columns = (value?.columns as string[] | undefined) ?? [];
-      const rows = ((value?.rows as string[] | undefined) ?? []).map((r) => r.split("|").map((c) => c.trim()));
-      if (!columns.length || !rows.length) return null;
+      const t = tableOf(value as RawBlock);
+      if (!t) return null;
+      const { columns, rows } = t;
+      const n = Number((value as { _n?: number })._n ?? 0);
+      const caption = t.caption ?? (value as { _heading?: string })._heading;
       return (
+        <div className="my-8">
         <div className="overflow-x-auto">
-          <table>
-            {value?.caption ? <caption>{String(value.caption)}</caption> : null}
+          <table id={n ? `table-${n}` : undefined} className="scroll-mt-28">
+            {n || caption ? (
+              <caption className="text-ink-3 caption-top pb-3 text-left text-sm">
+                {n ? (
+                  <a href={`#table-${n}`} className="text-ink font-semibold">
+                    Table {n}.
+                  </a>
+                ) : null}
+                {caption ? `${n ? " " : ""}${caption}` : null}
+              </caption>
+            ) : null}
             <thead>
               <tr>
                 {columns.map((c) => (
@@ -118,6 +200,18 @@ const components: PortableTextComponents = {
               ))}
             </tbody>
           </table>
+        </div>
+          {slug && n ? (
+            <p className="mt-2 text-xs">
+              <a
+                href={`/resources/${slug}/table-${n}.csv`}
+                download={`margo-${slug}-table-${n}.csv`}
+                className="text-accent-400 underline-offset-4 hover:underline"
+              >
+                Download table {n} as CSV
+              </a>
+            </p>
+          ) : null}
         </div>
       );
     },
@@ -149,7 +243,7 @@ const components: PortableTextComponents = {
       );
     },
   },
-};
+});
 
 export type ProseValue = Parameters<typeof PortableText>[0]["value"];
 
@@ -163,6 +257,19 @@ export function hasProse(value: unknown): boolean {
   });
 }
 
-export function Prose({ value }: { value: ProseValue }) {
-  return <PortableText value={value} components={components} />;
+/**
+ * `slug` is the guide's, for the per-table CSV links; without it the tables
+ * are still numbered but offer no download.
+ */
+export function Prose({ value, slug }: { value: ProseValue; slug?: string }) {
+  // The renderer sees one block at a time, so each table is stamped with its
+  // number first — the same count guideTables() and the CSV route use.
+  const tables = guideTables(Array.isArray(value) ? value : [value]);
+  let n = 0;
+  const numbered = (Array.isArray(value) ? value : [value]).map((b) => {
+    if (!tableOf(b as RawBlock)) return b;
+    const t = tables[n++];
+    return { ...(b as object), _n: t.n, _heading: t.caption };
+  }) as ProseValue;
+  return <PortableText value={numbered} components={componentsFor(slug)} />;
 }

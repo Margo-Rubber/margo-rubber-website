@@ -6,8 +6,8 @@ import { trail } from "@/lib/breadcrumbs";
 import { notFound } from "next/navigation";
 import { getResourcePage, listResources, resourceSlugs } from "@/lib/resource-source";
 import { emphasised } from "@/components/ui/Emphasis";
-import { Prose } from "@/components/blocks/Prose";
-import { buildMetadata } from "@/lib/seo";
+import { Prose, guideReferences, guideTables } from "@/components/blocks/Prose";
+import { SITE_URL, buildMetadata } from "@/lib/seo";
 import { articleNode, pageGraph } from "@/lib/schema";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { Container } from "@/components/ui/Section";
@@ -74,6 +74,13 @@ export default async function ResourceGuidePage(
   const live = new Set((await publishedRoutes()).filter((r) => r.type === "resource").map((r) => r.slug));
   const pages = related.pages.filter((p) => !p.href.startsWith("/resources/") || live.has(p.href.slice("/resources/".length)));
   const resources = related.resources.filter((r) => live.has(r));
+
+  const pageUrl = `${SITE_URL}/resources/${slug}`;
+  const tables = prose ? guideTables(prose) : [];
+  const references = prose ? guideReferences(prose) : [];
+  // Author-date style: the firm until a named engineer signs the guide (P02).
+  const dated = fm.updatedAt ?? fm.publishedAt;
+  const citation = `Margo Rubber Products${dated ? ` (${dated.slice(0, 4)})` : ""}. ${fm.h1}. Nashik: Margo Rubber Products. ${pageUrl}${dated ? ` (last updated ${longDate(dated)})` : ""}.`;
 
   const crumbs = trail(
     ["Resources", "/resources"],
@@ -146,7 +153,7 @@ export default async function ResourceGuidePage(
           <div className="prose-guide max-w-[68ch] pb-16">
             {/* Same wrapper for both sources, so a guide written in Studio and
                 one written in MDX are indistinguishable once rendered. */}
-            {prose ? <Prose value={prose} /> : Content ? <Content /> : null}
+            {prose ? <Prose value={prose} slug={slug} /> : Content ? <Content /> : null}
           </div>
         ) : (
           <div className="rounded-card border-line border-l-accent-400 mb-16 max-w-[68ch] border border-l-2 bg-[#0B0D10] p-7 md:p-9">
@@ -174,6 +181,38 @@ export default async function ResourceGuidePage(
               </Link>
             </div>
           </div>
+        )}
+
+        {/* References and "cite this page" — what a writer needs to link
+            here rather than paraphrase (3rd Shade ticket P03). The list is
+            the outside sources the guide's own prose links to. */}
+        {hasBody && references.length > 0 && (
+          <section className="max-w-[68ch] pb-12" aria-labelledby="references">
+            <h2 id="references" className="text-h2">References</h2>
+            <ol className="text-ink-3 mt-5 list-decimal space-y-2 pl-5 text-sm leading-relaxed">
+              {references.map((r, i) => (
+                <li key={`${i}-${r.label}`}>
+                  <a href={r.href} rel="noopener noreferrer" target="_blank" className="text-accent-400 underline-offset-4 hover:underline">
+                    {r.label}
+                  </a>
+                </li>
+              ))}
+            </ol>
+          </section>
+        )}
+        {hasBody && (
+          <section id="cite" className="rounded-card border-line mb-16 max-w-[68ch] scroll-mt-28 border bg-[#0B0D10] p-6 md:p-7" aria-labelledby="cite-heading">
+            <h2 id="cite-heading" className="text-eyebrow text-ink-4 font-mono uppercase">Cite this page</h2>
+            <p className="text-ink-2 mt-4 text-sm leading-relaxed">{citation}</p>
+            {tables.length > 0 && (
+              <p className="text-ink-4 mt-3 text-xs leading-relaxed">
+                To cite one table, link it by number:{" "}
+                <code className="text-ink-3">{`${pageUrl}#table-1`}</code>
+                {tables.length > 1 ? ` to #table-${tables.length}` : ""}. Each table&apos;s data is also
+                available as CSV under it.
+              </p>
+            )}
+          </section>
         )}
 
         {/* The questions the FAQPage node carries, on the page as well —

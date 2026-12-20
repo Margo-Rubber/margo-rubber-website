@@ -22,6 +22,8 @@
  * → /products/bushes, Transport — Rail & Marine → /industries/transport.
  */
 
+import { INSIGHTS_INDEXABLE } from "@/content/press";
+
 export type RouteEntry = {
   slug: string;
   label: string;
@@ -116,6 +118,11 @@ export const COMPANY_LINKS: readonly { label: string; href: string }[] = [
   { label: "Export Markets", href: "/export" },
   { label: "Case Studies", href: "/case-studies" },
   { label: "Resources", href: "/resources" },
+  // Tickets P01 and P08: a page a journalist or an editor can link to.
+  // Insights joins once it lists something: until then it is an empty,
+  // noindex page, and a footer link on every page would point at it.
+  { label: "Press", href: "/press" },
+  ...(INSIGHTS_INDEXABLE ? [{ label: "Insights", href: "/insights" }] : []),
   { label: "Contact Us", href: "/contact" },
 ];
 

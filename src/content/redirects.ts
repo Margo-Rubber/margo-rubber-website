@@ -69,6 +69,12 @@ export const REDIRECTS: readonly Redirect[] = [
     why: "Sheet 30: \"Unpublish now, 301 to /about\" — the page claimed four certifications not held; /about, /certifications and /export carry what was true.",
   },
 
+  /* ── The media page (3rd Shade ticket P01) ─────────────────────────────
+     The two paths a journalist guesses first, both 404 in the 17 Nov 2026
+     crawl, send them to the one press page. */
+  { from: "/news", to: "/press", why: "Ticket P01: one press page; /news is the first path a journalist tries." },
+  { from: "/media", to: "/press", why: "Ticket P01: one press page." },
+
   /* ── The WordPress site's URLs (Build Checklist B15, CUTOVER.md §7) ────
      From the old site's own sitemaps, crawled 2026-09-18: 28 WooCommerce
      product pages, the pages, two category archives and the theme leftovers

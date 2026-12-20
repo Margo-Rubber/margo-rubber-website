@@ -49,7 +49,9 @@ const DISALLOW = [
   // render. Certificate PDFs under /sanity-files/ stay open too.
   "/*?_rsc=",
   "/*&_rsc=",
-  "/sanity-files/*.glb",
+  // The 3D models (.glb) are open again (3rd Shade ticket P07, 18 Nov
+  // 2026): /models/<slug> pages and Sketchfab entries link to them, and a
+  // linked model a crawler may not fetch earns nothing.
 ];
 
 export default function robots(): MetadataRoute.Robots {
