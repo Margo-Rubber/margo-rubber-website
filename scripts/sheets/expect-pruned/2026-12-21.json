@@ -1,0 +1,20 @@
+{
+ "date": "2026-12-21",
+ "why": "The guide gave −001 to −475 as 369 sizes; the range holds 349 (src/content/as568.ts). Corrected by scripts/migrations/2026-12-21-size-chart-count-and-links.mts.",
+ "removed": {
+  "resource-o-ring-size-chart": [
+   {
+    "string": "North American drawings and most global hydraulics. Dash numbers −001 to −475, 369 sizes",
+    "now": "same text with \"349 sizes\""
+   },
+   {
+    "string": "The full series runs from −001 to −475, 369 sizes in all. Take −214: the 2 series fixes the cross-section at 0.139 in (3.531 mm), and 14 is its position in the inside-diameter sequence at that thickness. Half the identification is done before you look anything up.",
+    "now": "same text with \"349 sizes\""
+   },
+   {
+    "string": "The series sets the cross-section and the remaining digits set the inside diameter. A −2xx ring has a 0.139 in (3.531 mm) cross-section; a −3xx ring has 0.210 in (5.334 mm). The full range runs from −001 to −475, 369 sizes.",
+    "now": "same text with \"349 sizes\""
+   }
+  ]
+ }
+}

@@ -49,6 +49,8 @@ export type Landing = {
    * page owns the industry one ("automotive rubber bushes manufacturer india").
    */
   productCategory?: string;
+  /** Guides this buyer reads next (/resources slugs), shown as "Further Reading". */
+  guides: string[];
   parts: { eyebrow: string; heading: string; body: string; items: LandingPart[] };
   specs: {
     eyebrow: string;
@@ -120,6 +122,7 @@ const AUTOMOTIVE: Landing[] = [
     answer: "Margo Rubber Products moulds automotive rubber bushes in 8–20 mm bore by 20–40 mm OD for silent blocks, 10–30 by 25–60 mm for insulation bushes and 12–40 by 30–80 mm for linkage bushes, at 45 to 75 Shore A, with dimensions held to ISO 3302-1 class M1 to M4. AEM covers −40 to +175 °C under the bonnet. Minimum run 10,000 pieces per part number; installed capacity 5 million parts a month.",
     chips: ["Bonded and unbonded", "45–75 Shore A", "AEM · NBR · NR · EPDM"],
     enquiryPart: "Rubber Bushes",
+    guides: ["rubber-to-metal-bonded-parts-guide"],
     parts: {
       eyebrow: "AUTOMOTIVE BUSHES WE MOULD",
       heading: "Bushes for suspension, engine and body mounting.",
@@ -179,6 +182,7 @@ const AUTOMOTIVE: Landing[] = [
     answer: "Margo Rubber Products moulds automotive oil seals in NBR for mineral oil, fuel and hydraulic fluid from −30 to +120 °C, and in FKM up to +250 °C for fuel and aggressive chemistry, in DIN 3760 or ISO 6194 sizes. EPDM is used for water, steam and brake fluid, never petroleum oil. Minimum run 10,000 pieces per part number, per compound; quotation in 48 hours.",
     chips: ["DIN 3760 · ISO 6194", "NBR · FKM · AEM", "Metal-cased and rubber-covered"],
     enquiryPart: "Oil Seals",
+    guides: ["fkm-vs-nbr-oil-seal-guide"],
     parts: {
       eyebrow: "AUTOMOTIVE OIL SEALS WE MOULD",
       heading: "Pick by the medium, then the temperature.",
@@ -239,6 +243,7 @@ const AUTOMOTIVE: Landing[] = [
     answer: "Margo Rubber Products moulds automotive O-rings at 30 to 90 Shore A, depending on the compound, in AEM, EPDM, FKM, NBR and silicone, to AS568, ISO 3601, JIS B2401 and DIN 3771. Tolerance follows the standard and the cross-section. Sizes outside the catalogue are cut to your drawing. Minimum run 10,000 pieces per part number, per compound; installed capacity 5 million parts a month.",
     chips: ["AS568 · ISO 3601 · DIN 3771", "30–90 Shore A", "5 compounds"],
     enquiryPart: "O-Rings",
+    guides: ["o-ring-size-chart", "fkm-vs-nbr-oil-seal-guide"],
     parts: {
       eyebrow: "AUTOMOTIVE O-RINGS WE MOULD",
       heading: "Standard sizes and drawing sizes.",
@@ -289,6 +294,7 @@ const AUTOMOTIVE: Landing[] = [
     answer: "Margo Rubber Products moulds automotive grommets sized from the panel hole and panel thickness: 6–12 mm holes take a 1.0–1.6 mm panel, 12–25 mm holes take 1.2–2.0 mm, and 25–50 mm holes take 1.6–3.0 mm. Open, blind, multi-hole and oval grommets come in that range; holes above 50 mm and bulkhead grommets are cut to print. Minimum run 10,000 pieces per part number.",
     chips: ["Open · blind · multi-hole", "6–50 mm holes", "EPDM · NBR · silicone"],
     enquiryPart: "Grommets",
+    guides: ["rubber-components-guide"],
     parts: {
       eyebrow: "AUTOMOTIVE GROMMETS WE MOULD",
       heading: "Sized from the hole and the panel.",
@@ -349,6 +355,7 @@ const AUTOMOTIVE: Landing[] = [
     answer: "Margo Rubber Products moulds automotive rubber pads, stoppers and caps in EPDM, NBR and natural rubber to the customer's controlled drawing, including the Bolero support pad and side step pad. Each part is approved as a first-article sample before volume release. Minimum run 10,000 pieces per part number, per compound; installed capacity 5 million parts a month; quotation in 48 hours.",
     chips: ["EPDM · NBR · NR", "Drawing-controlled", "First-article approval"],
     enquiryPart: "Pads, Stoppers & Caps",
+    guides: ["rubber-components-guide"],
     parts: {
       eyebrow: "AUTOMOTIVE PADS AND STOPPERS WE MOULD",
       heading: "Small parts, made by the hundred thousand.",
@@ -399,6 +406,7 @@ const AUTOMOTIVE: Landing[] = [
     answer: "Margo Rubber Products extrudes automotive rubber profiles to ±0.2 mm on the critical dimensions, recorded to ISO 3302-1 class E1 to E3, in EPDM, FKM, NBR, neoprene and silicone at 40–85 Shore A, across −60 to +250 °C. EPDM edge trim covers −40 to +140 °C for sun, rain and ozone. Pricing is per metre against your total run length.",
     chips: ["±0.2 mm critical dimensions", "EPDM · neoprene · silicone", "Cut lengths or coils"],
     enquiryPart: "Extrusion",
+    guides: ["silicone-vs-epdm-high-temperature-seals"],
     parts: {
       eyebrow: "AUTOMOTIVE PROFILES WE EXTRUDE",
       heading: "Seals by the metre.",
@@ -448,6 +456,7 @@ const AUTOMOTIVE: Landing[] = [
     answer: "Margo Rubber Products supplies Tier 2 and Tier 1 automotive suppliers with rubber bushes, oil seals, O-rings, grommets, pads, stoppers, boots and extruded profiles, moulded to drawing at its ISO 9001:2015 certified plant in Nashik. Installed capacity is 5 million parts a month against about 1.5 million in production. Minimum run 10,000 pieces per part number, per compound. Quotation in 48 hours; production in three to four weeks.",
     chips: ["5 million parts a month installed", "10,000-piece runs", "Quote in 48 hours"],
     enquiryPart: "Automotive components",
+    guides: ["how-to-evaluate-a-rubber-manufacturer"],
     parts: {
       eyebrow: "WHAT TIER 2 SUPPLIERS BUY FROM US",
       heading: "The rubber inside your assembly.",
@@ -510,6 +519,7 @@ const AUTOMOTIVE: Landing[] = [
     answer: "Margo Rubber Products supplies automotive rubber parts to suppliers in Pune, Chakan, Talegaon and Ranjangaon from its plant in Vilholi, Nashik, about 210 km by road. Rubber bushes, oil seals, O-rings, grommets, pads and profiles are moulded to drawing, with a minimum run of 10,000 pieces per part number and installed capacity of 5 million parts a month. Quotation in 48 hours.",
     chips: ["About 210 km by road", "Passenger, two-wheeler, CV", "Quote in 48 hours"],
     enquiryPart: "Automotive components",
+    guides: ["nashik-location-advantage"],
     parts: {
       eyebrow: "WHAT PUNE SUPPLIERS BUY FROM US",
       heading: "Rubber for passenger cars, two-wheelers and trucks.",
@@ -559,6 +569,7 @@ const AUTOMOTIVE: Landing[] = [
     answer: "Margo Rubber Products supplies automotive rubber parts to suppliers in Aurangabad (Chhatrapati Sambhajinagar), Waluj, Shendra and Bidkin from its plant in Vilholi, Nashik, about 190 km by road. Oil seals, rubber bushes, O-rings, grommets, boots and pads are moulded to drawing, with a minimum run of 10,000 pieces per part number and installed capacity of 5 million parts a month.",
     chips: ["About 190 km by road", "Two- and three-wheeler", "Quote in 48 hours"],
     enquiryPart: "Automotive components",
+    guides: ["nashik-location-advantage"],
     parts: {
       eyebrow: "WHAT AURANGABAD SUPPLIERS BUY FROM US",
       heading: "Rubber for two-wheelers, three-wheelers and components.",
@@ -608,6 +619,7 @@ const AUTOMOTIVE: Landing[] = [
     answer: "Margo Rubber Products has moulded rubber parts in Vilholi, Nashik since 2005, and supplies automotive suppliers across Satpur, Sinnar, Igatpuri and the Ambad industrial area. Rubber bushes, oil seals, O-rings, grommets, pads and profiles are moulded to drawing, with a minimum run of 10,000 pieces per part number, installed capacity of 5 million parts a month and quotation in 48 hours.",
     chips: ["In Nashik since 2005", "Local supply and visits", "Quote in 48 hours"],
     enquiryPart: "Automotive components",
+    guides: ["nashik-location-advantage", "how-to-evaluate-a-rubber-manufacturer"],
     parts: {
       eyebrow: "WHAT NASHIK SUPPLIERS BUY FROM US",
       heading: "Local rubber for the Nashik automotive belt.",
@@ -643,6 +655,12 @@ const AUTOMOTIVE: Landing[] = [
     closing: { lines: ["Nashik supplier?", "Bring the part in."], body: "Send the drawing or bring the part to Vilholi. We reply within 48 hours with a compound recommendation, tooling plan and quotation." },
   },
 ];
+
+/**
+ * The day this file's copy last changed: the landing pages' <lastmod> in the
+ * sitemap. Set it with a content edit, never on a build.
+ */
+export const LANDINGS_UPDATED = "2026-12-21";
 
 export const LANDINGS: Record<string, Landing[]> = {
   automotive: AUTOMOTIVE,

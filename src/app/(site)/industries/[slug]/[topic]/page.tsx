@@ -8,6 +8,7 @@ import { getIndustryPage } from "@/lib/industry-source";
 import { BlockRenderer } from "@/components/blocks/BlockRenderer";
 import { IndustryHero } from "@/components/sections/IndustryDetail";
 import { Section } from "@/components/ui/Section";
+import { FurtherReading } from "@/components/sections/FurtherReading";
 import type { Block } from "@/content/blocks";
 import { LANDINGS, landingBySlug, landingsFor, type Landing } from "@/content/industry-landings";
 
@@ -137,6 +138,8 @@ export default async function IndustryLandingPage(props: PageProps<"/industries/
       />
 
       <BlockRenderer blocks={body} comp2={false} heroEyebrow={landing.badge} />
+
+      <FurtherReading slugs={landing.guides} />
 
       {siblings.length > 0 && (
         <Section

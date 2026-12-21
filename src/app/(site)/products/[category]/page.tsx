@@ -157,6 +157,7 @@ export default async function ProductCategoryPage(
         link={fm.heroLink}
         stats={fm.heroStats}
         image={fm.hero?.image}
+        imageAlt={`${fm.navLabel} made by Margo Rubber Products`}
         actions={fm.heroActions}
         eyebrowVariant={fm.heroActions.length > 0 ? "rule" : "badge"}
         statsAlign={fm.heroStatsAlign}

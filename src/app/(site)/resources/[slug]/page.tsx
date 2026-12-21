@@ -12,6 +12,8 @@ import { articleNode, pageGraph } from "@/lib/schema";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { Container } from "@/components/ui/Section";
 import { publishedRoutes } from "@/lib/published";
+import { As568Chart } from "@/components/sections/As568Chart";
+import { AS568_GUIDE } from "@/content/as568";
 
 export async function generateStaticParams() {
   return (await resourceSlugs()).map((slug) => ({ slug }));
@@ -147,6 +149,8 @@ export default async function ResourceGuidePage(
           )}
         </Container>
       </header>
+
+      {slug === AS568_GUIDE && <As568Chart slug={slug} />}
 
       <Container>
         {hasBody ? (

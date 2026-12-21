@@ -12,6 +12,9 @@
  * questions, including part-specific test-report answers, are kept.
  */
 
+/** The day /faq last changed: its <lastmod> in the sitemap. Set it with a content edit. */
+export const FAQ_UPDATED = "2026-12-21";
+
 export const ORDERING_FAQS: readonly { q: string; a: string }[] = [
   {
     q: "What is the minimum order quantity?",

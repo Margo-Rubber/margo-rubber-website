@@ -131,6 +131,7 @@ export function CategoryHero({
   link,
   stats,
   image,
+  imageAlt,
   actions,
   eyebrowVariant = "badge",
   breadcrumb,
@@ -150,6 +151,8 @@ export function CategoryHero({
   /** Short uppercase facts under the subhead (sheets 36–39). */
   chips?: readonly string[];
   image?: string;
+  /** What the photo shows, for an upload that carries no alt text of its own. */
+  imageAlt?: string;
   /** Hero buttons. The UI-changes2 comps open with two; the nine older
    *  category pages have none and pass nothing. */
   actions?: readonly { label: string; href: string; variant?: "primary" | "secondary" }[];
@@ -251,6 +254,7 @@ export function CategoryHero({
             <div className={`absolute top-[var(--header-h)] right-0 bottom-0 left-[16%] -z-30 hidden [mask-image:linear-gradient(to_right,transparent,#000_22%)] lg:block ${bleedFrame ?? ""}`}>
               <Img
                 k={bleedImage ?? image}
+                fallbackAlt={imageAlt}
                 fill
                 priority
                 sizes="85vw"
@@ -363,6 +367,7 @@ export function CategoryHero({
         {image && (
           <Img
             k={image}
+            fallbackAlt={imageAlt}
             priority
             sizes="(min-width: 1024px) 60vw, (min-width: 640px) 32rem, 100vw"
             className={`hero-media max-lg:max-w-[32rem] max-lg:brightness-[0.7] lg:contrast-[1.04] [--hero-media-max-h:60vw]${

@@ -105,6 +105,17 @@ export function getStatus(collection: string, slug: string): string {
   return typeof data.status === "string" ? data.status : "placeholder";
 }
 
+/**
+ * The day a file-based page was last updated, or published — the date its
+ * page shows, read the same way as getStatus and for the same reasons.
+ */
+export function getFileDate(collection: string, slug: string): string | undefined {
+  const file = path.join(CONTENT_ROOT, collection, `${slug}.mdx`);
+  if (!fs.existsSync(file)) return undefined;
+  const { data } = matter(fs.readFileSync(file, "utf8"));
+  return [data.updatedAt, data.publishedAt].find((d): d is string => typeof d === "string");
+}
+
 /** Only indexable pages enter the sitemap, are indexable, and emit schema. */
 export function getPublishedSlugs(collection: string): string[] {
   return getAllSlugs(collection as Collection).filter(
