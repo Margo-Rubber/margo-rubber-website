@@ -1,3 +1,4 @@
+import { ProductQuote } from "@/components/sections/ProductQuote";
 import { AnswerLead } from "@/components/sections/AnswerLead";
 import { answerBlockFor } from "@/content/answer-blocks";
 import { notFound } from "next/navigation";
@@ -122,6 +123,10 @@ export default async function IndustryPage(props: PageProps<"/industries/[slug]"
           </ul>
         </Section>
       )}
+
+      {/* The quote form, pre-filled with the industry (change plan ticket 1).
+          The catalogue form below stays; each has its own id. */}
+      <ProductQuote part={`${fm.navLabel} rubber parts`} formId={`quote-industry-${slug}`} />
 
       {/* Industry catalogue, behind a short form. Each request is stored as a
           "catalogue" lead with "<Industry> catalogue" as its product, and the

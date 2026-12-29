@@ -426,7 +426,7 @@ export function SkuHero({
 
             <div className="mt-7 flex flex-wrap gap-3">
               <Link
-                href={`/contact?part=${encodeURIComponent(h1)}`}
+                href="#quote"
                 className="bg-accent-400 text-ink hover:opacity-90 shadow-glow rounded-cta inline-flex items-center gap-2 px-6 py-3.5 text-sm font-semibold transition-colors"
               >
                 Request Quote
@@ -1197,7 +1197,6 @@ export function SkuCompoundLinks({ links }: { links: readonly { href: string; la
 
 /* ══ CLOSING CTA ══════════════════════════════════════════════════════════ */
 export function SkuCta({
-  h1,
   categorySlug,
   categoryLabel,
   quotation,
@@ -1222,7 +1221,7 @@ export function SkuCta({
             </p>
           </div>
           <div className="flex flex-wrap gap-3">
-            <Link href={`/contact?part=${encodeURIComponent(h1)}`} className="bg-accent-400 text-ink hover:opacity-90 shadow-glow rounded-cta inline-flex items-center gap-2 px-6 py-3.5 text-sm font-semibold transition-colors">
+            <Link href="#quote" className="bg-accent-400 text-ink hover:opacity-90 shadow-glow rounded-cta inline-flex items-center gap-2 px-6 py-3.5 text-sm font-semibold transition-colors">
               Request a quote
               <Arrow />
             </Link>

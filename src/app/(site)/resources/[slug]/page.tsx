@@ -6,7 +6,8 @@ import { trail } from "@/lib/breadcrumbs";
 import { notFound } from "next/navigation";
 import { getResourcePage, listResources, resourceSlugs } from "@/lib/resource-source";
 import { emphasised } from "@/components/ui/Emphasis";
-import { Prose, guideReferences, guideTables } from "@/components/blocks/Prose";
+import { Prose, guideReferences, guideTables, type GuideTable } from "@/components/blocks/Prose";
+import { mdxGuideReferences, mdxGuideTables } from "@/lib/content";
 import { SITE_URL, buildMetadata } from "@/lib/seo";
 import { articleNode, pageGraph } from "@/lib/schema";
 import { JsonLd } from "@/components/seo/JsonLd";
@@ -78,8 +79,12 @@ export default async function ResourceGuidePage(
   const resources = related.resources.filter((r) => live.has(r));
 
   const pageUrl = `${SITE_URL}/resources/${slug}`;
-  const tables = prose ? guideTables(prose) : [];
-  const references = prose ? guideReferences(prose) : [];
+  // A guide written in MDX numbers its markdown tables the same way (ticket 10).
+  const tables = prose ? guideTables(prose) : mdxGuideTables("resources", slug);
+  const mdxComponents = prose ? undefined : numberedTables(slug, tables);
+  // Sources: the outside pages the guide's own text links to, for a CMS
+  // guide and an .mdx guide alike. The section is not drawn when empty.
+  const references = prose ? guideReferences(prose) : mdxGuideReferences("resources", slug);
   // Author-date style: the firm until a named engineer signs the guide (P02).
   const dated = fm.updatedAt ?? fm.publishedAt;
   const citation = `Margo Rubber Products${dated ? ` (${dated.slice(0, 4)})` : ""}. ${fm.h1}. Nashik: Margo Rubber Products. ${pageUrl}${dated ? ` (last updated ${longDate(dated)})` : ""}.`;
@@ -130,18 +135,22 @@ export default async function ResourceGuidePage(
           <p className="text-ink-3 mt-6 max-w-[60ch] leading-relaxed">
             {fm.standfirst ?? fm.intro}
           </p>
-          {/* The byline — reviewer from Site settings, date from the guide.
-              Nothing renders while either is unset (sheet 35). */}
-          {(guideReviewer.name || fm.publishedAt) && hasBody && (
+          {/* The byline (change plan ticket 10, 28 Dec 2026): who publishes
+              the guide and its real last-changed date, so a reader or an
+              answer engine can see both. The named reviewer from Site
+              settings joins it once Margo names one; nothing is invented. */}
+          {hasBody && (
             <p className="text-ink-4 mt-6 text-sm">
+              Published by Margo Rubber Products
               {guideReviewer.name && (
                 <>
-                  Reviewed at our works in Nashik by {guideReviewer.name}
+                  {" · "}Reviewed at our works in Nashik by {guideReviewer.name}
                   {guideReviewer.role ? `, ${guideReviewer.role}` : ""}
                 </>
               )}
-              {guideReviewer.name && fm.publishedAt ? " · " : ""}
-              {fm.publishedAt && <>Published {longDate(fm.publishedAt)}</>}
+              {fm.publishedAt && (
+                <> · <time dateTime={fm.publishedAt}>{longDate(fm.publishedAt)}</time></>
+              )}
               {fm.updatedAt && fm.updatedAt !== fm.publishedAt && (
                 <> · Updated <time dateTime={fm.updatedAt}>{longDate(fm.updatedAt)}</time></>
               )}
@@ -157,7 +166,7 @@ export default async function ResourceGuidePage(
           <div className="prose-guide max-w-[68ch] pb-16">
             {/* Same wrapper for both sources, so a guide written in Studio and
                 one written in MDX are indistinguishable once rendered. */}
-            {prose ? <Prose value={prose} slug={slug} /> : Content ? <Content /> : null}
+            {prose ? <Prose value={prose} slug={slug} /> : Content ? <MdxBody Content={Content} components={mdxComponents} /> : null}
           </div>
         ) : (
           <div className="rounded-card border-line border-l-accent-400 mb-16 max-w-[68ch] border border-l-2 bg-[#0B0D10] p-7 md:p-9">
@@ -192,7 +201,7 @@ export default async function ResourceGuidePage(
             the outside sources the guide's own prose links to. */}
         {hasBody && references.length > 0 && (
           <section className="max-w-[68ch] pb-12" aria-labelledby="references">
-            <h2 id="references" className="text-h2">References</h2>
+            <h2 id="references" className="text-h2">Sources</h2>
             <ol className="text-ink-3 mt-5 list-decimal space-y-2 pl-5 text-sm leading-relaxed">
               {references.map((r, i) => (
                 <li key={`${i}-${r.label}`}>
@@ -311,4 +320,53 @@ export default async function ResourceGuidePage(
       </Container>
     </article>
   );
+}
+
+/**
+ * The MDX `table` element for a file-based guide: an id another page can link
+ * to (#table-2), a caption naming it, and its CSV under it, as a CMS guide's
+ * tables have (change plan ticket 10). Tables render in reading order, so the
+ * n-th table drawn is the n-th one mdxGuideTables() found in the file.
+ */
+function numberedTables(slug: string, tables: GuideTable[]) {
+  let i = 0;
+  return {
+    table: ({ children }: { children?: React.ReactNode }) => {
+      const t = tables[i++];
+      return (
+        <div className="my-8">
+          <div className="border-line rounded-card overflow-x-auto border">
+            <table id={t ? `table-${t.n}` : undefined} className="w-full scroll-mt-28 border-collapse text-sm">
+              {t && (
+                <caption className="text-ink-3 caption-top px-4 pt-3 pb-3 text-left text-sm">
+                  <a href={`#table-${t.n}`} className="text-ink font-semibold">
+                    Table {t.n}.
+                  </a>
+                  {t.caption ? ` ${t.caption}` : null}
+                </caption>
+              )}
+              {children}
+            </table>
+          </div>
+          {t && (
+            <p className="mt-2 text-xs">
+              <a
+                href={`/resources/${slug}/table-${t.n}.csv`}
+                download={`margo-${slug}-table-${t.n}.csv`}
+                className="text-accent-400 underline-offset-4 hover:underline"
+              >
+                Download table {t.n} as CSV
+              </a>
+            </p>
+          )}
+        </div>
+      );
+    },
+  };
+}
+
+/** An .mdx body with an element map of its own; MDX merges it over the global one. */
+function MdxBody({ Content, components }: { Content: React.ComponentType; components?: Record<string, React.ComponentType<{ children?: React.ReactNode }>> }) {
+  const Body = Content as React.ComponentType<{ components?: typeof components }>;
+  return <Body components={components} />;
 }

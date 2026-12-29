@@ -1,5 +1,6 @@
 import { getResourcePage } from "@/lib/resource-source";
 import { guideTables } from "@/components/blocks/Prose";
+import { mdxGuideTables } from "@/lib/content";
 import { SITE_URL } from "@/lib/seo";
 import { isIndexable } from "@/lib/build-mode";
 import { AS568_COLUMNS, AS568_CSV, AS568_GUIDE, AS568_ROWS } from "@/content/as568";
@@ -29,7 +30,11 @@ export async function GET(
   const m = /^table-(\d+)\.csv$/.exec(table);
   const as568 = slug === AS568_GUIDE && table === AS568_CSV;
   const page = m || as568 ? await getResourcePage(slug) : null;
-  const numbered = m && page?.prose ? guideTables(page.prose).find((x) => x.n === Number(m[1])) : undefined;
+  // A CMS guide's tables come from its portable text; a file-based guide's
+  // from the markdown tables in its .mdx (change plan ticket 10).
+  const numbered = m && page
+    ? (page.prose ? guideTables(page.prose) : mdxGuideTables("resources", slug)).find((x) => x.n === Number(m[1]))
+    : undefined;
   const t = as568
     ? { id: "as568-sizes", title: `AS568 O-ring sizes: all ${AS568_ROWS.length}`, columns: AS568_COLUMNS, rows: AS568_ROWS }
     : numbered && {

@@ -63,7 +63,10 @@ export function EnquiryForm({
    * /contact, where the same button advances a step before it ever submits.
    */
   onBeforeSubmit,
+  /** The form element's own id, where a page carries more than one form. */
+  id,
 }: {
+  id?: string;
   source: string;
   children: ReactNode;
   className?: string;
@@ -189,7 +192,7 @@ export function EnquiryForm({
 
   return (
     <EnquiryContext.Provider value={{ status, message, errors, submitted }}>
-      <form onSubmit={onSubmit} noValidate className={className}>
+      <form id={id} onSubmit={onSubmit} noValidate className={className}>
         {/* Honeypot. Hidden from people, irresistible to bots. `display:none`
             rather than `type="hidden"`, which better bots skip. Also removed
             from the tab order and from autofill. */}
