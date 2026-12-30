@@ -69,7 +69,6 @@ export type MapRoute = {
 export type ExportMapData = {
   w: number;
   h: number;
-  land: string;
   hub: { x: number; y: number };
   routes: MapRoute[];
 };
@@ -101,7 +100,7 @@ export function buildExportMap(
   lanes: readonly { code: string; name: string; href?: string }[],
   pins: readonly { label: string }[],
 ): ExportMapData {
-  const { h, land } = base();
+  const { h } = base();
   const project = projection(h);
   const [hx, hy] = project(HUB_COORDS as [number, number])!;
 
@@ -137,5 +136,25 @@ export function buildExportMap(
     add(code, p.label, undefined, -1);
   });
 
-  return { w: MAP_W, h, land, hub: { x: r1(hx), y: r1(hy) }, routes };
+  return { w: MAP_W, h, hub: { x: r1(hx), y: r1(hy) }, routes };
+}
+
+/** Where the country outlines are served, as one static SVG file. */
+export const EXPORT_MAP_LAND_SRC = "/export-map-land.svg";
+
+/**
+ * The country outlines as a standalone SVG document, in the same viewBox as
+ * the map, for /export-map-land.svg.
+ *
+ * Split out of the page (3rd Shade handover, 29 Dec 2026, Ticket 14; the
+ * 5 Nov decision to keep it inline was reopened with measurements on
+ * 30 Dec): inline, the ~50 KB path was in the HTML and again in the React
+ * payload, and the animated lanes above it made the browser repaint it on
+ * every frame. As an <image> it is fetched once, cached, and drawn as a
+ * bitmap under the lanes. Colours are literal: CSS custom properties do not
+ * reach inside an image. They match .xmap-land in globals.css.
+ */
+export function exportMapLandSvg(): string {
+  const { h, land } = base();
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${MAP_W} ${h}" width="${MAP_W}" height="${h}"><path d="${land}" fill="#4a515c" stroke="#0f1115" stroke-width="0.6" stroke-linejoin="round"/></svg>`;
 }

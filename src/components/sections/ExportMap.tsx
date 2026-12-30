@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useState, type MouseEvent, type PointerEvent } from "react";
-import type { ExportMapData } from "@/lib/export-map";
+import { EXPORT_MAP_LAND_SRC, type ExportMapData } from "@/lib/export-map";
 
 /**
  * Homepage export map + lane cards, sharing one highlight.
@@ -30,7 +30,7 @@ export function ExportMap({
 }) {
   const router = useRouter();
   const [active, setActive] = useState<string | null>(null);
-  const { w, h, land, hub, routes } = data;
+  const { w, h, hub, routes } = data;
 
   const hoverOn = (code: string) => (e: PointerEvent) => {
     if (e.pointerType !== "touch") setActive(code);
@@ -67,8 +67,10 @@ export function ExportMap({
           </defs>
 
           {/* Countries: quiet dark-grey shapes; the stroke in the plate colour
-              reads as the borders between them. */}
-          <path d={land} className="xmap-land" />
+              reads as the borders between them. A static file drawn as an
+              image (see exportMapLandSvg): fetched once, never repainted by
+              the moving lanes, and not carried in the page or its payload. */}
+          <image href={EXPORT_MAP_LAND_SRC} x="0" y="0" width={w} height={h} preserveAspectRatio="none" aria-hidden="true" />
 
           {routes.map((r, i) => {
             const d = `M ${hub.x} ${hub.y} Q ${r.cx} ${r.cy} ${r.x} ${r.y}`;
