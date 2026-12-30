@@ -6,6 +6,7 @@ import { SITE_URL } from "@/lib/seo";
 import { isIndexable } from "@/lib/build-mode";
 import { pathFor } from "@/lib/published-paths";
 import { FAQ_PATH } from "@/content/ordering-faqs";
+import { CUSTOM_PARTS_PATH, CUSTOM_PARTS_SUMMARY, CUSTOM_PARTS_TITLE } from "@/content/custom-parts";
 import { getAllSlugs, getFrontmatter } from "@/lib/content";
 import { pageTag } from "@/lib/page-source";
 import { productTag } from "@/lib/product-source";
@@ -13,6 +14,7 @@ import { industryTag } from "@/lib/industry-source";
 import { resourceTag } from "@/lib/resource-source";
 import { legalTag } from "@/lib/legal-source";
 import { COLLECTIONS_FOR_PAGES } from "@/lib/page-types";
+import { LANDINGS } from "@/content/industry-landings";
 
 /**
  * /llms.txt
@@ -98,6 +100,25 @@ function section(heading: string, rows: Row[]): string | null {
   return lines.length ? `## ${heading}\n\n${lines.join("\n")}` : null;
 }
 
+/**
+ * The industry landing pages (/industries/automotive/rubber-bushes and the
+ * rest) live in code, not the CMS, and were missing from this file: 92 of
+ * 102 pages listed (change plan ticket 11, 28 Dec 2026). Each goes under its
+ * industry's own line, with its own search title and description.
+ */
+function withLandings(industries: string | null): string | null {
+  const lines = (industries ?? "## Industries\n").split("\n");
+  for (const [industry, landings] of Object.entries(LANDINGS)) {
+    const extra = landings
+      .filter((l) => isIndexable(l.status))
+      .map((l) => `- [${clean(l.seo.title)}](${SITE_URL}/industries/${industry}/${l.slug}): ${l.seo.description}`);
+    const at = lines.findIndex((x) => x.includes(`(${SITE_URL}/industries/${industry})`));
+    if (at === -1) lines.push(...extra);
+    else lines.splice(at + 1, 0, ...extra);
+  }
+  return lines.some((x) => x.startsWith("- ")) ? lines.join("\n") : null;
+}
+
 export async function GET() {
   const [{ entity, commercial, certifications }, rows] = await Promise.all([
     getSiteSettings(),
@@ -135,11 +156,14 @@ export async function GET() {
     // /press lives in code too (src/app/(site)/press/page.tsx, ticket P01).
     `## Press\n\n- [Press and media](${SITE_URL}/press): company fact sheet, boilerplate, logo files and the press contact.`,
     "",
+    // The custom moulded parts page lives in code (handover fix 1).
+    `## Custom moulded parts\n\n- [${CUSTOM_PARTS_TITLE}](${SITE_URL}${CUSTOM_PARTS_PATH}): ${CUSTOM_PARTS_SUMMARY}`,
+    "",
     section("Product lines", of("productCategory")),
     "",
     section("Parts", of("sku")),
     "",
-    section("Industries", of("industry")),
+    withLandings(section("Industries", of("industry"))),
     "",
     section("Technical guides", of("resource")),
     "",

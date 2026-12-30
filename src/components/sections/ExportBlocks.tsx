@@ -10,6 +10,7 @@ import {
   EnquiryStatus,
   EnquirySubmit,
 } from "@/components/forms/EnquiryForm";
+import { AttachmentField } from "@/components/forms/AttachmentField";
 import { accented } from "@/components/ui/Emphasis";
 import { displaySize } from "@/lib/display-size";
 
@@ -304,7 +305,7 @@ export function ExportHero({
         {/* ink-2 rather than the ink-3 used for ledes elsewhere: this one sits
             directly on photography rather than on a flat surface, and the
             brighter image behind it costs the dimmer grey its contrast. */}
-        <p className="text-ink-2 mt-6 max-w-[52ch] leading-relaxed">{intro}</p>
+        <p className="text-ink-2 mt-6 max-w-[52ch] leading-relaxed">{emphasised(intro)}</p>
         {visionStrip && (
           <p className="text-eyebrow text-accent-400 mt-5 font-mono uppercase">{visionStrip}</p>
         )}
@@ -756,6 +757,12 @@ export function ExportQuote({
                   <Control f={f} />
                 </label>
               ))}
+              {/* Fix 10: a foreign buyer can attach the drawing (fix 2 types). */}
+              <AttachmentField
+                label="Attach drawing (optional)"
+                hint="PDF, DWG, DXF, STEP, IGES or image, max 10MB"
+                className="sm:col-span-2"
+              />
             </div>
             <EnquirySubmit className="bg-accent-400 text-ink hover:opacity-90 shadow-glow mt-7 flex w-full items-center justify-center gap-2 rounded-md px-6 py-4 text-sm font-semibold transition-colors">
               {submitLabel}

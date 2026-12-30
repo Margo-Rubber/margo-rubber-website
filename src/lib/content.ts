@@ -105,6 +105,57 @@ export function getStatus(collection: string, slug: string): string {
   return typeof data.status === "string" ? data.status : "placeholder";
 }
 
+/**
+ * The day a file-based page was last updated, or published — the date its
+ * page shows, read the same way as getStatus and for the same reasons.
+ */
+export function getFileDate(collection: string, slug: string): string | undefined {
+  const file = path.join(CONTENT_ROOT, collection, `${slug}.mdx`);
+  if (!fs.existsSync(file)) return undefined;
+  const { data } = matter(fs.readFileSync(file, "utf8"));
+  return [data.updatedAt, data.publishedAt].find((d): d is string => typeof d === "string");
+}
+
+/**
+ * The markdown tables in a file-based guide, numbered in reading order from 1
+ * and captioned by the nearest heading above each, the same rule as
+ * guideTables() for a guide written in the CMS (change plan ticket 10). The
+ * page and the CSV route both read this, so the table number on the page and
+ * the CSV it links to cannot disagree. Links keep their text only.
+ */
+export function mdxGuideTables(collection: string, slug: string): { n: number; caption?: string; columns: string[]; rows: string[][] }[] {
+  const file = path.join(CONTENT_ROOT, collection, `${slug}.mdx`);
+  if (!fs.existsSync(file)) return [];
+  const { content } = matter(fs.readFileSync(file, "utf8"));
+  const cells = (line: string) =>
+    line.trim().replace(/^\||\|$/g, "").split("|").map((c) =>
+      c.trim().replace(/\[([^\]]*)\]\([^)]*\)/g, "$1").replace(/\*\*([^*]*)\*\*/g, "$1"),
+    );
+  const out: { n: number; caption?: string; columns: string[]; rows: string[][] }[] = [];
+  const lines = content.split(/\r?\n/);
+  let heading: string | undefined;
+  for (let i = 0; i < lines.length; i++) {
+    const h = /^#{2,4}\s+(.+?)\s*$/.exec(lines[i]);
+    if (h) heading = h[1];
+    if (!lines[i].trim().startsWith("|") || !/^\s*\|?\s*:?-{3,}/.test(lines[i + 1] ?? "")) continue;
+    const columns = cells(lines[i]);
+    const rows: string[][] = [];
+    for (i += 2; i < lines.length && lines[i].trim().startsWith("|"); i++) rows.push(cells(lines[i]));
+    out.push({ n: out.length + 1, caption: heading, columns, rows });
+  }
+  return out;
+}
+
+/** The outside pages a file-based guide links to, in order of first use: its Sources list. */
+export function mdxGuideReferences(collection: string, slug: string): { href: string; label: string }[] {
+  const file = path.join(CONTENT_ROOT, collection, `${slug}.mdx`);
+  if (!fs.existsSync(file)) return [];
+  const { content } = matter(fs.readFileSync(file, "utf8"));
+  const seen = new Map<string, string>();
+  for (const m of content.matchAll(/\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/g)) if (!seen.has(m[2])) seen.set(m[2], m[1]);
+  return [...seen].map(([href, label]) => ({ href, label }));
+}
+
 /** Only indexable pages enter the sitemap, are indexable, and emit schema. */
 export function getPublishedSlugs(collection: string): string[] {
   return getAllSlugs(collection as Collection).filter(

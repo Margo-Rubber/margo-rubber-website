@@ -1,0 +1,386 @@
+{
+ "date": "2026-12-30",
+ "why": "3rd Shade developer handover of 29 Dec 2026: 95 countries removed (Ticket 2), IATF date removed (Fix 8), trade-agreement text (Fix 7), [CONFIRM] notes (Ticket 3), home headings (Tickets 2 and 7), /contact country as a text field (Fix 11), /products hours, Ticket 6 link words. Changed by scripts/migrations/2026-12-29-handover-copy.mts and 2026-12-30-handover-links.mts.",
+ "removed": {
+  "aboutPage-about": [
+   {
+    "string": "We have screened 95 countries, written country-level sourcing playbooks for 18 of them, and set an activation order of five: Australia, the United Kingdom, the UAE, Saudi Arabia and Malaysia. The research is done. The work now is filling the lanes.",
+    "now": "We have written country-level sourcing playbooks for 18 countries and set an activation order of five: Australia, the United Kingdom, the UAE, Saudi Arabia and Malaysia. The research is done. The work now is filling the lanes."
+   },
+   {
+    "string": "95 markets screened · 18 playbooks written · 5 lanes first",
+    "now": "18 playbooks written · 5 lanes first"
+   },
+   {
+    "string": "95 Markets Screened.",
+    "now": "Markets Screened and Scored"
+   },
+   {
+    "string": "We screened and scored 95 countries across seven regions, wrote country-level sourcing playbooks for 18, and set an activation order of five. Each playbook carries duty treatment, certificate requirements, transit time and destination port — not a flag on a map.",
+    "now": "We wrote country-level sourcing playbooks for 18 countries and set an activation order of five. Each playbook carries duty treatment, certificate requirements, transit time and destination port — not a flag on a map."
+   }
+  ],
+  "contactPage-contact": [
+   {
+    "string": "Australia",
+    "now": "(removed)"
+   },
+   {
+    "string": "United Kingdom",
+    "now": "(removed)"
+   },
+   {
+    "string": "United Arab Emirates",
+    "now": "(removed)"
+   },
+   {
+    "string": "Saudi Arabia",
+    "now": "(removed)"
+   },
+   {
+    "string": "Malaysia",
+    "now": "(removed)"
+   },
+   {
+    "string": "United States",
+    "now": "(removed)"
+   },
+   {
+    "string": "Singapore",
+    "now": "(removed)"
+   },
+   {
+    "string": "Kenya",
+    "now": "(removed)"
+   },
+   {
+    "string": "Tanzania",
+    "now": "(removed)"
+   }
+  ],
+  "exportPage-export": [
+   {
+    "string": "India and the UK are in active Free Trade Agreement negotiations. Check current duty status with your UK customs broker before placing orders on anticipated preferential treatment.",
+    "now": "(removed)"
+   },
+   {
+    "string": "EUR.1 movement certificate or GSP Form A available for preferential origin claims",
+    "now": "(removed)"
+   }
+  ],
+  "homePage-home": [
+   {
+    "string": "Countries Served",
+    "now": "(removed)"
+   },
+   {
+    "string": "Margo Rubber Products ships precision rubber components from Nashik, India to 95 countries, FOB Nhava Sheva or CIF to your port. Every market carries a country-level sourcing playbook — duty treatment, certificate requirements, transit time and port.",
+    "now": "Margo Rubber Products ships precision rubber components from Nashik, India, FOB Nhava Sheva or CIF to your port. Every market carries a country-level sourcing playbook — duty treatment, certificate requirements, transit time and port."
+   },
+   {
+    "string": "See all 95 markets and their trade lanes",
+    "now": "See our export markets and trade lanes"
+   },
+   {
+    "string": "Precision Rubber Components",
+    "now": "Rubber Components"
+   },
+   {
+    "string": "Manufactured in India,",
+    "now": "in Nashik, India"
+   },
+   {
+    "string": "Eighteen playbooks. Five live lanes.",
+    "now": "(removed)"
+   },
+   {
+    "string": "Engineered for Every Application",
+    "now": "(removed)"
+   }
+  ],
+  "industriesHub-industries": [
+   {
+    "string": "AU · GB · AE · SA · MY · +90 MORE",
+    "now": "AU · GB · AE · SA · MY"
+   }
+  ],
+  "industry-agriculture": [
+   {
+    "string": "Margo Rubber Products holds ISO 9001:2015 certification — certificate 09111526A, issued by Integral Certification Ltd and valid to 21 February 2027. Our quality management system covers incoming raw material inspection, in-process control and outgoing batch documentation. An IATF 16949:2016 upgrade is in progress, targeted for completion by the end of 2026.",
+    "now": "Margo Rubber Products holds ISO 9001:2015 certification — certificate 09111526A, issued by Integral Certification Ltd and valid to 21 February 2027. Our quality management system covers incoming raw material inspection, in-process control and outgoing batch documentation. IATF 16949 is not held; the upgrade is in progress."
+   },
+   {
+    "string": "We hold ISO 9001:2015 — certificate 09111526A, issued by Integral Certification Ltd, valid to 21 February 2027. An IATF 16949:2016 upgrade is in progress, targeted for completion by the end of 2026. ISO 14001 and ISO 45001 are targeted for 2027. Documentation is available on request.",
+    "now": "We hold ISO 9001:2015 — certificate 09111526A, issued by Integral Certification Ltd, valid to 21 February 2027. IATF 16949 is not held; the upgrade is in progress. ISO 14001 and ISO 45001 are targeted for 2027. Documentation is available on request."
+   }
+  ],
+  "industry-automotive": [
+   {
+    "string": "Margo Rubber Products holds ISO 9001:2015 certification, certificate 09111526A. We are actively upgrading our quality management system to IATF 16949:2016 and are targeting certification by the end of 2026.",
+    "now": "Margo Rubber Products holds ISO 9001:2015 certification, certificate 09111526A, issued by Integral Certification Ltd and valid to 21 February 2027. Our quality management system covers incoming raw material inspection, in-process control and outgoing batch documentation."
+   },
+   {
+    "string": "Margo Rubber Products holds ISO 9001:2015 certification, certificate 09111526A, issued by Integral Certification Ltd and valid to 21 February 2027. Our quality management system covers incoming raw material inspection, in-process control and outgoing batch documentation.",
+    "now": "Margo Rubber Products holds ISO 9001:2015 certification, certificate 09111526A, issued by Integral Certification Ltd and valid to 21 February 2027. Our quality management system covers incoming raw material inspection, in-process control and outgoing batch documentation."
+   },
+   {
+    "string": "Margo Rubber Products holds ISO 9001:2015 certification, certificate 09111526A, issued by Integral Certification Ltd. We are actively upgrading our quality management system to IATF 16949:2016 and are targeting certification by the end of 2026. Today we supply automotive OEMs and Tier 1 suppliers against controlled drawing revisions, with first-article approval, batch-level traceability and material certificates issued per shipment.",
+    "now": "Margo Rubber Products holds ISO 9001:2015 certification, certificate 09111526A, issued by Integral Certification Ltd. IATF 16949 is not held; the upgrade is in progress. (Fix 8)"
+   }
+  ],
+  "industry-electrical-electronics": [
+   {
+    "string": "Grommets and pass-through seals sized to your panel thickness and cable diameter, in open, blind, multi-hole and bulkhead configurations.",
+    "now": "[Rubber grommets](/products/grommets) and pass-through seals sized to your panel thickness and cable diameter, in open, blind, multi-hole and bulkhead configurations."
+   },
+   {
+    "string": "Margo Rubber Products holds ISO 9001:2015, certificate 09111526A, issued by Integral Certification Ltd and valid to 21 February 2027. We are actively upgrading our quality management system to IATF 16949:2016, with certification targeted by the end of 2026, and ISO 14001 and ISO 45001 certification targeted for 2027. Material test reports and batch certificates are issued with every shipment.",
+    "now": "Margo Rubber Products holds ISO 9001:2015, certificate 09111526A, issued by Integral Certification Ltd and valid to 21 February 2027. IATF 16949 is not held; the upgrade is in progress. ISO 14001 and ISO 45001 certification is targeted for 2027. Material test reports and batch certificates are issued with every shipment."
+   }
+  ],
+  "industry-hvac": [
+   {
+    "string": "Margo Rubber Products holds ISO 9001:2015, certificate 09111526A, issued by Integral Certification Ltd and valid to 21 February 2027. We are actively upgrading our quality management system to IATF 16949:2016, with certification targeted by the end of 2026, and ISO 14001 and ISO 45001 certification targeted for 2027. Material test reports and batch certificates are issued with every shipment.",
+    "now": "Margo Rubber Products holds ISO 9001:2015, certificate 09111526A, issued by Integral Certification Ltd and valid to 21 February 2027. IATF 16949 is not held; the upgrade is in progress. ISO 14001 and ISO 45001 certification is targeted for 2027. Material test reports and batch certificates are issued with every shipment."
+   }
+  ],
+  "industry-mining": [
+   {
+    "string": "Margo Rubber Products holds ISO 9001:2015, certificate 09111526A, issued by Integral Certification Ltd and valid to 21 February 2027. We are actively upgrading our quality management system to IATF 16949:2016, with certification targeted by the end of 2026, and ISO 14001 and ISO 45001 certification targeted for 2027. Material test reports and batch certificates are issued with every shipment.",
+    "now": "Margo Rubber Products holds ISO 9001:2015, certificate 09111526A, issued by Integral Certification Ltd and valid to 21 February 2027. IATF 16949 is not held; the upgrade is in progress. ISO 14001 and ISO 45001 certification is targeted for 2027. Material test reports and batch certificates are issued with every shipment."
+   }
+  ],
+  "industry-oil-gas": [
+   {
+    "string": "Margo Rubber Products holds ISO 9001:2015, certificate 09111526A, issued by Integral Certification Ltd and valid to 21 February 2027. We are actively upgrading our quality management system to IATF 16949:2016, with certification targeted by the end of 2026, and ISO 14001, ISO 45001 and NORSOK/API qualification targeted for 2027. Material test reports and batch certificates are issued with every shipment.",
+    "now": "Margo Rubber Products holds ISO 9001:2015, certificate 09111526A, issued by Integral Certification Ltd and valid to 21 February 2027. IATF 16949 is not held; the upgrade is in progress. ISO 14001, ISO 45001 and NORSOK/API qualification are targeted for 2027. Material test reports and batch certificates are issued with every shipment."
+   }
+  ],
+  "industry-pumps-valves": [
+   {
+    "string": "Margo Rubber Products holds ISO 9001:2015, certificate 09111526A, issued by Integral Certification Ltd and valid to 21 February 2027. We are actively upgrading our quality management system to IATF 16949:2016, with certification targeted by the end of 2026, and ISO 14001 and ISO 45001 certification targeted for 2027. Material test reports and batch certificates are issued with every shipment.",
+    "now": "Margo Rubber Products holds ISO 9001:2015, certificate 09111526A, issued by Integral Certification Ltd and valid to 21 February 2027. IATF 16949 is not held; the upgrade is in progress. ISO 14001 and ISO 45001 certification is targeted for 2027. Material test reports and batch certificates are issued with every shipment."
+   }
+  ],
+  "industry-water-fluid-management": [
+   {
+    "string": "Margo Rubber Products holds ISO 9001:2015 certification — certificate 09111526A, issued by Integral Certification Ltd and valid to 21 February 2027. Our quality management system covers incoming raw material inspection, in-process control and outgoing batch documentation. An IATF 16949:2016 upgrade is in progress, targeted for completion by the end of 2026; ISO 14001 and ISO 45001 are targeted for 2027.",
+    "now": "Margo Rubber Products holds ISO 9001:2015 certification — certificate 09111526A, issued by Integral Certification Ltd and valid to 21 February 2027. Our quality management system covers incoming raw material inspection, in-process control and outgoing batch documentation. IATF 16949 is not held; the upgrade is in progress. ISO 14001 and ISO 45001 are targeted for 2027."
+   },
+   {
+    "string": "Yes. Raw material certificates and batch records are retained per shipment and available on request. We hold ISO 9001:2015 — certificate 09111526A, issued by Integral Certification Ltd, valid to 21 February 2027. An IATF 16949:2016 upgrade is in progress, targeted for completion by the end of 2026, and ISO 14001 and ISO 45001 are targeted for 2027.",
+    "now": "Yes. Raw material certificates and batch records are retained per shipment and available on request. We hold ISO 9001:2015 — certificate 09111526A, issued by Integral Certification Ltd, valid to 21 February 2027. IATF 16949 is not held; the upgrade is in progress. ISO 14001 and ISO 45001 are targeted for 2027."
+   }
+  ],
+  "productCategory-anti-vibration-mounts": [
+   {
+    "string": "Bumper Stopper",
+    "now": "Rubber Bumper Stops"
+   }
+  ],
+  "productCategory-bonded-components": [
+   {
+    "string": "Bonded bushes and sleeves",
+    "now": "Silent block bushes and sleeves"
+   }
+  ],
+  "productCategory-grommets": [
+   {
+    "string": "Custom Rubber Grommets,",
+    "now": "Custom Rubber Grommets"
+   }
+  ],
+  "productCategory-seals": [
+   {
+    "string": "Plunger cups",
+    "now": "Plunger seals and cups"
+   }
+  ],
+  "productsHub-products": [
+   {
+    "string": "ISO 9001:2015, certificate 09111526A, issued by Integral Certification Ltd and valid to 21 February 2027. The certified scope covers moulded rubber components, with extension to the extruded and cellular lines in hand. Our quality management system is being upgraded to IATF 16949:2016, with certification targeted by the end of 2026.",
+    "now": "ISO 9001:2015, certificate 09111526A, issued by Integral Certification Ltd and valid to 21 February 2027. The certified scope covers moulded rubber components, with extension to the extruded and cellular lines in hand. IATF 16949 is not held; the upgrade is in progress."
+   },
+   {
+    "string": "Mon–Sat, 9am–6pm IST",
+    "now": "(removed)"
+   }
+  ],
+  "resource-fkm-vs-nbr-oil-seal-guide": [
+   {
+    "string": "We hold ISO 9001:2015, certificate 09111526A, Integral Certification Ltd, valid to 21 February 2027, scope: rubber moulded components — a quality-management certification, not a product approval. We are upgrading to IATF 16949, targeted by the end of 2026.",
+    "now": "(removed)"
+   }
+  ],
+  "resource-gasket-material-selection-guide": [
+   {
+    "string": "We hold ISO 9001:2015 — certificate 09111526A, Integral Certification Ltd, valid to 21 February 2027, scope: rubber moulded components. That is a quality-management certification, not a product approval. We hold no potable-water, food-contact or pharmaceutical approval, so where a gasket touches drinking water — including the AWWA C111 duty above — that approval has to come from elsewhere. We are upgrading to IATF 16949, targeted by the end of 2026.",
+    "now": "(removed)"
+   }
+  ],
+  "resource-how-to-evaluate-a-rubber-manufacturer": [
+   {
+    "string": "ISO 9001:2015, certificate 09111526A, issued by Integral Certification Ltd, valid to 21 February 2027, scope: rubber moulded components. It is a quality-management certification, not a product approval. We hold no aerospace, marine, food-contact, potable-water or pharmaceutical approval. IATF 16949 is targeted by the end of 2026 and is not held today.",
+    "now": "1 | ISO 9001:2015, certificate 09111526A, issued by Integral Certification Ltd, valid to 21 February 2027, scope: rubber moulded components. It is a quality-management certification, not a product approval. We hold no aerospace, marine, food-contact, potable-water or pharmaceutical approval. IATF 16949 is not held; the upgrade is in progress."
+   },
+   {
+    "string": "Yes — ask and we will send photographs of parts we have made in the family you need. [CONFIRM — this answer is only publishable once real product photographs exist.]",
+    "now": "(removed)"
+   },
+   {
+    "string": "60+ active customers. Lead time 3–4 weeks from an approved sample. [CONFIRM — the answer at doubled volume needs a figure from Margo.]",
+    "now": "7 | 60+ active customers. Lead time 3–4 weeks from an approved sample."
+   }
+  ],
+  "resource-o-ring-size-chart": [
+   {
+    "string": "One exclusion, stated plainly. ISO 3601-3 is written to cover aerospace O-rings as well as industrial ones. We do not supply aerospace — that requires AS9100, which we do not hold. We hold ISO 9001:2015, certificate 09111526A, Integral Certification Ltd, valid to 21 February 2027, scope: rubber moulded components, and we are upgrading to IATF 16949, targeted by the end of 2026.",
+    "now": "(removed)"
+   }
+  ],
+  "resource-rubber-to-metal-bonded-parts-guide": [
+   {
+    "string": "We hold ISO 9001:2015, certificate 09111526A, Integral Certification Ltd, valid to 21 February 2027, scope: rubber moulded components — which is what a bonded part is, since the rubber is moulded onto the insert. That is a quality-management certification, not a product approval. We are upgrading to IATF 16949, targeted by the end of 2026.",
+    "now": " — which is what a bonded part is, since the rubber is moulded onto the insert. That is a quality-management certification, not a product approval. We are upgrading to "
+   }
+  ],
+  "resource-silicone-vs-epdm-high-temperature-seals": [
+   {
+    "string": "What we hold is ISO 9001:2015 — certificate 09111526A, Integral Certification Ltd, valid to 21 February 2027, scope: rubber moulded components. That is a quality-management certification, not a product approval. We are upgrading to IATF 16949, targeted by the end of 2026. Our silicone work is industrial: thermal seals, gaskets and mouldings for equipment.",
+    "now": "No. We hold no food-contact, FDA, pharmaceutical or medical device approval. Our silicone work is industrial — thermal seals, gaskets and mouldings for equipment. We hold ISO 9001:2015, certificate 09111526A, scope rubber moulded components, which is a quality-management certification rather than a product approval."
+   }
+  ],
+  "resource-sponge-foam-datasheet": [
+   {
+    "string": "IATF 16949 — upgrade in progress, certification targeted by end 2026",
+    "now": "IATF 16949 — not held, upgrade in progress"
+   }
+  ],
+  "siteSettings-settings": [
+   {
+    "string": "IATF 16949 — upgrade in progress, certification targeted by end 2026",
+    "now": "IATF 16949 — not held, upgrade in progress"
+   }
+  ],
+  "sku-grommets--3-pin-hole-pad": [
+   {
+    "string": "IATF 16949 — upgrade in progress, certification targeted by end 2026",
+    "now": "IATF 16949 — not held, upgrade in progress"
+   }
+  ],
+  "sku-grommets--internal-fit": [
+   {
+    "string": "IATF 16949 — upgrade in progress, certification targeted by end 2026",
+    "now": "IATF 16949 — not held, upgrade in progress"
+   }
+  ],
+  "sku-o-rings--seal-filler-cap-o-rings": [
+   {
+    "string": "IATF 16949 — upgrade in progress, certification targeted by end 2026",
+    "now": "IATF 16949 — not held, upgrade in progress"
+   }
+  ],
+  "sku-oil-seals--compression-pump-inlays": [
+   {
+    "string": "IATF 16949 — upgrade in progress, certification targeted by end 2026",
+    "now": "IATF 16949 — not held, upgrade in progress"
+   }
+  ],
+  "sku-oil-seals--epdm": [
+   {
+    "string": "IATF 16949 — upgrade in progress, certification targeted by end 2026",
+    "now": "IATF 16949 — not held, upgrade in progress"
+   }
+  ],
+  "sku-oil-seals--fkm": [
+   {
+    "string": "IATF 16949 — upgrade in progress, certification targeted by end 2026",
+    "now": "IATF 16949 — not held, upgrade in progress"
+   }
+  ],
+  "sku-oil-seals--nbr": [
+   {
+    "string": "IATF 16949 — upgrade in progress, certification targeted by end 2026",
+    "now": "IATF 16949 — not held, upgrade in progress"
+   }
+  ],
+  "sku-oil-seals--silicone": [
+   {
+    "string": "IATF 16949 — upgrade in progress, certification targeted by end 2026",
+    "now": "IATF 16949 — not held, upgrade in progress"
+   }
+  ],
+  "sku-pads-stoppers-caps--ac-flaps": [
+   {
+    "string": "IATF 16949 — upgrade in progress, certification targeted by end 2026",
+    "now": "IATF 16949 — not held, upgrade in progress"
+   }
+  ],
+  "sku-pads-stoppers-caps--big-support-pad": [
+   {
+    "string": "IATF 16949 — upgrade in progress, certification targeted by end 2026",
+    "now": "IATF 16949 — not held, upgrade in progress"
+   }
+  ],
+  "sku-pads-stoppers-caps--bolero-support-pad": [
+   {
+    "string": "IATF 16949 — upgrade in progress, certification targeted by end 2026",
+    "now": "IATF 16949 — not held, upgrade in progress"
+   }
+  ],
+  "sku-pads-stoppers-caps--boot-tailgate-switch": [
+   {
+    "string": "IATF 16949 — upgrade in progress, certification targeted by end 2026",
+    "now": "IATF 16949 — not held, upgrade in progress"
+   }
+  ],
+  "sku-pads-stoppers-caps--c-pad": [
+   {
+    "string": "IATF 16949 — upgrade in progress, certification targeted by end 2026",
+    "now": "IATF 16949 — not held, upgrade in progress"
+   }
+  ],
+  "sku-pads-stoppers-caps--epdm-pad": [
+   {
+    "string": "IATF 16949 — upgrade in progress, certification targeted by end 2026",
+    "now": "IATF 16949 — not held, upgrade in progress"
+   }
+  ],
+  "sku-pads-stoppers-caps--glove-box-stopper": [
+   {
+    "string": "IATF 16949 — upgrade in progress, certification targeted by end 2026",
+    "now": "IATF 16949 — not held, upgrade in progress"
+   }
+  ],
+  "sku-pads-stoppers-caps--insulator-head-cover": [
+   {
+    "string": "IATF 16949 — upgrade in progress, certification targeted by end 2026",
+    "now": "IATF 16949 — not held, upgrade in progress"
+   }
+  ],
+  "sku-pads-stoppers-caps--l-pad": [
+   {
+    "string": "IATF 16949 — upgrade in progress, certification targeted by end 2026",
+    "now": "IATF 16949 — not held, upgrade in progress"
+   }
+  ],
+  "sku-pads-stoppers-caps--oil-filler-cap": [
+   {
+    "string": "IATF 16949 — upgrade in progress, certification targeted by end 2026",
+    "now": "IATF 16949 — not held, upgrade in progress"
+   }
+  ],
+  "sku-pads-stoppers-caps--radiator-shroud-flaps": [
+   {
+    "string": "IATF 16949 — upgrade in progress, certification targeted by end 2026",
+    "now": "IATF 16949 — not held, upgrade in progress"
+   }
+  ],
+  "sku-seals--plunger-seals": [
+   {
+    "string": "IATF 16949 — upgrade in progress, certification targeted by end 2026",
+    "now": "IATF 16949 — not held, upgrade in progress"
+   }
+  ]
+ }
+}

@@ -6,6 +6,7 @@ import { SiteFooter } from "@/components/nav/SiteFooter";
 import { WhatsAppButton } from "@/components/ui/WhatsAppButton";
 import { RegionalContact } from "@/components/ui/RegionalContact";
 import { Analytics } from "@/components/analytics/Analytics";
+import { AdSource } from "@/components/analytics/AdSource";
 import { getSiteSettings } from "@/lib/settings";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { organizationNode } from "@/lib/schema";
@@ -52,6 +53,7 @@ export default async function SiteLayout({ children }: { children: React.ReactNo
         india={settings.entity.india}
       />
       <Analytics />
+      <AdSource />
     </ImageOverrideProvider>
   );
 }

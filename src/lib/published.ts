@@ -2,7 +2,7 @@ import { cacheTag } from "next/cache";
 import { groq } from "next-sanity";
 import { client } from "../../sanity/client";
 import { isIndexable } from "@/lib/build-mode";
-import { getAllSlugs, getStatus } from "@/lib/content";
+import { getAllSlugs, getFileDate, getStatus } from "@/lib/content";
 import type { Collection } from "@/content/schemas";
 import { COLLECTIONS_FOR_PAGES } from "@/lib/page-types";
 import { NO_ROUTE, PAGE_PATH, pathFor } from "@/lib/published-paths";
@@ -87,7 +87,8 @@ export async function publishedRoutes(): Promise<PublishedRoute[]> {
       const [category, part] =
         type === "sku" ? slug.split("--") : [undefined, slug];
       const path = pathFor({ _type: type, slug: part ?? slug, category });
-      if (path) out.push({ path, type, slug });
+      const date = getFileDate(collection, slug);
+      if (path) out.push({ path, type, slug, lastModified: date ? new Date(date) : undefined });
     }
   }
   for (const [slug, { type }] of Object.entries(COLLECTIONS_FOR_PAGES)) {

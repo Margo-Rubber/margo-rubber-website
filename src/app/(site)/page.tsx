@@ -1,5 +1,8 @@
 import { AnswerLead } from "@/components/sections/AnswerLead";
 import { answerBlockFor } from "@/content/answer-blocks";
+import { HOME_FAQS } from "@/content/home-faqs";
+import { Section } from "@/components/ui/Section";
+import { FAQAccordion } from "@/components/sections/HubBlocks";
 import { getSitePage } from "@/lib/page-source";
 import { IS_VISION } from "@/lib/build-mode";
 import { getSiteSettings } from "@/lib/settings";
@@ -54,8 +57,9 @@ export default async function HomePage() {
           description: fm.seo.description,
           isHome: true,
           heroSlot: fm.hero.image,
-          // The answer block is the page's one Q&A (D6).
-          faqs: answerBlockFor("/") ? [answerBlockFor("/")!] : [],
+          // The answer block, then the questions shown above the closing
+          // form (ticket 5): every visible question once, nothing hidden.
+          faqs: [...(answerBlockFor("/") ? [answerBlockFor("/")!] : []), ...HOME_FAQS],
           extra: [processListNode(fm.process.steps, "/", fm.process.lines.join(" "))],
         })}
       />
@@ -146,6 +150,12 @@ export default async function HomePage() {
         footnote={fm.materials.footnote}
         compounds={settings.compounds}
       />
+
+      <Section id="faq" eyebrow="FAQ" heading="Questions Buyers Ask">
+        <div className="mx-auto max-w-[860px]">
+          <FAQAccordion items={[...HOME_FAQS]} />
+        </div>
+      </Section>
 
       <HomeCta
         eyebrow={fm.cta.eyebrow}

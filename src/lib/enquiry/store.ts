@@ -143,7 +143,7 @@ export async function storeEnquiry(
          ${enquiry.phone ?? null}, ${enquiry.country ?? null},
          ${enquiry.product ?? null}, ${enquiry.quantity ?? null},
          ${enquiry.message ?? null},
-         ${extra.fileUrl ?? null}, ${JSON.stringify(enquiry.raw)}::jsonb)
+         ${extra.fileUrl ?? null}, ${JSON.stringify(rawWithAd(enquiry))}::jsonb)
       RETURNING id
     `;
 
@@ -413,4 +413,10 @@ export async function listAttachments(enquiryId: string): Promise<AttachmentRow[
   } catch {
     return [];
   }
+}
+
+/** The submitted fields, plus the ad keys as `ad_*` so the desk keeps which advert produced the lead (fix 3). */
+function rawWithAd(enquiry: MappedEnquiry): Record<string, string> {
+  const ad = Object.fromEntries(Object.entries(enquiry.ad ?? {}).map(([k, v]) => [`ad_${k}`, v]));
+  return { ...enquiry.raw, ...ad };
 }

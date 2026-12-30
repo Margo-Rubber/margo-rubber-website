@@ -1,0 +1,114 @@
+{
+ "date": "2026-12-29",
+ "why": "3rd Shade website change plan of 28 Dec 2026 (tickets 3, 5 and 8): new titles, H1s, first paragraphs and headings. Changed by scripts/migrations/2026-12-29-change-plan-copy.mts.",
+ "removed": {
+  "industry-water-fluid-management": [
+   {
+    "string": "retitled",
+    "now": "Continuous Duty"
+   },
+   {
+    "string": "EPDM seals, gaskets and rubber lining for treatment, distribution and pump equipment, produced to your drawing at our ISO 9001:2015 facility in Nashik, India.",
+    "now": "Margo Rubber Products makes EPDM seals, gaskets and rubber lining for water treatment, distribution and pump equipment in Nashik, India. The range also covers O-rings, diaphragms, bellows and extruded profiles. Parts are made to your drawing at our ISO 9001:2015 facility."
+   }
+  ],
+  "productCategory-bushes": [
+   {
+    "string": "Bush Types, Sizes and Construction",
+    "now": "Silent block bush sizes and other bush types"
+   }
+  ],
+  "productCategory-bonded-components": [
+   {
+    "string": "in One Cure, Not Glued On After.",
+    "now": "Manufacturer in India"
+   },
+   {
+    "string": "Mounts, bushes, rollers, plungers and sealing elements with rubber vulcanised directly onto steel, stainless, aluminium or brass — prepared, primed and cured as one part at our ISO 9001:2015 plant in Nashik. There is no adhesive joint to fail, because there is no joint: the bond forms while the rubber cures.",
+    "now": "Margo Rubber Products makes rubber to metal bonded parts in Nashik, India: mounts, bushes, rollers, plungers and sealing elements. Rubber is vulcanised onto steel, stainless steel, aluminium or brass after degreasing, grit blasting, chemical treatment and priming, and the bond is tested to ASTM D429. There is no adhesive joint to fail: the bond forms while the rubber cures."
+   }
+  ],
+  "sku-anti-vibration-mounts--bumper-stopper": [
+   {
+    "string": "Bumper Stopper — Rubber Bump Stop",
+    "now": "Rubber Bumper Stopper and Bump Stop Manufacturer"
+   },
+   {
+    "string": "Moulded rubber bump stop — limits travel and absorbs the impact at the end of it on bonnets, boot lids, doors, linkages and panel closures. Moulded to your drawing or sample at our ISO 9001:2015 plant in Nashik.",
+    "now": "Margo Rubber Products moulds rubber bumper stops to drawing or sample in Nashik, India, for bonnets, boot lids, doors, linkages and panel closures. Typical hardness is 40–70 Shore A. Natural rubber suits sheltered positions from −20 to +90 °C; EPDM suits stops exposed to ozone and sunlight. A bump stop limits travel and absorbs the impact at the end of it."
+   }
+  ],
+  "sku-oil-seals--fkm": [
+   {
+    "string": "FKM Rotary Shaft Seals — Heat, Fuel and Aggressive Chemistry",
+    "now": "FKM (Viton) Oil Seals and Shaft Seals, Made in India"
+   },
+   {
+    "string": "FKM rotary shaft seals for the shafts nothing else survives — to +250 °C, in fuels, hydrocarbons, hot oil and aggressive chemicals. Made to DIN 3760 and ISO 6194 sizes. Not for steam, hot water or glycol brake fluid — specify EPDM for those.",
+    "now": "Margo Rubber Products moulds FKM rotary shaft seals in Nashik, India, for heat, fuel, hot oil and aggressive chemicals, to DIN 3760 and ISO 6194 sizes. The standard grade works from −20 to +250 °C; the upper figure depends on grade and duration. Do not use FKM in steam, hot water or glycol brake fluid: specify EPDM."
+   }
+  ],
+  "sku-seals--plunger-seals": [
+   {
+    "string": "Plunger Seals & Plunger Cups — Moulded for the Fluid You Pump",
+    "now": "Plunger Seals and Rubber Plunger Cups Manufacturer"
+   },
+   {
+    "string": "Moulded plunger seals and plunger cups for reciprocating pumps and sprayers, bonded to your stem where the design calls for it. The plunger sits inside the fluid on every stroke — so we choose the compound from what you are pumping, not from a default, and quote the diameter tolerance against the bore it runs in.",
+    "now": "Margo Rubber Products moulds plunger seals and plunger cups in Nashik, India, for reciprocating pumps and sprayers, bonded to your stem where needed. Hardness is 70 Shore A typical, 60–90 available. Send bore diameter, plunger diameter, stroke and fluid, or a sample and pump make. The plunger sits inside the fluid on every stroke, so we choose the compound from what you are pumping, and quote the diameter tolerance against the bore it runs in."
+   }
+  ],
+  "productCategory-oil-seals": [
+   {
+    "string": "Manufactured in India",
+    "now": "Rotary, Static and Metal Bonded"
+   }
+  ],
+  "productCategory-gaskets": [
+   {
+    "string": "Manufactured in India",
+    "now": "Moulded, Die-Cut, Bonded"
+   }
+  ],
+  "productCategory-grommets": [
+   {
+    "string": "Manufactured in India",
+    "now": "Manufacturer in India"
+   },
+   {
+    "string": "Margo Rubber Products moulds cable and panel pass-through grommets at its ISO 9001:2015 certified plant in Nashik, India — open, blind, multi-hole, oval and bulkhead configurations from 6 mm panel hole upward, cut to print above that. Any of our eight compounds, at any size in the range.",
+    "now": "Margo Rubber Products moulds cable and panel pass-through grommets in Nashik, India: open, blind, multi-hole, oval and bulkhead types from a 6 mm panel hole upward, in eight compounds. A 6–12 mm hole takes a 1.0–1.6 mm panel; 25–50 mm takes 1.6–3.0 mm. Holes above 50 mm and bulkhead grommets are cut to print. The plant is ISO 9001:2015 certified."
+   }
+  ],
+  "industry-agriculture": [
+   {
+    "string": "Weather- and UV-resistant rubber components for farm equipment and irrigation systems, moulded to your drawing at our ISO 9001:2015 facility in Nashik, India.",
+    "now": "Margo Rubber Products moulds weather- and UV-resistant rubber parts for farm equipment and irrigation systems in Nashik, India. The range covers bushes, anti-vibration mounts, bellows and boots, diaphragms, gaskets, O-rings and oil seals. Parts are moulded to your drawing at our ISO 9001:2015 facility."
+   }
+  ],
+  "industry-electrical-electronics": [
+   {
+    "string": "Sealing and insulating rubber for enclosures, connectors and cable management, moulded to your drawing at our ISO 9001:2015 facility in Nashik, India.",
+    "now": "Margo Rubber Products makes sealing and insulating rubber for enclosures, connectors and cable management in Nashik, India. The range covers grommets, enclosure gaskets, pads and caps, sponge and foam rubber, and extruded profiles. Parts are made to your drawing at our ISO 9001:2015 facility."
+   }
+  ],
+  "industry-hvac": [
+   {
+    "string": "Gaskets, grommets and vibration isolators for heating, cooling, ventilation and refrigeration equipment, moulded to your drawing at our ISO 9001:2015 facility in Nashik, India.",
+    "now": "Margo Rubber Products makes rubber parts for heating, cooling, ventilation and refrigeration equipment in Nashik, India. The range covers anti-vibration mounts, grommets, gaskets, sponge and foam rubber, extruded profiles and O-rings. Parts are made to your drawing at our ISO 9001:2015 facility."
+   }
+  ],
+  "industry-oil-gas": [
+   {
+    "string": "FKM, NBR and EPDM sealing components for upstream, petrochemical and desalination service, manufactured to your drawing at our ISO 9001:2015 facility in Nashik, India.",
+    "now": "Margo Rubber Products makes FKM, NBR and EPDM sealing parts for upstream, petrochemical and desalination service in Nashik, India. The range covers O-rings, oil seals, gaskets, bellows, diaphragms and dynamic seals for valves, pumps, compressors and flanges. Parts are made to your drawing at our ISO 9001:2015 facility."
+   }
+  ],
+  "industry-pumps-valves": [
+   {
+    "string": "Precision sealing components that keep fluid-handling systems leak-free — flange gaskets, shaft seals, O-rings and diaphragms moulded to your drawing at our ISO 9001:2015 facility in Nashik, India.",
+    "now": "Margo Rubber Products makes sealing parts for pumps and valves in Nashik, India: flange gaskets, shaft seals, O-rings, diaphragms, bellows and extruded cord. They go into centrifugal pumps, diaphragm and peristaltic pumps, and valve bodies and seats. Parts are moulded to your drawing at our ISO 9001:2015 facility."
+   }
+  ]
+ }
+}

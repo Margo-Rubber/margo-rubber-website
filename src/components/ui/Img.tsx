@@ -30,6 +30,7 @@ export function Img({
   k,
   className,
   priority = false,
+  urgent = false,
   sizes,
   fill = false,
   alt,
@@ -38,6 +39,12 @@ export function Img({
   k: string;
   className?: string;
   priority?: boolean;
+  /**
+   * Fetch first, but only where the image is shown: stays lazy (no preload),
+   * with fetchpriority="high". For a hero photo that only one screen size
+   * draws, as Next 16's image docs advise, so phones skip the desktop one.
+   */
+  urgent?: boolean;
   sizes?: string;
   fill?: boolean;
   /**
@@ -78,7 +85,7 @@ export function Img({
         priority={priority}
         // The LCP element asks for the network first (sheet 01 §01:
         // fetchpriority="high" on the hero background only).
-        fetchPriority={priority ? "high" : undefined}
+        fetchPriority={priority || urgent ? "high" : undefined}
         sizes={sizes ?? "100vw"}
         className={className}
       />
@@ -92,7 +99,7 @@ export function Img({
       width={img.w}
       height={img.h}
       priority={priority}
-      fetchPriority={priority ? "high" : undefined}
+      fetchPriority={priority || urgent ? "high" : undefined}
       sizes={sizes}
       className={className}
     />

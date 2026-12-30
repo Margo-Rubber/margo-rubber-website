@@ -6,6 +6,7 @@ import { footerSchema } from "@/content/schemas";
 import { getSiteSettings, telHref } from "@/lib/settings";
 import {
   COMPANY_LINKS,
+  CUSTOM_PARTS_LINK,
   INDUSTRIES,
   PRODUCT_GROUPS,
   hrefFor,
@@ -103,10 +104,13 @@ function ContactRow({
 const COLUMNS = [
   {
     heading: "Products",
-    groups: PRODUCT_GROUPS.map((g) => ({
-      label: g.label,
-      links: g.items.map((e) => ({ label: e.label, href: hrefFor(e) })),
-    })),
+    groups: [
+      { label: null, links: [{ ...CUSTOM_PARTS_LINK }] },
+      ...PRODUCT_GROUPS.map((g) => ({
+        label: g.label,
+        links: g.items.map((e) => ({ label: e.label, href: hrefFor(e) })),
+      })),
+    ],
   },
   {
     heading: "Industries",

@@ -1,3 +1,5 @@
+import { ProductQuote } from "@/components/sections/ProductQuote";
+import { CUSTOM_PARTS_LINKED } from "@/components/sections/CustomPartsNote";
 import { AnswerLead } from "@/components/sections/AnswerLead";
 import { ownFaqs } from "@/content/ordering-faqs";
 import { answerBlockFor } from "@/content/answer-blocks";
@@ -66,6 +68,12 @@ const ACCENT_BREAK: Record<string, string> = {
  *  Studio lost its FAQ block while keeping its six questions (3 Nov 2026). */
 const FAQ_SECTION: Record<string, { eyebrow: string; heading: string }> = {
   "rubber-mats": { eyebrow: "FAQ", heading: "Technical & Commercial Questions" },
+  // The questions the change plan adds (ticket 5, 28 Dec 2026), in the same
+  // block, so they show on the page and in its FAQPage alike.
+  bushes: { eyebrow: "FAQ", heading: "Rubber Bush Questions" },
+  grommets: { eyebrow: "FAQ", heading: "Rubber Grommet Questions" },
+  "oil-seals": { eyebrow: "FAQ", heading: "Oil Seal Questions" },
+  gaskets: { eyebrow: "FAQ", heading: "Rubber Gasket Questions" },
 };
 
 /**
@@ -87,6 +95,14 @@ export async function generateMetadata(
   return page ? buildMetadata(page.frontmatter, `/products/${category}`) : {};
 }
 
+/**
+ * A line under the H1. Bonded components keeps its former H1 there when the
+ * H1 becomes the search wording (handover ticket 5, item 2, 29 Dec 2026).
+ */
+const SUBHEADING: Record<string, string> = {
+  "bonded-components": "Rubber Bonded to Metal in One Cure, Not Glued On After.",
+};
+
 export default async function ProductCategoryPage(
   props: PageProps<"/products/[category]">,
 ) {
@@ -102,10 +118,11 @@ export default async function ProductCategoryPage(
   const pageBlocks = withoutOrderingFaqs(page.blocks);
   const industryLandings = landingsForCategory(category);
   const faqSection = FAQ_SECTION[category];
-  const blocks =
+  const blocks = toQuoteForm(
     faqSection && fm.faqs.length && !pageBlocks.some((b) => b._type === "block.industryFaq")
       ? withFaqBlock(pageBlocks, { _type: "block.industryFaq", _key: "faq", ...faqSection, items: fm.faqs })
-      : pageBlocks;
+      : pageBlocks,
+  );
   const path = `/products/${category}`;
 
   // Heading splits across two lines, second line in accent — "Precision" /
@@ -153,11 +170,13 @@ export default async function ProductCategoryPage(
         chips={fm.heroChips}
         headingLead={headingLead}
         headingAccent={accentLines}
+        subheading={SUBHEADING[category]}
         intro={fm.intro}
         link={fm.heroLink}
         stats={fm.heroStats}
         image={fm.hero?.image}
-        actions={fm.heroActions}
+        imageAlt={`${fm.navLabel} made by Margo Rubber Products`}
+        actions={fm.heroActions.map((x) => (isQuoteLink(x) ? { ...x, href: "#quote" } : x))}
         eyebrowVariant={fm.heroActions.length > 0 ? "rule" : "badge"}
         statsAlign={fm.heroStatsAlign}
         breadcrumb={trail(["Products", "/products"], [fm.navLabel, path])}
@@ -227,6 +246,11 @@ export default async function ProductCategoryPage(
           ) : undefined
         }
       />
+
+      {/* The quote form, after the page's spec tables and product cards
+          (change plan ticket 1). Catalogue lines keep their catalogue form
+          below as well; the two forms have their own ids. */}
+      <ProductQuote part={fm.navLabel} formId={`quote-${category}`} customLink={CUSTOM_PARTS_LINKED.has(category)} />
 
       {/* The industry version of this line (src/content/industry-landings.ts):
           the category owns the generic search, the landing the industry one,
@@ -300,4 +324,21 @@ function withoutOrderingFaqs(blocks: Block[]): Block[] {
 function withFaqBlock(blocks: Block[], faq: Block): Block[] {
   const last = blocks.at(-1);
   return last?._type === "block.ctaBand" ? [...blocks.slice(0, -1), faq, last] : [...blocks, faq];
+}
+
+/**
+ * The page's own quote buttons go to its own form (change plan ticket 1):
+ * a "/contact…" link whose label asks for a quote or sends an enquiry. The
+ * header's button and documentation links are left as they are.
+ */
+function isQuoteLink(a: { label?: string; href?: string } | undefined): boolean {
+  return !!a?.href?.startsWith("/contact") && /quot|enquir/i.test(a.label ?? "");
+}
+
+function toQuoteForm(blocks: Block[]): Block[] {
+  return blocks.map((b) => {
+    if (b._type !== "block.ctaBand") return b;
+    const primary = b.primary as { label?: string; href?: string } | undefined;
+    return isQuoteLink(primary) ? { ...b, primary: { ...primary, href: "#quote" } } : b;
+  });
 }

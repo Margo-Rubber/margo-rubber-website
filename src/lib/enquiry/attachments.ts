@@ -1,5 +1,6 @@
 import { v2 as cloudinary } from "cloudinary";
 import { MAX_BYTES, type AttachmentRef } from "./attachment-ref";
+import { REFUSED } from "./attachment-limits";
 
 export { ACCEPT, MAX_BYTES, attachmentRefSchema, type AttachmentRef } from "./attachment-ref";
 
@@ -32,6 +33,12 @@ const FORMATS: Record<string, "image" | "raw"> = {
   pdf: "raw",
   dwg: "raw",
   dxf: "raw",
+  // CAD solids. Browsers often send no MIME type for these, so the
+  // extension is what decides (fix 2).
+  step: "raw",
+  stp: "raw",
+  igs: "raw",
+  iges: "raw",
   png: "image",
   jpg: "image",
   jpeg: "image",
@@ -66,7 +73,7 @@ const ext = (filename: string) => filename.toLowerCase().match(/\.([a-z0-9]+)$/)
 /** Why a file cannot be attached, in the visitor's words — or null when it can. */
 export function rejectReason(filename: string, bytes: number): string | null {
   const e = ext(filename);
-  if (!e || !FORMATS[e]) return "Please attach a PDF, DWG, DXF or image file.";
+  if (!e || !FORMATS[e]) return REFUSED;
   if (bytes > MAX_BYTES) return "That file is over 10 MB. Please send a smaller file, or email it to info@margorubber.in.";
   if (bytes <= 0) return "That file is empty.";
   return null;

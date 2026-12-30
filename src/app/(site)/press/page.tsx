@@ -43,7 +43,10 @@ export default async function PressPage() {
   const city = `${entity.address.locality}, ${entity.address.region}`;
 
   // The boilerplate is built from the same settings the fact sheet shows.
-  const description = entity.description.trim().replace(/\.$/, "");
+  // Mid-sentence, so a capitalised first word ("Manufacturer of …") is
+  // lowered (change plan ticket 13); an acronym such as "ISO" is left alone.
+  const raw = entity.description.trim().replace(/\.$/, "");
+  const description = /^[A-Z][a-z]/.test(raw) ? raw[0].toLowerCase() + raw.slice(1) : raw;
   const article = /^[aeiou]/i.test(description) ? "an" : "a";
   const boilerplate = `${entity.legalName} is ${article} ${description}. Founded in ${entity.foundingYear} and based in ${city}, the firm moulds and extrudes rubber parts to customer drawings for OEMs and their suppliers in India and abroad.`;
 

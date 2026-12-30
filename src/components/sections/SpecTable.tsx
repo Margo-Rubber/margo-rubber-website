@@ -13,6 +13,13 @@ type Props = {
   /** The standards a chip can select, in the sheet's order. */
   chips?: string[];
   searchPlaceholder?: string;
+  /** Screen-reader name for the search box. */
+  searchLabel?: string;
+  /**
+   * Names the table and caps its height, so a table of hundreds of rows
+   * scrolls inside its own frame with the column headings held in view.
+   */
+  scrollLabel?: string;
   /** The table's own fragment id, so another site can link to the table itself (ticket P04). */
   id?: string;
   /** One line saying what the table holds. Read by screen readers and crawlers; the section heading above already shows it. */
@@ -52,7 +59,7 @@ const mentions = (row: string[], chip: string) => {
  * stacking: stacking would destroy the column-to-column comparability that is
  * the entire point of the table.
  */
-export function SpecTable({ columns, rows, footnote, controls = true, chips, searchPlaceholder, id, caption }: Props) {
+export function SpecTable({ columns, rows, footnote, controls = true, chips, searchPlaceholder, searchLabel, scrollLabel, id, caption }: Props) {
   const [family, setFamily] = useState<string>("all");
   // A catalogue of sizes keeps every cell on one line so the columns compare;
   // a reference table (no controls) carries prose in its cells and wraps.
@@ -119,7 +126,7 @@ export function SpecTable({ columns, rows, footnote, controls = true, chips, sea
         </div>
 
         <label className="ml-auto flex min-w-[220px] items-center gap-2">
-          <span className="sr-only">Filter by ID or dimension</span>
+          <span className="sr-only">{searchLabel ?? "Filter by ID or dimension"}</span>
           <input
             type="search"
             value={query}
@@ -132,7 +139,8 @@ export function SpecTable({ columns, rows, footnote, controls = true, chips, sea
       )}
 
       {/* Table */}
-      <div className="border-line rounded-card border overflow-x-auto">
+      <div className={`border-line rounded-card border ${scrollLabel ? "overflow-hidden" : "overflow-x-auto"}`}>
+        <TableFrame label={scrollLabel}>
         <table id={id} className="w-full scroll-mt-28 border-collapse text-sm">
           {caption && <caption className="sr-only">{caption}</caption>}
           <thead>
@@ -150,7 +158,7 @@ export function SpecTable({ columns, rows, footnote, controls = true, chips, sea
                           : "descending"
                         : "none"
                     }
-                    className="bg-accent-400 text-canvas px-4 py-3 text-left font-semibold whitespace-nowrap"
+                    className={`bg-accent-400 text-canvas px-4 py-3 text-left font-semibold whitespace-nowrap ${scrollLabel ? "sticky top-0" : ""}`}
                   >
                     {controls ? (
                       <button
@@ -219,6 +227,7 @@ export function SpecTable({ columns, rows, footnote, controls = true, chips, sea
             )}
           </tbody>
         </table>
+        </TableFrame>
 
         {footnote && (
           <p className="text-ink-4 border-line border-t px-4 py-3 text-xs whitespace-pre-line">
@@ -226,6 +235,16 @@ export function SpecTable({ columns, rows, footnote, controls = true, chips, sea
           </p>
         )}
       </div>
+    </div>
+  );
+}
+
+/** The scrolling frame for a long table: keyboard-scrollable, so it is focusable and named. */
+function TableFrame({ label, children }: { label?: string; children: React.ReactNode }) {
+  if (!label) return children;
+  return (
+    <div role="region" aria-label={label} tabIndex={0} className="max-h-[min(36rem,70svh)] overflow-x-auto overflow-y-auto">
+      {children}
     </div>
   );
 }

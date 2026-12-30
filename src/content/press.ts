@@ -54,5 +54,8 @@ export type InsightItem = {
  */
 export const INSIGHTS: InsightItem[] = [];
 
+/** The day /press last changed: its <lastmod> in the sitemap. Set it with a content edit. */
+export const PRESS_UPDATED = "2026-12-20";
+
 /** /insights is indexed, and in the sitemap, once it lists something. */
 export const INSIGHTS_INDEXABLE = INSIGHTS.length > 0;

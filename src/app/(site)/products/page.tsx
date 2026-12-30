@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { CustomPartsNote } from "@/components/sections/CustomPartsNote";
 import { getCatalogueFileUrl } from "@/lib/catalogue-file";
 import { compoundByCode, formatRange, getSiteSettings } from "@/lib/settings";
 import { CertificationBadges } from "@/components/sections/CertificationRecord";
@@ -313,6 +314,7 @@ export default async function ProductsHubPage() {
             submitLabel={fm.quote.submitLabel}
             attachLabel={fm.quote.attachLabel}
             attachHint={fm.quote.attachHint}
+            note={<CustomPartsNote />}
           />
         </Section>
       )}

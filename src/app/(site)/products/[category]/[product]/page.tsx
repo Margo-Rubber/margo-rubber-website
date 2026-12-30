@@ -1,3 +1,4 @@
+import { ProductQuote } from "@/components/sections/ProductQuote";
 import { notFound } from "next/navigation";
 import { ownFaqs } from "@/content/ordering-faqs";
 import { displayName, hrefFor, productBySlug } from "@/content/routes";
@@ -209,6 +210,9 @@ export default async function SkuPage(
         categoryLabel={categoryLabel}
         settings={settings}
       />
+
+      {/* The quote form, straight after the specification table (change plan ticket 1). */}
+      <ProductQuote part={fm.h1} formId={`quote-${category}-${product}`} />
 
       <SkuCompounds
         codes={fm.compounds}

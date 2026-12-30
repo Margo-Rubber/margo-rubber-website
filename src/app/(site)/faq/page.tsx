@@ -6,6 +6,7 @@ import { JsonLd } from "@/components/seo/JsonLd";
 import { LegalHero } from "@/components/sections/LegalBlocks";
 import { FAQAccordion } from "@/components/sections/HubBlocks";
 import { Section } from "@/components/ui/Section";
+import { FurtherReading } from "@/components/sections/FurtherReading";
 import { FAQ_PATH, ORDERING_FAQS } from "@/content/ordering-faqs";
 
 /**
@@ -66,6 +67,8 @@ export default async function FaqPage() {
           </p>
         </div>
       </Section>
+
+      <FurtherReading slugs={["how-to-evaluate-a-rubber-manufacturer", "india-vs-china-rubber-sourcing"]} />
     </>
   );
 }

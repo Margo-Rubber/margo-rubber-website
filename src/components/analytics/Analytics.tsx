@@ -20,8 +20,13 @@ const EEA = [
  * otherwise a consent-region time zone starts denied and waits for the
  * banner, everywhere else starts granted. Google also applies the EEA/UK/CH
  * default by IP through `region`.
+ *
+ * Ad measurement follows the same choice (handover fix 4, 29 Dec 2026):
+ * ad_storage and ad_user_data are granted with analytics, so Google Ads can
+ * count enquiries; ad_personalization stays denied, because the campaign
+ * uses no personalised ads. Declined, everything stays denied.
  */
-const CONSENT_JS = `if(!window.__margoConsent){(function(){var s=null;try{s=localStorage.getItem('margo-consent')}catch(e){}if(s!=='granted'&&s!=='denied')s=null;var eu=false;try{eu=new RegExp(${JSON.stringify(CONSENT_TIME_ZONE.source)}).test(Intl.DateTimeFormat().resolvedOptions().timeZone||'')}catch(e){}var a=s||(eu?'denied':'granted');window.dataLayer=window.dataLayer||[];window.gtag=window.gtag||function(){dataLayer.push(arguments)};var d={ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'};gtag('consent','default',Object.assign({analytics_storage:'denied',region:${JSON.stringify(EEA)},wait_for_update:500},d));gtag('consent','default',Object.assign({analytics_storage:a},d));if(s)gtag('consent','update',{analytics_storage:s});window.__margoConsent=a;})();}`;
+const CONSENT_JS = `if(!window.__margoConsent){(function(){var s=null;try{s=localStorage.getItem('margo-consent')}catch(e){}if(s!=='granted'&&s!=='denied')s=null;var eu=false;try{eu=new RegExp(${JSON.stringify(CONSENT_TIME_ZONE.source)}).test(Intl.DateTimeFormat().resolvedOptions().timeZone||'')}catch(e){}var a=s||(eu?'denied':'granted');window.dataLayer=window.dataLayer||[];window.gtag=window.gtag||function(){dataLayer.push(arguments)};var d={ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'};var g=function(c){return{analytics_storage:c,ad_storage:c,ad_user_data:c,ad_personalization:'denied'}};gtag('consent','default',Object.assign({analytics_storage:'denied',region:${JSON.stringify(EEA)},wait_for_update:500},d));gtag('consent','default',g(a));if(s)gtag('consent','update',g(s));window.__margoConsent=a;})();}`;
 
 /**
  * Holds back the three vendors' files until the visitor first scrolls, taps or

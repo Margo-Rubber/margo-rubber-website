@@ -37,10 +37,10 @@ const DISALLOW = [
   "/*?status=",
   "/*?source=",
   "/*?page=",
-  // The contact form arrives pre-filled from forty-odd links
-  // (?part=, ?industry=, ?request= …). One page, one URL: the
-  // parameterised variants canonical to /contact and are not crawled.
-  "/contact?",
+  // /contact? is open again (3rd Shade change plan, ticket 4, 28 Dec 2026).
+  // Quote buttons on 81 pages link to /contact?product=… and the block
+  // stopped crawlers following them to the contact page. Each variant still
+  // canonicals to /contact, so they do not compete with it.
   // Data files, not pages (N1). Search Console, 25 Oct 2026: 52% of
   // Googlebot's requests went to "other file type" — Next's RSC payloads
   // and the 3D models — and only 13% to HTML. `&_rsc=` is the same payload
