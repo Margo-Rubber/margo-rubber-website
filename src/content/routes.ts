@@ -113,6 +113,13 @@ export const INDUSTRIES: readonly RouteEntry[] = [
 
 /** The footer's Company column — seven entries; Why Choose Us is out.
  *  Manufacturing added after About Us (client, 2 Nov 2026). */
+/**
+ * The custom moulded parts page (handover fix 1): first in the Products
+ * menu and in the footer's Products list. Not a product family, so it sits
+ * outside PRODUCT_GROUPS and the forms' product drop-downs.
+ */
+export const CUSTOM_PARTS_LINK = { label: "Custom Moulded Parts", href: "/custom-moulded-rubber-parts" } as const;
+
 export const COMPANY_LINKS: readonly { label: string; href: string }[] = [
   { label: "About Us", href: "/about" },
   { label: "Manufacturing", href: "/manufacturing" },

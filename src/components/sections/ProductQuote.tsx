@@ -3,6 +3,7 @@ import { getSiteSettings } from "@/lib/settings";
 import { productsHubSchema } from "@/content/schemas";
 import { Section } from "@/components/ui/Section";
 import { QuoteBand } from "@/components/sections/QuoteBand";
+import { CustomPartsNote } from "@/components/sections/CustomPartsNote";
 
 /**
  * THE QUOTE FORM ON A PRODUCT OR INDUSTRY PAGE
@@ -20,7 +21,16 @@ import { QuoteBand } from "@/components/sections/QuoteBand";
  *
  * The section's id is "quote": the page's own quote buttons point to #quote.
  */
-export async function ProductQuote({ part, formId }: { part: string; formId: string }) {
+export async function ProductQuote({
+  part,
+  formId,
+  customLink = false,
+}: {
+  part: string;
+  formId: string;
+  /** Show the line that links to /custom-moulded-rubber-parts (fix 1). */
+  customLink?: boolean;
+}) {
   const [fm, settings] = await Promise.all([getSitePage("products", productsHubSchema), getSiteSettings()]);
   const q = fm.quote;
   if (!q) return null;
@@ -45,6 +55,7 @@ export async function ProductQuote({ part, formId }: { part: string; formId: str
         attachHint={q.attachHint}
         defaultPart={part}
         formId={formId}
+        note={customLink ? <CustomPartsNote /> : undefined}
       />
     </Section>
   );

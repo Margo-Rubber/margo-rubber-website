@@ -279,6 +279,10 @@ function Plate({
 }
 
 /* ══ 01 · HERO ════════════════════════════════════════════════════════════ */
+/** Words for the "all products" link where the category deserves its own
+ *  (handover 29 Dec 2026, Ticket 6). */
+const ALL_LINK_WORDS: Record<string, string> = { "oil-seals": "All oil seal types" };
+
 export function SkuHero({
   categoryLabel,
   eyebrow,
@@ -399,7 +403,7 @@ export function SkuHero({
 
             <h1 className="text-display-3 mt-5">{h1}</h1>
 
-            <p className="text-ink-3 mt-6 max-w-[52ch] leading-relaxed">{intro}</p>
+            <p className="text-ink-3 mt-6 max-w-[52ch] leading-relaxed">{emphasised(intro)}</p>
 
             <dl className="mt-8 grid grid-cols-2 gap-4">
               {specs.map((s) => (
@@ -1140,7 +1144,7 @@ export function SkuRelated({
             <h2 className="text-h2 mt-3">You May Also Need</h2>
           </div>
           <Link href={`/products/${categorySlug}`} className="text-accent-400 hover:opacity-80 inline-flex max-md:-my-3 max-md:py-3 items-center gap-2 text-sm font-medium transition-colors">
-            View all products
+            {ALL_LINK_WORDS[categorySlug] ?? "View all products"}
             <Arrow />
           </Link>
         </div>

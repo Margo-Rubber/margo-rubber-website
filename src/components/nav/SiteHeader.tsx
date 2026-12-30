@@ -6,6 +6,7 @@ import { usePathname } from "next/navigation";
 import { Button } from "@/components/ui/Button";
 import { Container } from "@/components/ui/Section";
 import { Img } from "@/components/ui/Img";
+import { CUSTOM_PARTS_LINK } from "@/content/routes";
 import {
   HEADER_NAV as NAV,
   PRODUCT_MENU,
@@ -306,7 +307,7 @@ function ProductsPanel() {
         {/* Every product family, the two grouped ones included. Their
             sub-items (profiles, foam tape) are on the mobile menu and the
             category pages, not in this panel. */}
-        {[...PRODUCT_MENU.categories, ...PRODUCT_MENU.groups].map((c) => (
+        {[CUSTOM_PARTS_LINK, ...PRODUCT_MENU.categories, ...PRODUCT_MENU.groups].map((c) => (
           <li key={c.label}>
             <PanelLink href={c.href}>{c.label}</PanelLink>
           </li>
@@ -393,7 +394,7 @@ function MobileList({
 function MobileProducts({ onNavigate }: { onNavigate: () => void }) {
   return (
     <div className="space-y-4">
-      <MobileList items={PRODUCT_MENU.categories} onNavigate={onNavigate} />
+      <MobileList items={[CUSTOM_PARTS_LINK, ...PRODUCT_MENU.categories]} onNavigate={onNavigate} />
 
       {PRODUCT_MENU.groups.map((g) => (
         <div key={g.label} className="border-line ml-1 border-l pl-4">

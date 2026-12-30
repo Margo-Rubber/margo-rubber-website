@@ -51,6 +51,26 @@ function fieldRows(enquiry: MappedEnquiry): string {
     .join("");
 }
 
+/**
+ * "Where this came from": the page, the referrer and, when the visitor
+ * arrived from an advert, its click id and campaign tags (fix 3). Every
+ * value comes from a web address, so every value is escaped.
+ */
+function adRows(enquiry: MappedEnquiry): string {
+  const rows: Array<[string, string]> = [["Page", enquiry.page]];
+  if (enquiry.referrer) rows.push(["Referrer", enquiry.referrer]);
+  for (const [key, value] of Object.entries(enquiry.ad ?? {})) rows.push([key, value]);
+  return `<p style="margin:0 0 6px;color:#6a6a6a;font-size:13px">Where this came from</p>
+      <table style="border-collapse:collapse;margin-bottom:20px;font-size:13px">${rows
+        .map(
+          ([label, value]) => `<tr>
+        <td style="padding:4px 14px 4px 0;color:#6a6a6a;vertical-align:top;white-space:nowrap">${escape(label)}</td>
+        <td style="padding:4px 0;color:#111">${escape(value)}</td>
+      </tr>`,
+        )
+        .join("")}</table>`;
+}
+
 export async function notifyEnquiry(
   enquiry: MappedEnquiry,
   extra: {
@@ -98,6 +118,8 @@ export async function notifyEnquiry(
           ? `<p style="margin:0 0 18px">Attached: <strong>${escape(extra.attachment.name)}</strong> (${escape(extra.attachment.size)}) — open this enquiry in the desk to download it.</p>`
           : ""
       }
+
+      ${adRows(enquiry)}
 
       <hr style="border:none;border-top:1px solid #e4e4e4;margin:22px 0" />
       <p style="margin:0;color:#8a8a8a;font-size:12px">

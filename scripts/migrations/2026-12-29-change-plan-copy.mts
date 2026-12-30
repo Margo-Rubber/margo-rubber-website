@@ -1,5 +1,8 @@
 /**
  * MIGRATION — 3rd Shade website change plan, 28 Dec 2026: the CMS copy.
+ * Text brought into line with the developer handover of 29 Dec 2026, which
+ * replaces the plan where the two differ (minimum-order answer, no Mahindra
+ * on the bushes and oil seals pages, the gaskets top, the water card).
  *
  *   node --experimental-strip-types --env-file=.env.local scripts/migrations/2026-12-29-change-plan-copy.mts [--write]
  *
@@ -27,11 +30,11 @@ const client = createClient({ projectId: "jyg2beas", dataset: "production", apiV
 
 type Faq = { q: string; a: string };
 type Change = { path: string; from: unknown; to: unknown };
-type Doc = { set?: Change[]; addFaqs?: Faq[]; addResource?: string };
+type Doc = { set?: Change[]; unset?: { path: string; check: string }[]; addFaqs?: Faq[]; addResource?: string };
 
 const MOQ: Faq = {
   q: "What is the minimum order quantity?",
-  a: "The minimum run is 10,000 pieces per part number, per compound, or quoted against the part where geometry or tooling makes that unrealistic. Prototype and first-article lots sit outside the minimum.",
+  a: "Minimum order 10,000 pieces per part number, per compound. Prototype and first-article lots are quoted separately.",
 };
 const EXPORT = (what: string): Faq => ({
   q: `Do you export ${what}?`,
@@ -56,10 +59,17 @@ const DOCS: Record<string, Doc> = {
     ],
   },
   "industry-water-fluid-management": {
-    // The card keeps its own title: a grid card with no heading would break the
-    // grid, and its text (continuous running, compression set) is not about
-    // potable water, the card above it.
-    set: [{ path: 'sections[_key=="conditions"].items[_key=="wave"].name', from: "retitled", to: "Continuous Duty" }],
+    // Handover ticket 3: delete the "retitled" heading and join its paragraph
+    // to the section above. The section's own text is about continuous water
+    // duty, so the card's paragraph follows it there and the card goes.
+    set: [
+      {
+        path: 'sections[_key=="conditions"].body',
+        from: "Water infrastructure runs continuously for years. Compound and geometry are selected for long-cycle durability and potable-water compatibility rather than short-run performance.",
+        to: "Water infrastructure runs continuously for years. Compound and geometry are selected for long-cycle durability and potable-water compatibility rather than short-run performance. Compound and geometry are chosen for continuous running rather than intermittent duty — compression set to ASTM D395 Method B, which we test in-house, is the property that decides whether a static seal still seals after a year. A cycle count comes from your rig or a third-party laboratory, and we will support that test.",
+      },
+    ],
+    unset: [{ path: 'sections[_key=="conditions"].items[_key=="wave"]', check: "retitled" }],
   },
 
   /* ── Ticket 5 ─────────────────────────────────────────────────────────── */
@@ -75,7 +85,7 @@ const DOCS: Record<string, Doc> = {
       {
         path: "intro",
         from: "Margo Rubber Products moulds rubber bushes — silent-block, bonded, cushion and insulation bushes — to your bore, outer diameter and durometer at its ISO 9001:2015 certified plant in Nashik, India — including AEM, the compound Margo supplies to Mahindra & Mahindra.",
-        to: "Margo Rubber Products makes silent-block, bonded, cushion and insulation bushes to drawing at its ISO 9001:2015 certified plant in Nashik, India. Silent-block sizes run 8–20 mm bore by 20–40 mm outside diameter, hardness 45–75 Shore A, dimensions held to ISO 3302-1. AEM is the compound Margo supplies to Mahindra & Mahindra.",
+        to: "Margo Rubber Products makes rubber bushes to drawing, plain, cushion, silent-block, insulation and bonded, at its ISO 9001:2015 certified plant in Nashik, India. Silent-block sizes run 8–20 mm bore by 20–40 mm outside diameter, hardness 45–75 Shore A, dimensions held to ISO 3302-1.",
       },
       { path: 'sections[_key=="specSection"].heading', from: "Bush Types, Sizes and Construction", to: "Silent block bush sizes and other bush types" },
     ],
@@ -169,7 +179,7 @@ const DOCS: Record<string, Doc> = {
       {
         path: "intro",
         from: "Margo Rubber Products moulds static, rotary and metal bonded oil seals to your shaft diameter, housing bore and width at its ISO 9001:2015 certified plant in Nashik, India — in AEM, FKM, NBR, EPDM and silicone, to DIN 3760 and ISO 6194 profiles or cut to print. AEM seals go to Mahindra & Mahindra for transmission applications.",
-        to: "Margo Rubber Products manufactures static, rotary and metal bonded oil seals in Nashik, India, to your shaft diameter, housing bore and width, in AEM, FKM, NBR, EPDM and silicone, to DIN 3760 and ISO 6194 profiles or cut to print. Its moulded line is ISO 9001:2015 certified. AEM seals go to Mahindra & Mahindra for transmission applications.",
+        to: "Margo Rubber Products manufactures static, rotary and metal bonded oil seals in Nashik, India, to your shaft diameter, housing bore and width, in AEM, FKM, NBR, EPDM and silicone, to DIN 3760 and ISO 6194 profiles or cut to print. Its moulded line is ISO 9001:2015 certified.",
       },
     ],
     addFaqs: [
@@ -183,13 +193,19 @@ const DOCS: Record<string, Doc> = {
   },
   "productCategory-gaskets": {
     set: [
-      { path: "seo.title", from: "Rubber Gasket Manufacturer India: Metal Bonded | Margo", to: "Rubber Gasket Manufacturer in India | Margo Rubber" },
-      { path: "h1", from: "Rubber and Metal Bonded Gaskets, Manufactured in India", to: "Rubber Gasket Manufacturer in India: Moulded, Die-Cut, Bonded" },
-      { path: "h1Accent", from: "Manufactured in India", to: "Moulded, Die-Cut, Bonded" },
+      // Fix 5 / ticket 5 item 11: the top talks only about rubber gaskets.
+      { path: "seo.title", from: "Rubber Gasket Manufacturer India: Metal Bonded | Margo", to: "Rubber Gasket Manufacturer in Nashik, India | Margo" },
+      {
+        path: "seo.description",
+        from: "Rubber and metal bonded gaskets, moulded or die-cut, to ASME B16.21, EN 1514 or your drawing, in eight compounds. ISO 9001:2015, Nashik, India.",
+        to: "Rubber gaskets moulded or die-cut to your drawing in EPDM, NBR, FKM, silicone and neoprene. Send a drawing or sample and get a quotation within 48 hours.",
+      },
+      { path: "h1", from: "Rubber and Metal Bonded Gaskets, Manufactured in India", to: "Rubber Gaskets, Moulded or Die-Cut to Your Drawing" },
+      { path: "h1Accent", from: "Manufactured in India", to: "Moulded or Die-Cut to Your Drawing" },
       {
         path: "intro",
         from: "Margo Rubber Products moulds and die-cuts rubber gaskets to ASME B16.21, EN 1514-1 and JIS B2404 at its ISO 9001:2015 certified plant in Nashik, India — flange, enclosure, metal bonded and cut-to-print gaskets in eight compounds. Tolerance follows ISO 3302-1 and the section.",
-        to: "Margo Rubber Products moulds and die-cuts rubber gaskets in Nashik, India, to ASME B16.21, EN 1514-1 and JIS B2404, in eight compounds, with tolerance to ISO 3302-1. EPDM suits water, steam and weather, NBR suits oil and fuel to +120 °C, and FKM suits chemicals to +250 °C. The range covers flange, enclosure, metal bonded and cut-to-print gaskets. The plant is ISO 9001:2015 certified.",
+        to: "Margo Rubber Products moulds and die-cuts rubber gaskets in Nashik, India, to ASME B16.21, EN 1514-1 and JIS B2404, in eight compounds, with tolerance to ISO 3302-1. EPDM suits water, steam and weather, NBR suits oil and fuel to +120 °C, and FKM suits chemicals to +250 °C. The range covers flange, enclosure and cut-to-print gaskets. The plant is ISO 9001:2015 certified.",
       },
     ],
     addFaqs: [
@@ -290,6 +306,15 @@ for (const [id, doc] of Object.entries(DOCS)) {
       set[path] = to; n++;
       console.log(`${d._id} · ${path}\n    ${short(from)}\n  → ${short(to)}`);
     }
+    const unset: string[] = [];
+    for (const { path, check } of doc.unset ?? []) {
+      const got = (await client.fetch(`*[_id == $id][0]{"v": ${path}}`, { id: d._id }))?.v;
+      const cur = Array.isArray(got) ? got[0] : got;
+      if (cur == null) { console.log("already gone", d._id, path); continue; }
+      if (!JSON.stringify(cur).includes(check)) { manual++; console.log("CHECK BY HAND", d._id, path, "does not hold", check); continue; }
+      unset.push(path); n++;
+      console.log(`${d._id} · unset ${path}`);
+    }
     const now = await client.fetch<{ faqs?: { q: string }[]; res?: string[] }>(`*[_id == $id][0]{"faqs": faqs[]{q}, "res": related.resources}`, { id: d._id });
     const have = new Set((now.faqs ?? []).map((f) => f.q.trim().toLowerCase()));
     const add = (doc.addFaqs ?? []).filter((f) => !have.has(f.q.toLowerCase()));
@@ -298,9 +323,10 @@ for (const [id, doc] of Object.entries(DOCS)) {
       set["related.resources"] = [...(now.res ?? []), doc.addResource]; n++;
       console.log(`${d._id} · related.resources + ${doc.addResource}`);
     }
-    if (!write || (!Object.keys(set).length && !add.length)) continue;
+    if (!write || (!Object.keys(set).length && !add.length && !unset.length)) continue;
     let p = client.patch(d._id).ifRevisionId(d._rev).setIfMissing({ faqs: [] });
     if (Object.keys(set).length) p = p.set(set);
+    if (unset.length) p = p.unset(unset);
     if (add.length) p = p.append("faqs", add.map((f) => ({ _key: slugKey(f.q), _type: "faq", ...f })));
     await p.commit();
   }

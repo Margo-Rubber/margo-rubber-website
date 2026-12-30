@@ -1,6 +1,7 @@
 import { z } from "zod";
 import { MAX_BYTES } from "@/lib/enquiry/attachment-ref";
 import { signUpload } from "@/lib/enquiry/attachments";
+import { REFUSED } from "@/lib/enquiry/attachment-limits";
 import { clientIp } from "@/lib/enquiry/spam";
 
 /**
@@ -39,7 +40,7 @@ export async function POST(request: Request) {
     return json({ ok: false, message: "Expected a JSON body." }, 400);
   }
   const parsed = bodySchema.safeParse(body);
-  if (!parsed.success) return json({ ok: false, message: "Please attach a PDF, DWG, DXF or image file under 10 MB." }, 400);
+  if (!parsed.success) return json({ ok: false, message: REFUSED }, 400);
 
   const ip = clientIp(request.headers) ?? "unknown";
   const now = Date.now();

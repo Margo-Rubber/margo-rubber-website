@@ -13,8 +13,10 @@
  * blocked, the choice is kept in memory for the visit instead, so the
  * banner does not come straight back.
  *
- * Google ads storage stays denied. The Meta Pixel follows the same choice
- * as analytics: revoked until granted, for visitors who are asked.
+ * Google ad measurement (ad_storage, ad_user_data) follows the same choice
+ * as analytics, so Google Ads can count enquiries (fix 4); personalised ads
+ * stay denied either way. The Meta Pixel follows the same choice too:
+ * revoked until granted, for visitors who are asked.
  */
 import { CONSENT_TIME_ZONE } from "./consent-region";
 
@@ -69,7 +71,12 @@ export function choose(choice: Choice) {
     localStorage.setItem(KEY, choice);
   } catch {}
   forcedOpen = false;
-  window.gtag?.("consent", "update", { analytics_storage: choice });
+  window.gtag?.("consent", "update", {
+    analytics_storage: choice,
+    ad_storage: choice,
+    ad_user_data: choice,
+    ad_personalization: "denied",
+  });
   window.clarity?.("consentv2", { ad_Storage: "denied", analytics_Storage: choice });
   // The pixel is only installed once consent is granted (Analytics.tsx).
   if (choice === "granted") (window as { __margoLoadMeta?: () => void }).__margoLoadMeta?.();

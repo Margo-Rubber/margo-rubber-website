@@ -127,7 +127,7 @@ const AUTOMOTIVE: Landing[] = [
       eyebrow: "AUTOMOTIVE BUSHES WE MOULD",
       heading: "Bushes for suspension, engine and body mounting.",
       body: "Every bush is made to your drawing or an OEM sample. Hardness is set on the drawing, because hardness sets the rate.",
-      items: [P.bushes, P.aemBush, P.bumpStop, P.bumperStopper],
+      items: [{ ...P.bushes, name: "Silent block bush manufacturer" }, P.aemBush, P.bumpStop, P.bumperStopper],
     },
     specs: {
       eyebrow: "SIZES, HARDNESS AND COMPOUNDS",
@@ -187,7 +187,7 @@ const AUTOMOTIVE: Landing[] = [
       eyebrow: "AUTOMOTIVE OIL SEALS WE MOULD",
       heading: "Pick by the medium, then the temperature.",
       body: "A shaft seal fails on the wrong compound before it fails on anything else. Tell us what the lip touches and how hot it runs.",
-      items: [P.oilSeals, P.nbrSeal, P.fkmSeal, P.fillerCapORing],
+      items: [{ ...P.oilSeals, name: "Oil seal manufacturer in India" }, P.nbrSeal, P.fkmSeal, P.fillerCapORing],
     },
     specs: {
       eyebrow: "COMPOUNDS AND STANDARDS",
@@ -500,7 +500,7 @@ const AUTOMOTIVE: Landing[] = [
       { q: "Do you supply Tier 2 automotive suppliers directly?", a: "Yes. Tier 2 component suppliers already buy from us directly. " + AUTO_CUSTOMERS + " We quote within 48 hours of a drawing." },
       { q: "How much capacity do you have for a new automotive programme?", a: "Installed capacity is 5 million parts a month against about 1.5 million in current production, so a new programme has room. The minimum run is 10,000 pieces per part number, per compound, and production takes three to four weeks from drawing approval." },
       { q: "What documents come with each automotive shipment?", a: "Every component is produced against a controlled drawing revision, with first-article approval before volume release. Each shipment carries batch records and material certificates, and the drawing revision is recorded on the despatch documentation." },
-      { q: "Are you IATF 16949 certified?", a: "We hold ISO 9001:2015, certificate 09111526A, issued by Integral Certification Ltd, and are upgrading our quality management system to IATF 16949:2016, targeting certification by the end of 2026. Tier 2 buyers already receive drawing-controlled production, first-article approval and batch traceability." },
+      { q: "Are you IATF 16949 certified?", a: "We hold ISO 9001:2015, certificate 09111526A, issued by Integral Certification Ltd. IATF 16949 is not held; the upgrade is in progress. Tier 2 buyers already receive drawing-controlled production, first-article approval and batch traceability." },
     ],
     closing: { lines: ["Send us the rubber content", "of your next programme."], body: "Drawings or samples, compounds if specified, and annual volumes. We reply within 48 hours with compound recommendations, tooling and a quotation." },
   },

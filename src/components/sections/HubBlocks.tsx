@@ -139,7 +139,7 @@ export function HubHero({
             </h1>
 
             <p className="text-ink-3 mt-6 max-w-[48ch] leading-relaxed lg:max-w-[60ch] short-screen:mt-4">
-              {intro}
+              {emphasised(intro)}
             </p>
 
             <div className="mt-8 flex flex-wrap gap-3 short-screen:mt-6">

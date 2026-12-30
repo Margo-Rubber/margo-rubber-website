@@ -6,6 +6,7 @@ import { SITE_URL } from "@/lib/seo";
 import { isIndexable } from "@/lib/build-mode";
 import { pathFor } from "@/lib/published-paths";
 import { FAQ_PATH } from "@/content/ordering-faqs";
+import { CUSTOM_PARTS_PATH, CUSTOM_PARTS_SUMMARY, CUSTOM_PARTS_TITLE } from "@/content/custom-parts";
 import { getAllSlugs, getFrontmatter } from "@/lib/content";
 import { pageTag } from "@/lib/page-source";
 import { productTag } from "@/lib/product-source";
@@ -154,6 +155,9 @@ export async function GET() {
     "",
     // /press lives in code too (src/app/(site)/press/page.tsx, ticket P01).
     `## Press\n\n- [Press and media](${SITE_URL}/press): company fact sheet, boilerplate, logo files and the press contact.`,
+    "",
+    // The custom moulded parts page lives in code (handover fix 1).
+    `## Custom moulded parts\n\n- [${CUSTOM_PARTS_TITLE}](${SITE_URL}${CUSTOM_PARTS_PATH}): ${CUSTOM_PARTS_SUMMARY}`,
     "",
     section("Product lines", of("productCategory")),
     "",

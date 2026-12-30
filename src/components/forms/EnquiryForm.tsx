@@ -13,6 +13,7 @@ import {
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { track } from "@/lib/analytics";
+import { readAdSource } from "@/lib/ad-source";
 
 /**
  * ENQUIRY FORM
@@ -149,6 +150,8 @@ export function EnquiryForm({
             elapsedMs: shownAt.current
               ? Date.now() - shownAt.current
               : undefined,
+            // Which advert brought the visitor, if any (fix 3).
+            ad: readAdSource(),
           },
         }),
       });

@@ -3,7 +3,7 @@
 import { useEffect, useId, useRef, useState } from "react";
 import { Icon } from "@/components/ui/Icon";
 // The zod-free constants; the type import is erased from the bundle.
-import { ACCEPT, MAX_BYTES } from "@/lib/enquiry/attachment-limits";
+import { ACCEPT, MAX_BYTES, REFUSED } from "@/lib/enquiry/attachment-limits";
 import type { AttachmentRef } from "@/lib/enquiry/attachment-ref";
 
 /**
@@ -101,7 +101,7 @@ export function AttachmentField({
           },
         });
       } else {
-        setState({ kind: "error", message: "The file was not accepted. Please attach a PDF, DWG, DXF or image under 10 MB." });
+        setState({ kind: "error", message: REFUSED });
       }
     };
     xhr.open("POST", signed.url);

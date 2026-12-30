@@ -9,5 +9,8 @@
 
 export const MAX_BYTES = 10 * 1024 * 1024;
 
-/** What the form accepts (sheet 01 §11: ".pdf,.dwg,.dxf,image/*", max 10MB). */
-export const ACCEPT = ".pdf,.dwg,.dxf,image/*";
+/** What the form accepts: drawings (PDF, DWG, DXF, STEP, IGES) or an image, max 10MB (handover fix 2, 29 Dec 2026). */
+export const ACCEPT = ".pdf,.dwg,.dxf,.step,.stp,.igs,.iges,image/*";
+
+/** The sentence a refused file gets, wherever it is refused. */
+export const REFUSED = "The file was not accepted. Please attach a PDF, DWG, DXF, STEP, IGES or image under 10 MB.";

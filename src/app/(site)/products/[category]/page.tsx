@@ -1,4 +1,5 @@
 import { ProductQuote } from "@/components/sections/ProductQuote";
+import { CUSTOM_PARTS_LINKED } from "@/components/sections/CustomPartsNote";
 import { AnswerLead } from "@/components/sections/AnswerLead";
 import { ownFaqs } from "@/content/ordering-faqs";
 import { answerBlockFor } from "@/content/answer-blocks";
@@ -94,6 +95,14 @@ export async function generateMetadata(
   return page ? buildMetadata(page.frontmatter, `/products/${category}`) : {};
 }
 
+/**
+ * A line under the H1. Bonded components keeps its former H1 there when the
+ * H1 becomes the search wording (handover ticket 5, item 2, 29 Dec 2026).
+ */
+const SUBHEADING: Record<string, string> = {
+  "bonded-components": "Rubber Bonded to Metal in One Cure, Not Glued On After.",
+};
+
 export default async function ProductCategoryPage(
   props: PageProps<"/products/[category]">,
 ) {
@@ -161,6 +170,7 @@ export default async function ProductCategoryPage(
         chips={fm.heroChips}
         headingLead={headingLead}
         headingAccent={accentLines}
+        subheading={SUBHEADING[category]}
         intro={fm.intro}
         link={fm.heroLink}
         stats={fm.heroStats}
@@ -240,7 +250,7 @@ export default async function ProductCategoryPage(
       {/* The quote form, after the page's spec tables and product cards
           (change plan ticket 1). Catalogue lines keep their catalogue form
           below as well; the two forms have their own ids. */}
-      <ProductQuote part={fm.navLabel} formId={`quote-${category}`} />
+      <ProductQuote part={fm.navLabel} formId={`quote-${category}`} customLink={CUSTOM_PARTS_LINKED.has(category)} />
 
       {/* The industry version of this line (src/content/industry-landings.ts):
           the category owns the generic search, the landing the industry one,

@@ -14,6 +14,24 @@ import { accented } from "@/components/ui/Emphasis";
    contact card #13161B · promise card #0C161A w/ accent border
    form panel #13171C · input fill #0F1116
    ──────────────────────────────────────────────────────────────────────── */
+/**
+ * Fix 6 (handover, 29 Dec 2026): only full name and work email are
+ * required. Everything else on the form is optional.
+ */
+const REQUIRED = new Set(["name", "email"]);
+
+/** The material drop-down: the eight compounds, by the names the new custom-parts page uses. */
+const MATERIALS = [
+  "EPDM",
+  "Nitrile (NBR)",
+  "Fluoroelastomer (FKM)",
+  "Silicone (VMQ)",
+  "Ethylene acrylic (AEM)",
+  "Neoprene (CR)",
+  "Natural rubber (NR)",
+  "Styrene-butadiene (SBR)",
+];
+
 const CONTACT_ICON: Record<string, React.ReactNode> = {
   phone: <path d="M4 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L14 13l5 2v4a1 1 0 0 1-1 1A15 15 0 0 1 3 5a1 1 0 0 1 1-1z" />,
   email: (
@@ -44,7 +62,10 @@ export function QuoteBand({
   attachHint,
   defaultPart,
   formId,
+  note,
 }: {
+  /** A line under the heading's body, such as the link to custom moulded parts. */
+  note?: React.ReactNode;
   /**
    * On a product or industry page: the part (or industry) the page is about.
    * The product drop-down becomes a text field pre-filled with it, which the
@@ -95,6 +116,7 @@ export function QuoteBand({
             {body}
           </p>
         )}
+        {note}
       </div>
 
       <div className="grid gap-8 lg:grid-cols-[383px_1fr]">
@@ -176,7 +198,7 @@ export function QuoteBand({
                   <textarea
                     name={f.name}
                     rows={4}
-                    required
+                    required={REQUIRED.has(f.name)}
                     placeholder={f.placeholder}
                     className="border-line text-ink placeholder:text-ink-4 focus:border-accent-400 mt-2 w-full rounded-lg border bg-[#0F1116] px-4 py-3 text-sm"
                   />
@@ -184,15 +206,26 @@ export function QuoteBand({
                   <input
                     name={f.name}
                     type="text"
-                    required
+                    required={REQUIRED.has(f.name)}
                     defaultValue={defaultPart}
                     placeholder={f.placeholder}
                     className="border-line text-ink placeholder:text-ink-4 focus:border-accent-400 mt-2 w-full rounded-lg border bg-[#0F1116] px-4 py-3 text-sm"
                   />
+                ) : f.type === "select" && f.name === "material" ? (
+                  <select
+                    name={f.name}
+                    defaultValue=""
+                    className="border-line text-ink focus:border-accent-400 mt-2 w-full rounded-lg border bg-[#0F1116] px-4 py-3 text-sm"
+                  >
+                    <option value="">{f.placeholder}</option>
+                    {MATERIALS.map((m) => (
+                      <option key={m}>{m}</option>
+                    ))}
+                  </select>
                 ) : f.type === "select" ? (
                   <select
                     name={f.name}
-                    required
+                    required={REQUIRED.has(f.name)}
                     value={product}
                     onChange={(e) => setProduct(e.target.value)}
                     className={`border-line focus:border-accent-400 mt-2 w-full rounded-lg border bg-[#0F1116] px-4 py-3 text-sm ${product ? "text-ink" : "text-ink-4"}`}
@@ -216,7 +249,7 @@ export function QuoteBand({
                     name={f.name}
                     type={f.type}
                     autoComplete={autocompleteFor(f.name)}
-                    required={f.name !== "phone" && f.name !== "quantity"}
+                    required={REQUIRED.has(f.name)}
                     placeholder={f.placeholder}
                     className="border-line text-ink placeholder:text-ink-4 focus:border-accent-400 mt-2 w-full rounded-lg border bg-[#0F1116] px-4 py-3 text-sm"
                   />

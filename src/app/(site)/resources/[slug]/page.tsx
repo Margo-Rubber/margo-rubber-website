@@ -16,6 +16,14 @@ import { publishedRoutes } from "@/lib/published";
 import { As568Chart } from "@/components/sections/As568Chart";
 import { AS568_GUIDE } from "@/content/as568";
 
+/** Link words for a guide's related product, where the category name alone
+ *  says too little (3rd Shade handover, 29 Dec 2026, Ticket 6). */
+const RELATED_WORDS: Record<string, Record<string, string>> = {
+  "fkm-vs-nbr-oil-seal-guide": { "oil-seals": "Oil seals made in India" },
+  "gasket-material-selection-guide": { gaskets: "Rubber gasket manufacturer in India" },
+  "silicone-vs-epdm-high-temperature-seals": { gaskets: "Rubber gaskets" },
+};
+
 export async function generateStaticParams() {
   return (await resourceSlugs()).map((slug) => ({ slug }));
 }
@@ -278,7 +286,7 @@ export default async function ResourceGuidePage(
                     href={`/products/${p}`}
                     className="border-line-2 text-ink-2 hover:border-accent-400/60 hover:text-ink rounded-pill inline-flex border px-4 py-2 text-sm transition-colors"
                   >
-                    {displayName(p)}
+                    {RELATED_WORDS[slug]?.[p] ?? displayName(p)}
                   </Link>
                 </li>
               ))}

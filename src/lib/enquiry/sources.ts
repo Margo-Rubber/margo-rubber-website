@@ -25,6 +25,8 @@ export const SOURCES = [
   "catalogue",
   /** Email-only capture in the /about closing band. */
   "about",
+  /** The quotation form on /custom-moulded-rubber-parts (handover fix 1). */
+  "custom-moulded-rubber-parts",
 ] as const;
 
 export type Source = (typeof SOURCES)[number];
@@ -70,6 +72,8 @@ export const FIELD_MAP: Record<Source, Record<string, Canonical>> = {
   },
 
   export: {
+    name: "name",
+    phone: "phone",
     company: "company",
     email: "email",
     country: "country",
@@ -127,6 +131,19 @@ export const FIELD_MAP: Record<Source, Record<string, Canonical>> = {
     email: "email",
   },
 
+  // Only name and email are required on the page; `material` has no column
+  // and stays in raw, so it still reaches the lead email.
+  "custom-moulded-rubber-parts": {
+    name: "name",
+    email: "email",
+    company: "company",
+    country: "country",
+    phone: "phone",
+    quantity: "quantity",
+    product: "product",
+    message: "message",
+  },
+
   home: {
     company: "company",
     email: "email",
@@ -177,6 +194,19 @@ export const enquiryPayloadSchema = z.object({
     referrer: z.string().max(500).optional(),
     /** Milliseconds between the form rendering and submitting. See spam.ts. */
     elapsedMs: z.coerce.number().int().nonnegative().optional(),
+    /** Google click id and campaign tags from the landing address (fix 3). Known keys only. */
+    ad: z
+      .object({
+        gclid: z.string().max(300).optional(),
+        gbraid: z.string().max(300).optional(),
+        wbraid: z.string().max(300).optional(),
+        utm_source: z.string().max(300).optional(),
+        utm_medium: z.string().max(300).optional(),
+        utm_campaign: z.string().max(300).optional(),
+        utm_term: z.string().max(300).optional(),
+        utm_content: z.string().max(300).optional(),
+      })
+      .optional(),
   }),
   /** Honeypot. Must be empty; a bot fills every field it finds. */
   company_website: z.string().max(0).optional(),
@@ -191,7 +221,15 @@ export type MappedEnquiry = z.infer<typeof baseFields> & {
   page: string;
   referrer?: string;
   raw: Record<string, string>;
+  /** Which advert brought the buyer, when the landing address said (fix 3). */
+  ad?: Record<string, string>;
 };
+
+/**
+ * Forms where a name is required as well as the email: the quotation forms
+ * (handover fixes 1, 6 and 10: "Required: full name and work email").
+ */
+const NAME_REQUIRED = new Set<Source>(["products", "export", "custom-moulded-rubber-parts"]);
 
 /**
  * Applies the source's field map, then validates the canonical shape.
@@ -213,9 +251,14 @@ export function mapAndValidate(
   }
 
   const parsed = baseFields.safeParse(canonical);
-  if (!parsed.success) {
+  const nameMissing = NAME_REQUIRED.has(payload.source) && !canonical.name;
+  if (!parsed.success || nameMissing) {
     const errors: Record<string, string> = {};
-    for (const issue of parsed.error.issues) {
+    if (nameMissing) {
+      const field = Object.entries(map).find(([, c]) => c === "name")?.[0] ?? "name";
+      errors[field] = "Please enter your name.";
+    }
+    for (const issue of parsed.success ? [] : parsed.error.issues) {
       const column = String(issue.path[0] ?? "form");
       // Report against the form's own field name, not the column, so the
       // message can be attached to the input the visitor is looking at.
@@ -234,6 +277,13 @@ export function mapAndValidate(
       page: payload.meta.page,
       referrer: payload.meta.referrer,
       raw: payload.fields,
+      ad: adOf(payload.meta.ad),
     },
   };
+}
+
+/** The ad keys that carry a value, or undefined when the visit had none. */
+function adOf(ad: Record<string, string | undefined> | undefined) {
+  const found = Object.entries(ad ?? {}).filter((e): e is [string, string] => typeof e[1] === "string" && e[1].trim() !== "");
+  return found.length ? Object.fromEntries(found) : undefined;
 }

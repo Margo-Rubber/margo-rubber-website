@@ -127,6 +127,7 @@ export function CategoryHero({
   badge,
   headingLead,
   headingAccent,
+  subheading,
   intro,
   link,
   stats,
@@ -145,6 +146,8 @@ export function CategoryHero({
   badge: string;
   headingLead: string;
   headingAccent: string;
+  /** A line under the H1, set as a subheading (a page's former H1, ticket 5). */
+  subheading?: string;
   intro: string;
   link?: { label: string; href: string };
   stats: { value: string; label: string }[];
@@ -256,7 +259,10 @@ export function CategoryHero({
                 k={bleedImage ?? image}
                 fallbackAlt={imageAlt}
                 fill
-                priority
+                // Desktop only (hidden below lg): lazy, so phones never fetch
+                // it, but first in line where it shows. The phone photo below
+                // keeps the preload (handover 29 Dec 2026, Ticket 15).
+                urgent
                 sizes="85vw"
                 className={`object-cover ${bleedFit ?? "object-[right_center]"}`}
               />
@@ -333,6 +339,8 @@ export function CategoryHero({
             ))}
           </span>
         </h1>
+
+        {subheading && <p className="text-ink-2 mt-4 text-lg font-medium leading-snug">{subheading}</p>}
 
         <p className="text-ink-3 mt-6 max-w-[52ch] leading-relaxed">{emphasised(intro)}</p>
 

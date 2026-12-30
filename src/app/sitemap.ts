@@ -5,6 +5,7 @@ import { publishedRoutes } from "@/lib/published";
 import { LANDINGS_UPDATED, landingPaths } from "@/content/industry-landings";
 import { FAQ_PATH, FAQ_UPDATED } from "@/content/ordering-faqs";
 import { INSIGHTS, INSIGHTS_INDEXABLE, PRESS_UPDATED } from "@/content/press";
+import { CUSTOM_PARTS_PATH, CUSTOM_PARTS_UPDATED } from "@/content/custom-parts";
 
 /**
  * /sitemap.xml — every published document except the product tree, which
@@ -69,6 +70,8 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       changeFrequency: "monthly" as const,
       priority: 0.6,
     })),
+    // The custom moulded parts page, also in code (handover fix 1).
+    { url: `${SITE_URL}${CUSTOM_PARTS_PATH}`, lastModified: CUSTOM_PARTS_UPDATED, changeFrequency: "monthly" as const, priority: 0.8 },
     // /faq lives in code too (src/content/ordering-faqs.ts).
     { url: `${SITE_URL}${FAQ_PATH}`, lastModified: FAQ_UPDATED, changeFrequency: "monthly" as const, priority: 0.5 },
     ...coded.map(({ path, updated }) => ({

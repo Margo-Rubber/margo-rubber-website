@@ -6,7 +6,8 @@ import { UtilityPage } from "@/components/sections/UtilityPage";
 
 export async function generateMetadata() {
   const fm = await getSitePage("thank-you", utilityPageSchema);
-  return buildMetadata(fm, "/thank-you");
+  // Never indexed, whatever the content status says (handover fix 11).
+  return { ...buildMetadata(fm, "/thank-you"), robots: { index: false, follow: true } };
 }
 
 /**
