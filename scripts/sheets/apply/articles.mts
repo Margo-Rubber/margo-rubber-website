@@ -36,7 +36,7 @@ const ARTICLES: Record<string, string> = {
 let keyN = 0;
 const key = (p: string) => `${p}${(keyN++).toString(36)}`;
 
-const LINK = /\[([^\]]+)\]\(((?:\/|#|https?:)[^)\s]+)\)/g;
+const LINK = /\[([^\]]+)\]\((\/[^)\s]*|(?:#|https?:)[^)\s]+)\)/g;
 
 /**
  * One paragraph → one block; `**…**` runs become strong spans and

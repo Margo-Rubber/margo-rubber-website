@@ -25,7 +25,9 @@ export function emphasised(text: string, className = "text-ink font-semibold"): 
   );
 }
 
-const LINK = /\[([^\]]+)\]\(((?:\/|#|https?:)[^)\s]+)\)/g;
+// "/" alone is the home page, so a path may end at its slash; "#" and
+// "https:" still need something after them.
+const LINK = /\[([^\]]+)\]\((\/[^)\s]*|(?:#|https?:)[^)\s]+)\)/g;
 
 function linked(text: string): ReactNode {
   if (!LINK.test(text)) return text;
