@@ -1,0 +1,30 @@
+{
+ "date": "2026-12-31",
+ "why": "3rd Shade handover of 29 Dec 2026, after the deploy: upload hints name STEP and IGES (Fix 2), and the Privacy Policy describes ad measurement (Fixes 3 and 4). Changed by scripts/migrations/2026-12-30-handover-forms-after-deploy.mts on 31 Dec 2026.",
+ "removed": {
+  "contactPage-contact": [
+   {
+    "string": "PDF, DWG, DXF or image, max 10MB",
+    "now": "Now \"PDF, DWG, DXF, STEP, IGES or image, max 10MB\" (Fix 2)."
+   }
+  ],
+  "homePage-home": [
+   {
+    "string": "PDF, DWG or image, max 10MB",
+    "now": "Now \"PDF, DWG, DXF, STEP, IGES or image, max 10MB\" (Fix 2)."
+   }
+  ],
+  "productsHub-products": [
+   {
+    "string": "PDF, DWG or image, max 10MB",
+    "now": "Now \"PDF, DWG, DXF, STEP, IGES or image, max 10MB\" (Fix 2)."
+   }
+  ],
+  "legal-privacy-policy": [
+   {
+    "string": "We do not use advertising cookies or cross-site tracking, and we do not run remarketing pixels on this website.",
+    "now": "Replaced by the ad-measurement paragraph (Fixes 3 and 4)."
+   }
+  ]
+ }
+}
