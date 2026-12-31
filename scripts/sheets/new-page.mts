@@ -109,7 +109,7 @@ export async function applyNewPage(o: NewPage): Promise<void> {
   /** What the page must show: the string without its markers and without the sheet's own glyph. */
   const E = <T extends string | undefined>(v: T): T => {
     if (typeof v === "string") {
-      const plain = v.replace(STOP, "").replace(/\*\*/g, "").replace(/\[([^\]]+)\]\((?:\/|#|https?:)[^)\s]+\)/g, "$1");
+      const plain = v.replace(STOP, "").replace(/\*\*/g, "").replace(/\[([^\]]+)\]\((?:\/[^)\s]*|(?:#|https?:)[^)\s]+)\)/g, "$1");
       for (const line of plain.split("\n")) if (line.trim()) expect.push(line.trim());
       return v.replace(STOP, "") as T;
     }
@@ -277,7 +277,7 @@ export async function applyNewPage(o: NewPage): Promise<void> {
             for (const [j, part] of withLinks.split(/\*\*([^*]+)\*\*/g).entries()) {
               const strong = j % 2 ? ["strong"] : [];
               let last = 0;
-              for (const m of part.matchAll(/\[([^\]]+)\]\(((?:\/|#|https?:)[^)\s]+)\)/g)) {
+              for (const m of part.matchAll(/\[([^\]]+)\]\((\/[^)\s]*|(?:#|https?:)[^)\s]+)\)/g)) {
                 if (m.index > last) children.push({ _type: "span", _key: `${p.key}-s${n}-${k++}`, text: part.slice(last, m.index), marks: strong });
                 const def = { _type: "link" as const, _key: `${p.key}-l${n}-${k}`, href: m[2] };
                 markDefs.push(def);
